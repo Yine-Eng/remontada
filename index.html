@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Remontada · Interview Prep Tracker</title>
+<meta name="description" content="Daily interview prep plan: LeetCode (NeetCode 150 with spaced review), system design, OOP/LLD, AI coding rounds, live coding and behavioral.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <h1>Remontada</h1>
+      <p class="sub">Dec 16 → Feb 28 · <span id="countdown"></span></p>
+    </div>
+    <div class="overall">
+      <div class="bar"><div id="overallBar"></div></div>
+      <span id="overallText" class="mono"></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="dayhead">
+    <button id="prev" aria-label="Previous day">←</button>
+    <div class="daytitle">
+      <div class="eyebrow" id="phase"></div>
+      <h2 id="dayLabel"></h2>
+    </div>
+    <button id="next" aria-label="Next day">→</button>
+    <button id="today" class="ghost">Today</button>
+  </section>
+
+  <section id="tasks" class="tasks" aria-live="polite"></section>
+
+  <section class="notes">
+    <label for="note" class="eyebrow">Weakness log for this day</label>
+    <textarea id="note" rows="3" placeholder="One line per mistake, e.g. 'passed the result instead of the call'"></textarea>
+  </section>
+
+  <section class="grid2">
+    <div class="panel">
+      <h3>LeetCode coverage (NeetCode 150)</h3>
+      <div id="topics"></div>
+    </div>
+    <div class="panel">
+      <h3>All days</h3>
+      <div id="calendar" class="cal"></div>
+      <p class="legend"><span class="sw s0"></span> not started <span class="sw s1"></span> started <span class="sw s2"></span> done</p>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h3>How to use this</h3>
+    <ul class="how">
+      <li><b>LeetCode:</b> 3 new + 2 review a day (Sundays: 5 review). Reviews come back after ~4, ~21 and ~51 days so no topic fades. Re-solve reviews from a blank editor in ≤ 20 min.</li>
+      <li><b>System design:</b> read/watch the day's concept, then explain it to Claude in your own words. After the concepts, design each system yourself <i>before</i> reading the breakdown.</li>
+      <li><b>OOP/LLD, AI rounds, live coding:</b> ask Claude for the named problem, start a timer, solve, send it for review.</li>
+      <li><b>Weakness log:</b> one line per mistake. Sunday: reread the week's log.</li>
+      <li>Progress saves in this browser. Use Export/Import to move it between devices.</li>
+    </ul>
+    <div class="row">
+      <button id="export" class="ghost">Export progress</button>
+      <label class="ghost filebtn">Import progress<input id="import" type="file" accept="application/json" hidden></label>
+    </div>
+  </section>
+</main>
+<footer class="wrap foot">Built Dec 2026 · Links: LeetCode, NeetCode, Hello Interview, ByteByteGo.</footer>
+<script src="app.js"></script>
+</body>
+</html>

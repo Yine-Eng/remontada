@@ -1,0 +1,6584 @@
+{
+ "meta": {
+  "start": "2026-12-16",
+  "end": "2027-02-28",
+  "problems": 150,
+  "new_done_by": "2027-02-11",
+  "sd_concepts": 22,
+  "sd_designs_scheduled": 17,
+  "lld_problems": 18,
+  "ai_scratch": 11,
+  "ai_tickets": 11,
+  "live_coding": 21,
+  "behavioral": 22
+ },
+ "problems": [
+  {
+   "slug": "contains-duplicate",
+   "title": "Contains Duplicate",
+   "diff": "E",
+   "topic": "Arrays & Hashing",
+   "url": "https://leetcode.com/problems/contains-duplicate/",
+   "premium": false
+  },
+  {
+   "slug": "valid-anagram",
+   "title": "Valid Anagram",
+   "diff": "E",
+   "topic": "Arrays & Hashing",
+   "url": "https://leetcode.com/problems/valid-anagram/",
+   "premium": false
+  },
+  {
+   "slug": "two-sum",
+   "title": "Two Sum",
+   "diff": "E",
+   "topic": "Arrays & Hashing",
+   "url": "https://leetcode.com/problems/two-sum/",
+   "premium": false
+  },
+  {
+   "slug": "group-anagrams",
+   "title": "Group Anagrams",
+   "diff": "M",
+   "topic": "Arrays & Hashing",
+   "url": "https://leetcode.com/problems/group-anagrams/",
+   "premium": false
+  },
+  {
+   "slug": "top-k-frequent-elements",
+   "title": "Top K Frequent Elements",
+   "diff": "M",
+   "topic": "Arrays & Hashing",
+   "url": "https://leetcode.com/problems/top-k-frequent-elements/",
+   "premium": false
+  },
+  {
+   "slug": "encode-and-decode-strings",
+   "title": "Encode and Decode Strings",
+   "diff": "M",
+   "topic": "Arrays & Hashing",
+   "url": "https://neetcode.io/problems/string-encode-and-decode",
+   "premium": true
+  },
+  {
+   "slug": "product-of-array-except-self",
+   "title": "Product of Array Except Self",
+   "diff": "M",
+   "topic": "Arrays & Hashing",
+   "url": "https://leetcode.com/problems/product-of-array-except-self/",
+   "premium": false
+  },
+  {
+   "slug": "valid-sudoku",
+   "title": "Valid Sudoku",
+   "diff": "M",
+   "topic": "Arrays & Hashing",
+   "url": "https://leetcode.com/problems/valid-sudoku/",
+   "premium": false
+  },
+  {
+   "slug": "longest-consecutive-sequence",
+   "title": "Longest Consecutive Sequence",
+   "diff": "M",
+   "topic": "Arrays & Hashing",
+   "url": "https://leetcode.com/problems/longest-consecutive-sequence/",
+   "premium": false
+  },
+  {
+   "slug": "valid-palindrome",
+   "title": "Valid Palindrome",
+   "diff": "E",
+   "topic": "Two Pointers",
+   "url": "https://leetcode.com/problems/valid-palindrome/",
+   "premium": false
+  },
+  {
+   "slug": "two-sum-ii-input-array-is-sorted",
+   "title": "Two Sum II - Input Array Is Sorted",
+   "diff": "M",
+   "topic": "Two Pointers",
+   "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+   "premium": false
+  },
+  {
+   "slug": "3sum",
+   "title": "3Sum",
+   "diff": "M",
+   "topic": "Two Pointers",
+   "url": "https://leetcode.com/problems/3sum/",
+   "premium": false
+  },
+  {
+   "slug": "container-with-most-water",
+   "title": "Container With Most Water",
+   "diff": "M",
+   "topic": "Two Pointers",
+   "url": "https://leetcode.com/problems/container-with-most-water/",
+   "premium": false
+  },
+  {
+   "slug": "trapping-rain-water",
+   "title": "Trapping Rain Water",
+   "diff": "H",
+   "topic": "Two Pointers",
+   "url": "https://leetcode.com/problems/trapping-rain-water/",
+   "premium": false
+  },
+  {
+   "slug": "best-time-to-buy-and-sell-stock",
+   "title": "Best Time to Buy and Sell Stock",
+   "diff": "E",
+   "topic": "Sliding Window",
+   "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+   "premium": false
+  },
+  {
+   "slug": "longest-substring-without-repeating-characters",
+   "title": "Longest Substring Without Repeating Characters",
+   "diff": "M",
+   "topic": "Sliding Window",
+   "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+   "premium": false
+  },
+  {
+   "slug": "longest-repeating-character-replacement",
+   "title": "Longest Repeating Character Replacement",
+   "diff": "M",
+   "topic": "Sliding Window",
+   "url": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+   "premium": false
+  },
+  {
+   "slug": "permutation-in-string",
+   "title": "Permutation in String",
+   "diff": "M",
+   "topic": "Sliding Window",
+   "url": "https://leetcode.com/problems/permutation-in-string/",
+   "premium": false
+  },
+  {
+   "slug": "minimum-window-substring",
+   "title": "Minimum Window Substring",
+   "diff": "H",
+   "topic": "Sliding Window",
+   "url": "https://leetcode.com/problems/minimum-window-substring/",
+   "premium": false
+  },
+  {
+   "slug": "sliding-window-maximum",
+   "title": "Sliding Window Maximum",
+   "diff": "H",
+   "topic": "Sliding Window",
+   "url": "https://leetcode.com/problems/sliding-window-maximum/",
+   "premium": false
+  },
+  {
+   "slug": "valid-parentheses",
+   "title": "Valid Parentheses",
+   "diff": "E",
+   "topic": "Stack",
+   "url": "https://leetcode.com/problems/valid-parentheses/",
+   "premium": false
+  },
+  {
+   "slug": "min-stack",
+   "title": "Min Stack",
+   "diff": "M",
+   "topic": "Stack",
+   "url": "https://leetcode.com/problems/min-stack/",
+   "premium": false
+  },
+  {
+   "slug": "evaluate-reverse-polish-notation",
+   "title": "Evaluate Reverse Polish Notation",
+   "diff": "M",
+   "topic": "Stack",
+   "url": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
+   "premium": false
+  },
+  {
+   "slug": "generate-parentheses",
+   "title": "Generate Parentheses",
+   "diff": "M",
+   "topic": "Stack",
+   "url": "https://leetcode.com/problems/generate-parentheses/",
+   "premium": false
+  },
+  {
+   "slug": "daily-temperatures",
+   "title": "Daily Temperatures",
+   "diff": "M",
+   "topic": "Stack",
+   "url": "https://leetcode.com/problems/daily-temperatures/",
+   "premium": false
+  },
+  {
+   "slug": "car-fleet",
+   "title": "Car Fleet",
+   "diff": "M",
+   "topic": "Stack",
+   "url": "https://leetcode.com/problems/car-fleet/",
+   "premium": false
+  },
+  {
+   "slug": "largest-rectangle-in-histogram",
+   "title": "Largest Rectangle in Histogram",
+   "diff": "H",
+   "topic": "Stack",
+   "url": "https://leetcode.com/problems/largest-rectangle-in-histogram/",
+   "premium": false
+  },
+  {
+   "slug": "binary-search",
+   "title": "Binary Search",
+   "diff": "E",
+   "topic": "Binary Search",
+   "url": "https://leetcode.com/problems/binary-search/",
+   "premium": false
+  },
+  {
+   "slug": "search-a-2d-matrix",
+   "title": "Search a 2D Matrix",
+   "diff": "M",
+   "topic": "Binary Search",
+   "url": "https://leetcode.com/problems/search-a-2d-matrix/",
+   "premium": false
+  },
+  {
+   "slug": "koko-eating-bananas",
+   "title": "Koko Eating Bananas",
+   "diff": "M",
+   "topic": "Binary Search",
+   "url": "https://leetcode.com/problems/koko-eating-bananas/",
+   "premium": false
+  },
+  {
+   "slug": "find-minimum-in-rotated-sorted-array",
+   "title": "Find Minimum in Rotated Sorted Array",
+   "diff": "M",
+   "topic": "Binary Search",
+   "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+   "premium": false
+  },
+  {
+   "slug": "search-in-rotated-sorted-array",
+   "title": "Search in Rotated Sorted Array",
+   "diff": "M",
+   "topic": "Binary Search",
+   "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+   "premium": false
+  },
+  {
+   "slug": "time-based-key-value-store",
+   "title": "Time Based Key-Value Store",
+   "diff": "M",
+   "topic": "Binary Search",
+   "url": "https://leetcode.com/problems/time-based-key-value-store/",
+   "premium": false
+  },
+  {
+   "slug": "median-of-two-sorted-arrays",
+   "title": "Median of Two Sorted Arrays",
+   "diff": "H",
+   "topic": "Binary Search",
+   "url": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+   "premium": false
+  },
+  {
+   "slug": "reverse-linked-list",
+   "title": "Reverse Linked List",
+   "diff": "E",
+   "topic": "Linked List",
+   "url": "https://leetcode.com/problems/reverse-linked-list/",
+   "premium": false
+  },
+  {
+   "slug": "merge-two-sorted-lists",
+   "title": "Merge Two Sorted Lists",
+   "diff": "E",
+   "topic": "Linked List",
+   "url": "https://leetcode.com/problems/merge-two-sorted-lists/",
+   "premium": false
+  },
+  {
+   "slug": "linked-list-cycle",
+   "title": "Linked List Cycle",
+   "diff": "E",
+   "topic": "Linked List",
+   "url": "https://leetcode.com/problems/linked-list-cycle/",
+   "premium": false
+  },
+  {
+   "slug": "reorder-list",
+   "title": "Reorder List",
+   "diff": "M",
+   "topic": "Linked List",
+   "url": "https://leetcode.com/problems/reorder-list/",
+   "premium": false
+  },
+  {
+   "slug": "remove-nth-node-from-end-of-list",
+   "title": "Remove Nth Node From End of List",
+   "diff": "M",
+   "topic": "Linked List",
+   "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+   "premium": false
+  },
+  {
+   "slug": "copy-list-with-random-pointer",
+   "title": "Copy List with Random Pointer",
+   "diff": "M",
+   "topic": "Linked List",
+   "url": "https://leetcode.com/problems/copy-list-with-random-pointer/",
+   "premium": false
+  },
+  {
+   "slug": "add-two-numbers",
+   "title": "Add Two Numbers",
+   "diff": "M",
+   "topic": "Linked List",
+   "url": "https://leetcode.com/problems/add-two-numbers/",
+   "premium": false
+  },
+  {
+   "slug": "find-the-duplicate-number",
+   "title": "Find the Duplicate Number",
+   "diff": "M",
+   "topic": "Linked List",
+   "url": "https://leetcode.com/problems/find-the-duplicate-number/",
+   "premium": false
+  },
+  {
+   "slug": "lru-cache",
+   "title": "LRU Cache",
+   "diff": "M",
+   "topic": "Linked List",
+   "url": "https://leetcode.com/problems/lru-cache/",
+   "premium": false
+  },
+  {
+   "slug": "merge-k-sorted-lists",
+   "title": "Merge k Sorted Lists",
+   "diff": "H",
+   "topic": "Linked List",
+   "url": "https://leetcode.com/problems/merge-k-sorted-lists/",
+   "premium": false
+  },
+  {
+   "slug": "reverse-nodes-in-k-group",
+   "title": "Reverse Nodes in k-Group",
+   "diff": "H",
+   "topic": "Linked List",
+   "url": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+   "premium": false
+  },
+  {
+   "slug": "insert-interval",
+   "title": "Insert Interval",
+   "diff": "M",
+   "topic": "Intervals",
+   "url": "https://leetcode.com/problems/insert-interval/",
+   "premium": false
+  },
+  {
+   "slug": "merge-intervals",
+   "title": "Merge Intervals",
+   "diff": "M",
+   "topic": "Intervals",
+   "url": "https://leetcode.com/problems/merge-intervals/",
+   "premium": false
+  },
+  {
+   "slug": "non-overlapping-intervals",
+   "title": "Non-overlapping Intervals",
+   "diff": "M",
+   "topic": "Intervals",
+   "url": "https://leetcode.com/problems/non-overlapping-intervals/",
+   "premium": false
+  },
+  {
+   "slug": "meeting-rooms",
+   "title": "Meeting Rooms",
+   "diff": "E",
+   "topic": "Intervals",
+   "url": "https://neetcode.io/problems/meeting-schedule",
+   "premium": true
+  },
+  {
+   "slug": "meeting-rooms-ii",
+   "title": "Meeting Rooms II",
+   "diff": "M",
+   "topic": "Intervals",
+   "url": "https://neetcode.io/problems/meeting-schedule-ii",
+   "premium": true
+  },
+  {
+   "slug": "minimum-interval-to-include-each-query",
+   "title": "Minimum Interval to Include Each Query",
+   "diff": "H",
+   "topic": "Intervals",
+   "url": "https://leetcode.com/problems/minimum-interval-to-include-each-query/",
+   "premium": false
+  },
+  {
+   "slug": "invert-binary-tree",
+   "title": "Invert Binary Tree",
+   "diff": "E",
+   "topic": "Trees",
+   "url": "https://leetcode.com/problems/invert-binary-tree/",
+   "premium": false
+  },
+  {
+   "slug": "maximum-depth-of-binary-tree",
+   "title": "Maximum Depth of Binary Tree",
+   "diff": "E",
+   "topic": "Trees",
+   "url": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
+   "premium": false
+  },
+  {
+   "slug": "diameter-of-binary-tree",
+   "title": "Diameter of Binary Tree",
+   "diff": "E",
+   "topic": "Trees",
+   "url": "https://leetcode.com/problems/diameter-of-binary-tree/",
+   "premium": false
+  },
+  {
+   "slug": "balanced-binary-tree",
+   "title": "Balanced Binary Tree",
+   "diff": "E",
+   "topic": "Trees",
+   "url": "https://leetcode.com/problems/balanced-binary-tree/",
+   "premium": false
+  },
+  {
+   "slug": "same-tree",
+   "title": "Same Tree",
+   "diff": "E",
+   "topic": "Trees",
+   "url": "https://leetcode.com/problems/same-tree/",
+   "premium": false
+  },
+  {
+   "slug": "subtree-of-another-tree",
+   "title": "Subtree of Another Tree",
+   "diff": "E",
+   "topic": "Trees",
+   "url": "https://leetcode.com/problems/subtree-of-another-tree/",
+   "premium": false
+  },
+  {
+   "slug": "lowest-common-ancestor-of-a-binary-search-tree",
+   "title": "Lowest Common Ancestor of a Binary Search Tree",
+   "diff": "M",
+   "topic": "Trees",
+   "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/",
+   "premium": false
+  },
+  {
+   "slug": "binary-tree-level-order-traversal",
+   "title": "Binary Tree Level Order Traversal",
+   "diff": "M",
+   "topic": "Trees",
+   "url": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+   "premium": false
+  },
+  {
+   "slug": "binary-tree-right-side-view",
+   "title": "Binary Tree Right Side View",
+   "diff": "M",
+   "topic": "Trees",
+   "url": "https://leetcode.com/problems/binary-tree-right-side-view/",
+   "premium": false
+  },
+  {
+   "slug": "count-good-nodes-in-binary-tree",
+   "title": "Count Good Nodes in Binary Tree",
+   "diff": "M",
+   "topic": "Trees",
+   "url": "https://leetcode.com/problems/count-good-nodes-in-binary-tree/",
+   "premium": false
+  },
+  {
+   "slug": "validate-binary-search-tree",
+   "title": "Validate Binary Search Tree",
+   "diff": "M",
+   "topic": "Trees",
+   "url": "https://leetcode.com/problems/validate-binary-search-tree/",
+   "premium": false
+  },
+  {
+   "slug": "kth-smallest-element-in-a-bst",
+   "title": "Kth Smallest Element in a BST",
+   "diff": "M",
+   "topic": "Trees",
+   "url": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
+   "premium": false
+  },
+  {
+   "slug": "construct-binary-tree-from-preorder-and-inorder-traversal",
+   "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+   "diff": "M",
+   "topic": "Trees",
+   "url": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
+   "premium": false
+  },
+  {
+   "slug": "binary-tree-maximum-path-sum",
+   "title": "Binary Tree Maximum Path Sum",
+   "diff": "H",
+   "topic": "Trees",
+   "url": "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
+   "premium": false
+  },
+  {
+   "slug": "serialize-and-deserialize-binary-tree",
+   "title": "Serialize and Deserialize Binary Tree",
+   "diff": "H",
+   "topic": "Trees",
+   "url": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/",
+   "premium": false
+  },
+  {
+   "slug": "kth-largest-element-in-a-stream",
+   "title": "Kth Largest Element in a Stream",
+   "diff": "E",
+   "topic": "Heap / Priority Queue",
+   "url": "https://leetcode.com/problems/kth-largest-element-in-a-stream/",
+   "premium": false
+  },
+  {
+   "slug": "last-stone-weight",
+   "title": "Last Stone Weight",
+   "diff": "E",
+   "topic": "Heap / Priority Queue",
+   "url": "https://leetcode.com/problems/last-stone-weight/",
+   "premium": false
+  },
+  {
+   "slug": "k-closest-points-to-origin",
+   "title": "K Closest Points to Origin",
+   "diff": "M",
+   "topic": "Heap / Priority Queue",
+   "url": "https://leetcode.com/problems/k-closest-points-to-origin/",
+   "premium": false
+  },
+  {
+   "slug": "kth-largest-element-in-an-array",
+   "title": "Kth Largest Element in an Array",
+   "diff": "M",
+   "topic": "Heap / Priority Queue",
+   "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+   "premium": false
+  },
+  {
+   "slug": "task-scheduler",
+   "title": "Task Scheduler",
+   "diff": "M",
+   "topic": "Heap / Priority Queue",
+   "url": "https://leetcode.com/problems/task-scheduler/",
+   "premium": false
+  },
+  {
+   "slug": "design-twitter",
+   "title": "Design Twitter",
+   "diff": "M",
+   "topic": "Heap / Priority Queue",
+   "url": "https://leetcode.com/problems/design-twitter/",
+   "premium": false
+  },
+  {
+   "slug": "find-median-from-data-stream",
+   "title": "Find Median from Data Stream",
+   "diff": "H",
+   "topic": "Heap / Priority Queue",
+   "url": "https://leetcode.com/problems/find-median-from-data-stream/",
+   "premium": false
+  },
+  {
+   "slug": "maximum-subarray",
+   "title": "Maximum Subarray",
+   "diff": "M",
+   "topic": "Greedy",
+   "url": "https://leetcode.com/problems/maximum-subarray/",
+   "premium": false
+  },
+  {
+   "slug": "jump-game",
+   "title": "Jump Game",
+   "diff": "M",
+   "topic": "Greedy",
+   "url": "https://leetcode.com/problems/jump-game/",
+   "premium": false
+  },
+  {
+   "slug": "jump-game-ii",
+   "title": "Jump Game II",
+   "diff": "M",
+   "topic": "Greedy",
+   "url": "https://leetcode.com/problems/jump-game-ii/",
+   "premium": false
+  },
+  {
+   "slug": "gas-station",
+   "title": "Gas Station",
+   "diff": "M",
+   "topic": "Greedy",
+   "url": "https://leetcode.com/problems/gas-station/",
+   "premium": false
+  },
+  {
+   "slug": "hand-of-straights",
+   "title": "Hand of Straights",
+   "diff": "M",
+   "topic": "Greedy",
+   "url": "https://leetcode.com/problems/hand-of-straights/",
+   "premium": false
+  },
+  {
+   "slug": "merge-triplets-to-form-target-triplet",
+   "title": "Merge Triplets to Form Target Triplet",
+   "diff": "M",
+   "topic": "Greedy",
+   "url": "https://leetcode.com/problems/merge-triplets-to-form-target-triplet/",
+   "premium": false
+  },
+  {
+   "slug": "partition-labels",
+   "title": "Partition Labels",
+   "diff": "M",
+   "topic": "Greedy",
+   "url": "https://leetcode.com/problems/partition-labels/",
+   "premium": false
+  },
+  {
+   "slug": "valid-parenthesis-string",
+   "title": "Valid Parenthesis String",
+   "diff": "M",
+   "topic": "Greedy",
+   "url": "https://leetcode.com/problems/valid-parenthesis-string/",
+   "premium": false
+  },
+  {
+   "slug": "subsets",
+   "title": "Subsets",
+   "diff": "M",
+   "topic": "Backtracking",
+   "url": "https://leetcode.com/problems/subsets/",
+   "premium": false
+  },
+  {
+   "slug": "combination-sum",
+   "title": "Combination Sum",
+   "diff": "M",
+   "topic": "Backtracking",
+   "url": "https://leetcode.com/problems/combination-sum/",
+   "premium": false
+  },
+  {
+   "slug": "combination-sum-ii",
+   "title": "Combination Sum II",
+   "diff": "M",
+   "topic": "Backtracking",
+   "url": "https://leetcode.com/problems/combination-sum-ii/",
+   "premium": false
+  },
+  {
+   "slug": "permutations",
+   "title": "Permutations",
+   "diff": "M",
+   "topic": "Backtracking",
+   "url": "https://leetcode.com/problems/permutations/",
+   "premium": false
+  },
+  {
+   "slug": "subsets-ii",
+   "title": "Subsets II",
+   "diff": "M",
+   "topic": "Backtracking",
+   "url": "https://leetcode.com/problems/subsets-ii/",
+   "premium": false
+  },
+  {
+   "slug": "word-search",
+   "title": "Word Search",
+   "diff": "M",
+   "topic": "Backtracking",
+   "url": "https://leetcode.com/problems/word-search/",
+   "premium": false
+  },
+  {
+   "slug": "palindrome-partitioning",
+   "title": "Palindrome Partitioning",
+   "diff": "M",
+   "topic": "Backtracking",
+   "url": "https://leetcode.com/problems/palindrome-partitioning/",
+   "premium": false
+  },
+  {
+   "slug": "letter-combinations-of-a-phone-number",
+   "title": "Letter Combinations of a Phone Number",
+   "diff": "M",
+   "topic": "Backtracking",
+   "url": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/",
+   "premium": false
+  },
+  {
+   "slug": "n-queens",
+   "title": "N-Queens",
+   "diff": "H",
+   "topic": "Backtracking",
+   "url": "https://leetcode.com/problems/n-queens/",
+   "premium": false
+  },
+  {
+   "slug": "implement-trie-prefix-tree",
+   "title": "Implement Trie (Prefix Tree)",
+   "diff": "M",
+   "topic": "Tries",
+   "url": "https://leetcode.com/problems/implement-trie-prefix-tree/",
+   "premium": false
+  },
+  {
+   "slug": "design-add-and-search-words-data-structure",
+   "title": "Design Add and Search Words Data Structure",
+   "diff": "M",
+   "topic": "Tries",
+   "url": "https://leetcode.com/problems/design-add-and-search-words-data-structure/",
+   "premium": false
+  },
+  {
+   "slug": "word-search-ii",
+   "title": "Word Search II",
+   "diff": "H",
+   "topic": "Tries",
+   "url": "https://leetcode.com/problems/word-search-ii/",
+   "premium": false
+  },
+  {
+   "slug": "number-of-islands",
+   "title": "Number of Islands",
+   "diff": "M",
+   "topic": "Graphs",
+   "url": "https://leetcode.com/problems/number-of-islands/",
+   "premium": false
+  },
+  {
+   "slug": "max-area-of-island",
+   "title": "Max Area of Island",
+   "diff": "M",
+   "topic": "Graphs",
+   "url": "https://leetcode.com/problems/max-area-of-island/",
+   "premium": false
+  },
+  {
+   "slug": "clone-graph",
+   "title": "Clone Graph",
+   "diff": "M",
+   "topic": "Graphs",
+   "url": "https://leetcode.com/problems/clone-graph/",
+   "premium": false
+  },
+  {
+   "slug": "walls-and-gates",
+   "title": "Walls and Gates (Islands and Treasure)",
+   "diff": "M",
+   "topic": "Graphs",
+   "url": "https://neetcode.io/problems/islands-and-treasure",
+   "premium": true
+  },
+  {
+   "slug": "rotting-oranges",
+   "title": "Rotting Oranges",
+   "diff": "M",
+   "topic": "Graphs",
+   "url": "https://leetcode.com/problems/rotting-oranges/",
+   "premium": false
+  },
+  {
+   "slug": "pacific-atlantic-water-flow",
+   "title": "Pacific Atlantic Water Flow",
+   "diff": "M",
+   "topic": "Graphs",
+   "url": "https://leetcode.com/problems/pacific-atlantic-water-flow/",
+   "premium": false
+  },
+  {
+   "slug": "surrounded-regions",
+   "title": "Surrounded Regions",
+   "diff": "M",
+   "topic": "Graphs",
+   "url": "https://leetcode.com/problems/surrounded-regions/",
+   "premium": false
+  },
+  {
+   "slug": "course-schedule",
+   "title": "Course Schedule",
+   "diff": "M",
+   "topic": "Graphs",
+   "url": "https://leetcode.com/problems/course-schedule/",
+   "premium": false
+  },
+  {
+   "slug": "course-schedule-ii",
+   "title": "Course Schedule II",
+   "diff": "M",
+   "topic": "Graphs",
+   "url": "https://leetcode.com/problems/course-schedule-ii/",
+   "premium": false
+  },
+  {
+   "slug": "graph-valid-tree",
+   "title": "Graph Valid Tree",
+   "diff": "M",
+   "topic": "Graphs",
+   "url": "https://neetcode.io/problems/valid-tree",
+   "premium": true
+  },
+  {
+   "slug": "number-of-connected-components-in-an-undirected-graph",
+   "title": "Number of Connected Components in an Undirected Graph",
+   "diff": "M",
+   "topic": "Graphs",
+   "url": "https://neetcode.io/problems/count-connected-components",
+   "premium": true
+  },
+  {
+   "slug": "redundant-connection",
+   "title": "Redundant Connection",
+   "diff": "M",
+   "topic": "Graphs",
+   "url": "https://leetcode.com/problems/redundant-connection/",
+   "premium": false
+  },
+  {
+   "slug": "word-ladder",
+   "title": "Word Ladder",
+   "diff": "H",
+   "topic": "Graphs",
+   "url": "https://leetcode.com/problems/word-ladder/",
+   "premium": false
+  },
+  {
+   "slug": "climbing-stairs",
+   "title": "Climbing Stairs",
+   "diff": "E",
+   "topic": "1-D Dynamic Programming",
+   "url": "https://leetcode.com/problems/climbing-stairs/",
+   "premium": false
+  },
+  {
+   "slug": "min-cost-climbing-stairs",
+   "title": "Min Cost Climbing Stairs",
+   "diff": "E",
+   "topic": "1-D Dynamic Programming",
+   "url": "https://leetcode.com/problems/min-cost-climbing-stairs/",
+   "premium": false
+  },
+  {
+   "slug": "house-robber",
+   "title": "House Robber",
+   "diff": "M",
+   "topic": "1-D Dynamic Programming",
+   "url": "https://leetcode.com/problems/house-robber/",
+   "premium": false
+  },
+  {
+   "slug": "house-robber-ii",
+   "title": "House Robber II",
+   "diff": "M",
+   "topic": "1-D Dynamic Programming",
+   "url": "https://leetcode.com/problems/house-robber-ii/",
+   "premium": false
+  },
+  {
+   "slug": "longest-palindromic-substring",
+   "title": "Longest Palindromic Substring",
+   "diff": "M",
+   "topic": "1-D Dynamic Programming",
+   "url": "https://leetcode.com/problems/longest-palindromic-substring/",
+   "premium": false
+  },
+  {
+   "slug": "palindromic-substrings",
+   "title": "Palindromic Substrings",
+   "diff": "M",
+   "topic": "1-D Dynamic Programming",
+   "url": "https://leetcode.com/problems/palindromic-substrings/",
+   "premium": false
+  },
+  {
+   "slug": "decode-ways",
+   "title": "Decode Ways",
+   "diff": "M",
+   "topic": "1-D Dynamic Programming",
+   "url": "https://leetcode.com/problems/decode-ways/",
+   "premium": false
+  },
+  {
+   "slug": "coin-change",
+   "title": "Coin Change",
+   "diff": "M",
+   "topic": "1-D Dynamic Programming",
+   "url": "https://leetcode.com/problems/coin-change/",
+   "premium": false
+  },
+  {
+   "slug": "maximum-product-subarray",
+   "title": "Maximum Product Subarray",
+   "diff": "M",
+   "topic": "1-D Dynamic Programming",
+   "url": "https://leetcode.com/problems/maximum-product-subarray/",
+   "premium": false
+  },
+  {
+   "slug": "word-break",
+   "title": "Word Break",
+   "diff": "M",
+   "topic": "1-D Dynamic Programming",
+   "url": "https://leetcode.com/problems/word-break/",
+   "premium": false
+  },
+  {
+   "slug": "longest-increasing-subsequence",
+   "title": "Longest Increasing Subsequence",
+   "diff": "M",
+   "topic": "1-D Dynamic Programming",
+   "url": "https://leetcode.com/problems/longest-increasing-subsequence/",
+   "premium": false
+  },
+  {
+   "slug": "partition-equal-subset-sum",
+   "title": "Partition Equal Subset Sum",
+   "diff": "M",
+   "topic": "1-D Dynamic Programming",
+   "url": "https://leetcode.com/problems/partition-equal-subset-sum/",
+   "premium": false
+  },
+  {
+   "slug": "network-delay-time",
+   "title": "Network Delay Time",
+   "diff": "M",
+   "topic": "Advanced Graphs",
+   "url": "https://leetcode.com/problems/network-delay-time/",
+   "premium": false
+  },
+  {
+   "slug": "min-cost-to-connect-all-points",
+   "title": "Min Cost to Connect All Points",
+   "diff": "M",
+   "topic": "Advanced Graphs",
+   "url": "https://leetcode.com/problems/min-cost-to-connect-all-points/",
+   "premium": false
+  },
+  {
+   "slug": "cheapest-flights-within-k-stops",
+   "title": "Cheapest Flights Within K Stops",
+   "diff": "M",
+   "topic": "Advanced Graphs",
+   "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops/",
+   "premium": false
+  },
+  {
+   "slug": "reconstruct-itinerary",
+   "title": "Reconstruct Itinerary",
+   "diff": "H",
+   "topic": "Advanced Graphs",
+   "url": "https://leetcode.com/problems/reconstruct-itinerary/",
+   "premium": false
+  },
+  {
+   "slug": "swim-in-rising-water",
+   "title": "Swim in Rising Water",
+   "diff": "H",
+   "topic": "Advanced Graphs",
+   "url": "https://leetcode.com/problems/swim-in-rising-water/",
+   "premium": false
+  },
+  {
+   "slug": "alien-dictionary",
+   "title": "Alien Dictionary",
+   "diff": "H",
+   "topic": "Advanced Graphs",
+   "url": "https://neetcode.io/problems/foreign-dictionary",
+   "premium": true
+  },
+  {
+   "slug": "unique-paths",
+   "title": "Unique Paths",
+   "diff": "M",
+   "topic": "2-D Dynamic Programming",
+   "url": "https://leetcode.com/problems/unique-paths/",
+   "premium": false
+  },
+  {
+   "slug": "longest-common-subsequence",
+   "title": "Longest Common Subsequence",
+   "diff": "M",
+   "topic": "2-D Dynamic Programming",
+   "url": "https://leetcode.com/problems/longest-common-subsequence/",
+   "premium": false
+  },
+  {
+   "slug": "best-time-to-buy-and-sell-stock-with-cooldown",
+   "title": "Best Time to Buy and Sell Stock with Cooldown",
+   "diff": "M",
+   "topic": "2-D Dynamic Programming",
+   "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/",
+   "premium": false
+  },
+  {
+   "slug": "coin-change-ii",
+   "title": "Coin Change II",
+   "diff": "M",
+   "topic": "2-D Dynamic Programming",
+   "url": "https://leetcode.com/problems/coin-change-ii/",
+   "premium": false
+  },
+  {
+   "slug": "target-sum",
+   "title": "Target Sum",
+   "diff": "M",
+   "topic": "2-D Dynamic Programming",
+   "url": "https://leetcode.com/problems/target-sum/",
+   "premium": false
+  },
+  {
+   "slug": "interleaving-string",
+   "title": "Interleaving String",
+   "diff": "M",
+   "topic": "2-D Dynamic Programming",
+   "url": "https://leetcode.com/problems/interleaving-string/",
+   "premium": false
+  },
+  {
+   "slug": "longest-increasing-path-in-a-matrix",
+   "title": "Longest Increasing Path in a Matrix",
+   "diff": "H",
+   "topic": "2-D Dynamic Programming",
+   "url": "https://leetcode.com/problems/longest-increasing-path-in-a-matrix/",
+   "premium": false
+  },
+  {
+   "slug": "distinct-subsequences",
+   "title": "Distinct Subsequences",
+   "diff": "H",
+   "topic": "2-D Dynamic Programming",
+   "url": "https://leetcode.com/problems/distinct-subsequences/",
+   "premium": false
+  },
+  {
+   "slug": "edit-distance",
+   "title": "Edit Distance",
+   "diff": "M",
+   "topic": "2-D Dynamic Programming",
+   "url": "https://leetcode.com/problems/edit-distance/",
+   "premium": false
+  },
+  {
+   "slug": "burst-balloons",
+   "title": "Burst Balloons",
+   "diff": "H",
+   "topic": "2-D Dynamic Programming",
+   "url": "https://leetcode.com/problems/burst-balloons/",
+   "premium": false
+  },
+  {
+   "slug": "regular-expression-matching",
+   "title": "Regular Expression Matching",
+   "diff": "H",
+   "topic": "2-D Dynamic Programming",
+   "url": "https://leetcode.com/problems/regular-expression-matching/",
+   "premium": false
+  },
+  {
+   "slug": "rotate-image",
+   "title": "Rotate Image",
+   "diff": "M",
+   "topic": "Math & Geometry",
+   "url": "https://leetcode.com/problems/rotate-image/",
+   "premium": false
+  },
+  {
+   "slug": "spiral-matrix",
+   "title": "Spiral Matrix",
+   "diff": "M",
+   "topic": "Math & Geometry",
+   "url": "https://leetcode.com/problems/spiral-matrix/",
+   "premium": false
+  },
+  {
+   "slug": "set-matrix-zeroes",
+   "title": "Set Matrix Zeroes",
+   "diff": "M",
+   "topic": "Math & Geometry",
+   "url": "https://leetcode.com/problems/set-matrix-zeroes/",
+   "premium": false
+  },
+  {
+   "slug": "happy-number",
+   "title": "Happy Number",
+   "diff": "E",
+   "topic": "Math & Geometry",
+   "url": "https://leetcode.com/problems/happy-number/",
+   "premium": false
+  },
+  {
+   "slug": "plus-one",
+   "title": "Plus One",
+   "diff": "E",
+   "topic": "Math & Geometry",
+   "url": "https://leetcode.com/problems/plus-one/",
+   "premium": false
+  },
+  {
+   "slug": "powx-n",
+   "title": "Pow(x, n)",
+   "diff": "M",
+   "topic": "Math & Geometry",
+   "url": "https://leetcode.com/problems/powx-n/",
+   "premium": false
+  },
+  {
+   "slug": "multiply-strings",
+   "title": "Multiply Strings",
+   "diff": "M",
+   "topic": "Math & Geometry",
+   "url": "https://leetcode.com/problems/multiply-strings/",
+   "premium": false
+  },
+  {
+   "slug": "detect-squares",
+   "title": "Detect Squares",
+   "diff": "M",
+   "topic": "Math & Geometry",
+   "url": "https://leetcode.com/problems/detect-squares/",
+   "premium": false
+  },
+  {
+   "slug": "single-number",
+   "title": "Single Number",
+   "diff": "E",
+   "topic": "Bit Manipulation",
+   "url": "https://leetcode.com/problems/single-number/",
+   "premium": false
+  },
+  {
+   "slug": "number-of-1-bits",
+   "title": "Number of 1 Bits",
+   "diff": "E",
+   "topic": "Bit Manipulation",
+   "url": "https://leetcode.com/problems/number-of-1-bits/",
+   "premium": false
+  },
+  {
+   "slug": "counting-bits",
+   "title": "Counting Bits",
+   "diff": "E",
+   "topic": "Bit Manipulation",
+   "url": "https://leetcode.com/problems/counting-bits/",
+   "premium": false
+  },
+  {
+   "slug": "reverse-bits",
+   "title": "Reverse Bits",
+   "diff": "E",
+   "topic": "Bit Manipulation",
+   "url": "https://leetcode.com/problems/reverse-bits/",
+   "premium": false
+  },
+  {
+   "slug": "missing-number",
+   "title": "Missing Number",
+   "diff": "E",
+   "topic": "Bit Manipulation",
+   "url": "https://leetcode.com/problems/missing-number/",
+   "premium": false
+  },
+  {
+   "slug": "sum-of-two-integers",
+   "title": "Sum of Two Integers",
+   "diff": "M",
+   "topic": "Bit Manipulation",
+   "url": "https://leetcode.com/problems/sum-of-two-integers/",
+   "premium": false
+  },
+  {
+   "slug": "reverse-integer",
+   "title": "Reverse Integer",
+   "diff": "M",
+   "topic": "Bit Manipulation",
+   "url": "https://leetcode.com/problems/reverse-integer/",
+   "premium": false
+  }
+ ],
+ "days": [
+  {
+   "date": "2026-12-16",
+   "day": 1,
+   "weekday": "Wed",
+   "phase": "Winter break",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Contains Duplicate",
+     "topic": "Arrays & Hashing",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/contains-duplicate/",
+     "pid": "contains-duplicate"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Valid Anagram",
+     "topic": "Arrays & Hashing",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/valid-anagram/",
+     "pid": "valid-anagram"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Two Sum",
+     "topic": "Arrays & Hashing",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/two-sum/",
+     "pid": "two-sum"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Group Anagrams",
+     "topic": "Arrays & Hashing",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/group-anagrams/",
+     "pid": "group-anagrams"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Top K Frequent Elements",
+     "topic": "Arrays & Hashing",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/top-k-frequent-elements/",
+     "pid": "top-k-frequent-elements"
+    },
+    {
+     "cat": "sd",
+     "text": "How SD interviews work: Read: Introduction",
+     "url": "https://www.hellointerview.com/learn/system-design/in-a-hurry/introduction"
+    },
+    {
+     "cat": "sd",
+     "text": "How SD interviews work: Read: How to prepare",
+     "url": "https://www.hellointerview.com/learn/system-design/in-a-hurry/how-to-prepare"
+    },
+    {
+     "cat": "sd",
+     "text": "How SD interviews work: Watch: ByteByteGo \u2014 System Design Interview: A Step-By-Step Guide",
+     "url": "https://www.youtube.com/watch?v=i7twT3x5yv8"
+    },
+    {
+     "cat": "sd",
+     "text": "After: explain the concept to Claude in your own words + where you'd use it",
+     "url": null
+    },
+    {
+     "cat": "ai",
+     "text": "AI round (from scratch, 50 min): ask Claude for 'Library checkout service (due dates + late fees)'",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "day": 2,
+   "weekday": "Thu",
+   "phase": "Winter break",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Encode and Decode Strings",
+     "topic": "Arrays & Hashing",
+     "diff": "M",
+     "url": "https://neetcode.io/problems/string-encode-and-decode",
+     "pid": "encode-and-decode-strings"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Product of Array Except Self",
+     "topic": "Arrays & Hashing",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/product-of-array-except-self/",
+     "pid": "product-of-array-except-self"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Valid Sudoku",
+     "topic": "Arrays & Hashing",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/valid-sudoku/",
+     "pid": "valid-sudoku"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Contains Duplicate",
+     "topic": "Arrays & Hashing",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/contains-duplicate/",
+     "pid": "contains-duplicate"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Valid Anagram",
+     "topic": "Arrays & Hashing",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/valid-anagram/",
+     "pid": "valid-anagram"
+    },
+    {
+     "cat": "sd",
+     "text": "The delivery framework: Read: Delivery framework",
+     "url": "https://www.hellointerview.com/learn/system-design/in-a-hurry/delivery"
+    },
+    {
+     "cat": "sd",
+     "text": "The delivery framework: Read: Core concepts overview",
+     "url": "https://www.hellointerview.com/learn/system-design/in-a-hurry/core-concepts"
+    },
+    {
+     "cat": "sd",
+     "text": "After: explain the concept to Claude in your own words + where you'd use it",
+     "url": null
+    },
+    {
+     "cat": "lld",
+     "text": "OOP/LLD read: LLD: what it is + how it's graded",
+     "url": "https://www.hellointerview.com/learn/low-level-design/in-a-hurry/introduction"
+    },
+    {
+     "cat": "lld",
+     "text": "OOP/LLD timed (45 min): ask Claude for 'Parking lot'",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "day": 3,
+   "weekday": "Fri",
+   "phase": "Winter break",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Longest Consecutive Sequence",
+     "topic": "Arrays & Hashing",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/longest-consecutive-sequence/",
+     "pid": "longest-consecutive-sequence"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Valid Palindrome",
+     "topic": "Two Pointers",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/valid-palindrome/",
+     "pid": "valid-palindrome"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Two Sum II - Input Array Is Sorted",
+     "topic": "Two Pointers",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+     "pid": "two-sum-ii-input-array-is-sorted"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Two Sum",
+     "topic": "Arrays & Hashing",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/two-sum/",
+     "pid": "two-sum"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Group Anagrams",
+     "topic": "Arrays & Hashing",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/group-anagrams/",
+     "pid": "group-anagrams"
+    },
+    {
+     "cat": "sd",
+     "text": "Networking essentials: Read: Networking essentials",
+     "url": "https://www.hellointerview.com/learn/system-design/core-concepts/networking-essentials"
+    },
+    {
+     "cat": "sd",
+     "text": "Networking essentials: Watch: ByteByteGo videos on HTTP / TCP / DNS",
+     "url": "https://www.youtube.com/results?search_query=ByteByteGo+how+does+DNS+work+HTTP+TCP"
+    },
+    {
+     "cat": "sd",
+     "text": "After: explain the concept to Claude in your own words + where you'd use it",
+     "url": null
+    },
+    {
+     "cat": "live",
+     "text": "Live coding mock #1: ask Claude (or a friend) for a 50-min problem; plan 10 min first",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "day": 4,
+   "weekday": "Sat",
+   "phase": "Winter break",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "3Sum",
+     "topic": "Two Pointers",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/3sum/",
+     "pid": "3sum"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Container With Most Water",
+     "topic": "Two Pointers",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/container-with-most-water/",
+     "pid": "container-with-most-water"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Trapping Rain Water",
+     "topic": "Two Pointers",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/trapping-rain-water/",
+     "pid": "trapping-rain-water"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Top K Frequent Elements",
+     "topic": "Arrays & Hashing",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/top-k-frequent-elements/",
+     "pid": "top-k-frequent-elements"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Encode and Decode Strings",
+     "topic": "Arrays & Hashing",
+     "diff": "M",
+     "url": "https://neetcode.io/problems/string-encode-and-decode",
+     "pid": "encode-and-decode-strings"
+    },
+    {
+     "cat": "sd",
+     "text": "API design: Read: API design",
+     "url": "https://www.hellointerview.com/learn/system-design/core-concepts/api-design"
+    },
+    {
+     "cat": "sd",
+     "text": "API design: Watch: ByteByteGo REST vs GraphQL vs gRPC",
+     "url": "https://www.youtube.com/results?search_query=ByteByteGo+REST+GraphQL+gRPC"
+    },
+    {
+     "cat": "sd",
+     "text": "After: explain the concept to Claude in your own words + where you'd use it",
+     "url": null
+    },
+    {
+     "cat": "ai",
+     "text": "AI round (existing codebase, 60-90 min): RelayCRM: 2 frontend tickets (list + detail screens)",
+     "url": null
+    },
+    {
+     "cat": "behavioral",
+     "text": "Behavioral: Rewrite Tell Me About Yourself (45 s, no internship walkthrough) and say it out loud 3x",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "day": 5,
+   "weekday": "Sun",
+   "phase": "Winter break",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Product of Array Except Self",
+     "topic": "Arrays & Hashing",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/product-of-array-except-self/",
+     "pid": "product-of-array-except-self"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Valid Sudoku",
+     "topic": "Arrays & Hashing",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/valid-sudoku/",
+     "pid": "valid-sudoku"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Longest Consecutive Sequence",
+     "topic": "Arrays & Hashing",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/longest-consecutive-sequence/",
+     "pid": "longest-consecutive-sequence"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Valid Palindrome",
+     "topic": "Two Pointers",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/valid-palindrome/",
+     "pid": "valid-palindrome"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Two Sum II - Input Array Is Sorted",
+     "topic": "Two Pointers",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+     "pid": "two-sum-ii-input-array-is-sorted"
+    },
+    {
+     "cat": "review",
+     "text": "Weekly review: reread your weakness log, redo the 2 problems you struggled with most",
+     "url": null
+    },
+    {
+     "cat": "behavioral",
+     "text": "Behavioral: Story: the classifier you deleted (feedback / changed your mind). Say it out loud, time it",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "day": 6,
+   "weekday": "Mon",
+   "phase": "Winter break",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Best Time to Buy and Sell Stock",
+     "topic": "Sliding Window",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+     "pid": "best-time-to-buy-and-sell-stock"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Longest Substring Without Repeating Characters",
+     "topic": "Sliding Window",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+     "pid": "longest-substring-without-repeating-characters"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Longest Repeating Character Replacement",
+     "topic": "Sliding Window",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+     "pid": "longest-repeating-character-replacement"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "3Sum",
+     "topic": "Two Pointers",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/3sum/",
+     "pid": "3sum"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Container With Most Water",
+     "topic": "Two Pointers",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/container-with-most-water/",
+     "pid": "container-with-most-water"
+    },
+    {
+     "cat": "sd",
+     "text": "Data modeling: Read: Data modeling",
+     "url": "https://www.hellointerview.com/learn/system-design/core-concepts/data-modeling"
+    },
+    {
+     "cat": "sd",
+     "text": "Data modeling: Watch: SQL vs NoSQL",
+     "url": "https://www.youtube.com/results?search_query=ByteByteGo+SQL+vs+NoSQL"
+    },
+    {
+     "cat": "sd",
+     "text": "After: explain the concept to Claude in your own words + where you'd use it",
+     "url": null
+    },
+    {
+     "cat": "lld",
+     "text": "OOP/LLD read: LLD delivery framework",
+     "url": "https://www.hellointerview.com/learn/low-level-design/in-a-hurry/delivery"
+    },
+    {
+     "cat": "lld",
+     "text": "OOP/LLD timed (45 min): ask Claude for 'Connect Four'",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "day": 7,
+   "weekday": "Tue",
+   "phase": "Winter break",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Permutation in String",
+     "topic": "Sliding Window",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/permutation-in-string/",
+     "pid": "permutation-in-string"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Minimum Window Substring",
+     "topic": "Sliding Window",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/minimum-window-substring/",
+     "pid": "minimum-window-substring"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Sliding Window Maximum",
+     "topic": "Sliding Window",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/sliding-window-maximum/",
+     "pid": "sliding-window-maximum"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Trapping Rain Water",
+     "topic": "Two Pointers",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/trapping-rain-water/",
+     "pid": "trapping-rain-water"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Best Time to Buy and Sell Stock",
+     "topic": "Sliding Window",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+     "pid": "best-time-to-buy-and-sell-stock"
+    },
+    {
+     "cat": "sd",
+     "text": "Database indexing: Read: DB indexing",
+     "url": "https://www.hellointerview.com/learn/system-design/core-concepts/db-indexing"
+    },
+    {
+     "cat": "sd",
+     "text": "Database indexing: Watch: How database indexes work",
+     "url": "https://www.youtube.com/results?search_query=ByteByteGo+database+index+B-tree"
+    },
+    {
+     "cat": "sd",
+     "text": "After: explain the concept to Claude in your own words + where you'd use it",
+     "url": null
+    },
+    {
+     "cat": "live",
+     "text": "Live coding mock #2: ask Claude (or a friend) for a 50-min problem; plan 10 min first",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "day": 8,
+   "weekday": "Wed",
+   "phase": "Winter break",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Valid Parentheses",
+     "topic": "Stack",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/valid-parentheses/",
+     "pid": "valid-parentheses"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Min Stack",
+     "topic": "Stack",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/min-stack/",
+     "pid": "min-stack"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Evaluate Reverse Polish Notation",
+     "topic": "Stack",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
+     "pid": "evaluate-reverse-polish-notation"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Longest Substring Without Repeating Characters",
+     "topic": "Sliding Window",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+     "pid": "longest-substring-without-repeating-characters"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Longest Repeating Character Replacement",
+     "topic": "Sliding Window",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+     "pid": "longest-repeating-character-replacement"
+    },
+    {
+     "cat": "sd",
+     "text": "Caching: Read: Caching",
+     "url": "https://www.hellointerview.com/learn/system-design/core-concepts/caching"
+    },
+    {
+     "cat": "sd",
+     "text": "Caching: Watch: Caching strategies",
+     "url": "https://www.youtube.com/results?search_query=ByteByteGo+cache+strategies"
+    },
+    {
+     "cat": "sd",
+     "text": "After: explain the concept to Claude in your own words + where you'd use it",
+     "url": null
+    },
+    {
+     "cat": "ai",
+     "text": "AI round (from scratch, 50 min): ask Claude for 'Rate-limited public API with per-key quotas'",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "day": 9,
+   "weekday": "Thu",
+   "phase": "Winter break",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Generate Parentheses",
+     "topic": "Stack",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/generate-parentheses/",
+     "pid": "generate-parentheses"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Daily Temperatures",
+     "topic": "Stack",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/daily-temperatures/",
+     "pid": "daily-temperatures"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Car Fleet",
+     "topic": "Stack",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/car-fleet/",
+     "pid": "car-fleet"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Permutation in String",
+     "topic": "Sliding Window",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/permutation-in-string/",
+     "pid": "permutation-in-string"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Minimum Window Substring",
+     "topic": "Sliding Window",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/minimum-window-substring/",
+     "pid": "minimum-window-substring"
+    },
+    {
+     "cat": "sd",
+     "text": "Sharding & replication: Read: Sharding",
+     "url": "https://www.hellointerview.com/learn/system-design/core-concepts/sharding"
+    },
+    {
+     "cat": "sd",
+     "text": "Sharding & replication: Watch: Database sharding & replication",
+     "url": "https://www.youtube.com/results?search_query=ByteByteGo+database+sharding+replication"
+    },
+    {
+     "cat": "sd",
+     "text": "After: explain the concept to Claude in your own words + where you'd use it",
+     "url": null
+    },
+    {
+     "cat": "lld",
+     "text": "OOP/LLD read: OOP concepts",
+     "url": "https://www.hellointerview.com/learn/low-level-design/in-a-hurry/oop-concepts"
+    },
+    {
+     "cat": "lld",
+     "text": "OOP/LLD timed (45 min): ask Claude for 'Elevator system'",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "day": 10,
+   "weekday": "Fri",
+   "phase": "Winter break",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Largest Rectangle in Histogram",
+     "topic": "Stack",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/largest-rectangle-in-histogram/",
+     "pid": "largest-rectangle-in-histogram"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Binary Search",
+     "topic": "Binary Search",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/binary-search/",
+     "pid": "binary-search"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Search a 2D Matrix",
+     "topic": "Binary Search",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/search-a-2d-matrix/",
+     "pid": "search-a-2d-matrix"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Sliding Window Maximum",
+     "topic": "Sliding Window",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/sliding-window-maximum/",
+     "pid": "sliding-window-maximum"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Valid Parentheses",
+     "topic": "Stack",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/valid-parentheses/",
+     "pid": "valid-parentheses"
+    },
+    {
+     "cat": "sd",
+     "text": "Consistent hashing: Read: Consistent hashing",
+     "url": "https://www.hellointerview.com/learn/system-design/core-concepts/consistent-hashing"
+    },
+    {
+     "cat": "sd",
+     "text": "Consistent hashing: Watch: Consistent hashing",
+     "url": "https://www.youtube.com/results?search_query=ByteByteGo+consistent+hashing"
+    },
+    {
+     "cat": "sd",
+     "text": "After: explain the concept to Claude in your own words + where you'd use it",
+     "url": null
+    },
+    {
+     "cat": "live",
+     "text": "Live coding mock #3: ask Claude (or a friend) for a 50-min problem; plan 10 min first",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "day": 11,
+   "weekday": "Sat",
+   "phase": "Winter break",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Koko Eating Bananas",
+     "topic": "Binary Search",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/koko-eating-bananas/",
+     "pid": "koko-eating-bananas"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Find Minimum in Rotated Sorted Array",
+     "topic": "Binary Search",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+     "pid": "find-minimum-in-rotated-sorted-array"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Search in Rotated Sorted Array",
+     "topic": "Binary Search",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+     "pid": "search-in-rotated-sorted-array"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Min Stack",
+     "topic": "Stack",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/min-stack/",
+     "pid": "min-stack"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Evaluate Reverse Polish Notation",
+     "topic": "Stack",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
+     "pid": "evaluate-reverse-polish-notation"
+    },
+    {
+     "cat": "sd",
+     "text": "CAP theorem & consistency: Read: CAP theorem",
+     "url": "https://www.hellointerview.com/learn/system-design/core-concepts/cap-theorem"
+    },
+    {
+     "cat": "sd",
+     "text": "CAP theorem & consistency: Watch: CAP theorem",
+     "url": "https://www.youtube.com/results?search_query=ByteByteGo+CAP+theorem"
+    },
+    {
+     "cat": "sd",
+     "text": "After: explain the concept to Claude in your own words + where you'd use it",
+     "url": null
+    },
+    {
+     "cat": "ai",
+     "text": "AI round (existing codebase, 60-90 min): airlock: next milestone ticket",
+     "url": null
+    },
+    {
+     "cat": "behavioral",
+     "text": "Behavioral: Story: the answer that only looked real (something broke / quality)",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "day": 12,
+   "weekday": "Sun",
+   "phase": "Winter break",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Generate Parentheses",
+     "topic": "Stack",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/generate-parentheses/",
+     "pid": "generate-parentheses"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Daily Temperatures",
+     "topic": "Stack",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/daily-temperatures/",
+     "pid": "daily-temperatures"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Car Fleet",
+     "topic": "Stack",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/car-fleet/",
+     "pid": "car-fleet"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Largest Rectangle in Histogram",
+     "topic": "Stack",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/largest-rectangle-in-histogram/",
+     "pid": "largest-rectangle-in-histogram"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Binary Search",
+     "topic": "Binary Search",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/binary-search/",
+     "pid": "binary-search"
+    },
+    {
+     "cat": "review",
+     "text": "Weekly review: reread your weakness log, redo the 2 problems you struggled with most",
+     "url": null
+    },
+    {
+     "cat": "behavioral",
+     "text": "Behavioral: NEW story: a setback and what you changed after it (failure / resilience)",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "day": 13,
+   "weekday": "Mon",
+   "phase": "Winter break",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Time Based Key-Value Store",
+     "topic": "Binary Search",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/time-based-key-value-store/",
+     "pid": "time-based-key-value-store"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Median of Two Sorted Arrays",
+     "topic": "Binary Search",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+     "pid": "median-of-two-sorted-arrays"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Reverse Linked List",
+     "topic": "Linked List",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/reverse-linked-list/",
+     "pid": "reverse-linked-list"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Search a 2D Matrix",
+     "topic": "Binary Search",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/search-a-2d-matrix/",
+     "pid": "search-a-2d-matrix"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Koko Eating Bananas",
+     "topic": "Binary Search",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/koko-eating-bananas/",
+     "pid": "koko-eating-bananas"
+    },
+    {
+     "cat": "sd",
+     "text": "Numbers to know + key technologies: Read: Numbers to know",
+     "url": "https://www.hellointerview.com/learn/system-design/core-concepts/numbers-to-know"
+    },
+    {
+     "cat": "sd",
+     "text": "Numbers to know + key technologies: Read: Key technologies",
+     "url": "https://www.hellointerview.com/learn/system-design/in-a-hurry/key-technologies"
+    },
+    {
+     "cat": "sd",
+     "text": "After: explain the concept to Claude in your own words + where you'd use it",
+     "url": null
+    },
+    {
+     "cat": "lld",
+     "text": "OOP/LLD read: Design principles (SOLID etc.)",
+     "url": "https://www.hellointerview.com/learn/low-level-design/in-a-hurry/design-principles"
+    },
+    {
+     "cat": "lld",
+     "text": "OOP/LLD timed (45 min): ask Claude for 'Amazon locker'",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "day": 14,
+   "weekday": "Tue",
+   "phase": "Winter break",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Merge Two Sorted Lists",
+     "topic": "Linked List",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/merge-two-sorted-lists/",
+     "pid": "merge-two-sorted-lists"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Linked List Cycle",
+     "topic": "Linked List",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/linked-list-cycle/",
+     "pid": "linked-list-cycle"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Reorder List",
+     "topic": "Linked List",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/reorder-list/",
+     "pid": "reorder-list"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Find Minimum in Rotated Sorted Array",
+     "topic": "Binary Search",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+     "pid": "find-minimum-in-rotated-sorted-array"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Search in Rotated Sorted Array",
+     "topic": "Binary Search",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+     "pid": "search-in-rotated-sorted-array"
+    },
+    {
+     "cat": "sd",
+     "text": "Load balancers, API gateways, CDNs: Read: API gateway",
+     "url": "https://www.hellointerview.com/learn/system-design/deep-dives/api-gateway"
+    },
+    {
+     "cat": "sd",
+     "text": "Load balancers, API gateways, CDNs: Watch: Load balancers & CDNs",
+     "url": "https://www.youtube.com/results?search_query=ByteByteGo+load+balancer+CDN"
+    },
+    {
+     "cat": "sd",
+     "text": "After: explain the concept to Claude in your own words + where you'd use it",
+     "url": null
+    },
+    {
+     "cat": "live",
+     "text": "Live coding mock #4: ask Claude (or a friend) for a 50-min problem; plan 10 min first",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "day": 15,
+   "weekday": "Wed",
+   "phase": "Winter break",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Remove Nth Node From End of List",
+     "topic": "Linked List",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+     "pid": "remove-nth-node-from-end-of-list"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Copy List with Random Pointer",
+     "topic": "Linked List",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/copy-list-with-random-pointer/",
+     "pid": "copy-list-with-random-pointer"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Add Two Numbers",
+     "topic": "Linked List",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/add-two-numbers/",
+     "pid": "add-two-numbers"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Time Based Key-Value Store",
+     "topic": "Binary Search",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/time-based-key-value-store/",
+     "pid": "time-based-key-value-store"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Median of Two Sorted Arrays",
+     "topic": "Binary Search",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+     "pid": "median-of-two-sorted-arrays"
+    },
+    {
+     "cat": "sd",
+     "text": "Redis: Read: Redis deep dive",
+     "url": "https://www.hellointerview.com/learn/system-design/deep-dives/redis"
+    },
+    {
+     "cat": "sd",
+     "text": "After: explain the concept to Claude in your own words + where you'd use it",
+     "url": null
+    },
+    {
+     "cat": "ai",
+     "text": "AI round (from scratch, 50 min): ask Claude for 'Package tracking service with status webhooks'",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "day": 16,
+   "weekday": "Thu",
+   "phase": "Winter break",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Find the Duplicate Number",
+     "topic": "Linked List",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/find-the-duplicate-number/",
+     "pid": "find-the-duplicate-number"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "LRU Cache",
+     "topic": "Linked List",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/lru-cache/",
+     "pid": "lru-cache"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Merge k Sorted Lists",
+     "topic": "Linked List",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/merge-k-sorted-lists/",
+     "pid": "merge-k-sorted-lists"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Reverse Linked List",
+     "topic": "Linked List",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/reverse-linked-list/",
+     "pid": "reverse-linked-list"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Merge Two Sorted Lists",
+     "topic": "Linked List",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/merge-two-sorted-lists/",
+     "pid": "merge-two-sorted-lists"
+    },
+    {
+     "cat": "sd",
+     "text": "Postgres: Read: Postgres deep dive",
+     "url": "https://www.hellointerview.com/learn/system-design/deep-dives/postgres"
+    },
+    {
+     "cat": "sd",
+     "text": "After: explain the concept to Claude in your own words + where you'd use it",
+     "url": null
+    },
+    {
+     "cat": "lld",
+     "text": "OOP/LLD read: Design patterns",
+     "url": "https://www.hellointerview.com/learn/low-level-design/in-a-hurry/patterns"
+    },
+    {
+     "cat": "lld",
+     "text": "OOP/LLD timed (45 min): ask Claude for 'In-memory file system'",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "day": 17,
+   "weekday": "Fri",
+   "phase": "Winter break",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Reverse Nodes in k-Group",
+     "topic": "Linked List",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+     "pid": "reverse-nodes-in-k-group"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Insert Interval",
+     "topic": "Intervals",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/insert-interval/",
+     "pid": "insert-interval"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Merge Intervals",
+     "topic": "Intervals",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/merge-intervals/",
+     "pid": "merge-intervals"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Linked List Cycle",
+     "topic": "Linked List",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/linked-list-cycle/",
+     "pid": "linked-list-cycle"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Reorder List",
+     "topic": "Linked List",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/reorder-list/",
+     "pid": "reorder-list"
+    },
+    {
+     "cat": "sd",
+     "text": "Kafka & message queues: Read: Kafka deep dive",
+     "url": "https://www.hellointerview.com/learn/system-design/deep-dives/kafka"
+    },
+    {
+     "cat": "sd",
+     "text": "Kafka & message queues: Watch: Message queues",
+     "url": "https://www.youtube.com/results?search_query=ByteByteGo+message+queue+kafka"
+    },
+    {
+     "cat": "sd",
+     "text": "After: explain the concept to Claude in your own words + where you'd use it",
+     "url": null
+    },
+    {
+     "cat": "live",
+     "text": "Live coding mock #5: ask Claude (or a friend) for a 50-min problem; plan 10 min first",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "day": 18,
+   "weekday": "Sat",
+   "phase": "Winter break",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Non-overlapping Intervals",
+     "topic": "Intervals",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/non-overlapping-intervals/",
+     "pid": "non-overlapping-intervals"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Meeting Rooms",
+     "topic": "Intervals",
+     "diff": "E",
+     "url": "https://neetcode.io/problems/meeting-schedule",
+     "pid": "meeting-rooms"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Meeting Rooms II",
+     "topic": "Intervals",
+     "diff": "M",
+     "url": "https://neetcode.io/problems/meeting-schedule-ii",
+     "pid": "meeting-rooms-ii"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Contains Duplicate",
+     "topic": "Arrays & Hashing",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/contains-duplicate/",
+     "pid": "contains-duplicate"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Valid Anagram",
+     "topic": "Arrays & Hashing",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/valid-anagram/",
+     "pid": "valid-anagram"
+    },
+    {
+     "cat": "sd",
+     "text": "DynamoDB & Cassandra: Read: DynamoDB",
+     "url": "https://www.hellointerview.com/learn/system-design/deep-dives/dynamodb"
+    },
+    {
+     "cat": "sd",
+     "text": "DynamoDB & Cassandra: Read: Cassandra",
+     "url": "https://www.hellointerview.com/learn/system-design/deep-dives/cassandra"
+    },
+    {
+     "cat": "sd",
+     "text": "After: explain the concept to Claude in your own words + where you'd use it",
+     "url": null
+    },
+    {
+     "cat": "ai",
+     "text": "AI round (existing codebase, 60-90 min): Ask Claude for a 3-ticket bug-fix set in a seeded repo",
+     "url": null
+    },
+    {
+     "cat": "behavioral",
+     "text": "Behavioral: Story: owning the Morgan Stanley backend (most technical project / deep dive)",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "day": 19,
+   "weekday": "Sun",
+   "phase": "Winter break",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Remove Nth Node From End of List",
+     "topic": "Linked List",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+     "pid": "remove-nth-node-from-end-of-list"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Copy List with Random Pointer",
+     "topic": "Linked List",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/copy-list-with-random-pointer/",
+     "pid": "copy-list-with-random-pointer"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Add Two Numbers",
+     "topic": "Linked List",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/add-two-numbers/",
+     "pid": "add-two-numbers"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Two Sum",
+     "topic": "Arrays & Hashing",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/two-sum/",
+     "pid": "two-sum"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Group Anagrams",
+     "topic": "Arrays & Hashing",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/group-anagrams/",
+     "pid": "group-anagrams"
+    },
+    {
+     "cat": "review",
+     "text": "Weekly review: reread your weakness log, redo the 2 problems you struggled with most",
+     "url": null
+    },
+    {
+     "cat": "behavioral",
+     "text": "Behavioral: Find a REAL teammate-conflict story and write it in STAR form",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "day": 20,
+   "weekday": "Mon",
+   "phase": "Winter break",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Minimum Interval to Include Each Query",
+     "topic": "Intervals",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/minimum-interval-to-include-each-query/",
+     "pid": "minimum-interval-to-include-each-query"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Invert Binary Tree",
+     "topic": "Trees",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/invert-binary-tree/",
+     "pid": "invert-binary-tree"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Maximum Depth of Binary Tree",
+     "topic": "Trees",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
+     "pid": "maximum-depth-of-binary-tree"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Find the Duplicate Number",
+     "topic": "Linked List",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/find-the-duplicate-number/",
+     "pid": "find-the-duplicate-number"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "LRU Cache",
+     "topic": "Linked List",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/lru-cache/",
+     "pid": "lru-cache"
+    },
+    {
+     "cat": "sd",
+     "text": "Pattern: scaling reads: Read: Scaling reads",
+     "url": "https://www.hellointerview.com/learn/system-design/patterns/scaling-reads"
+    },
+    {
+     "cat": "sd",
+     "text": "After: explain the concept to Claude in your own words + where you'd use it",
+     "url": null
+    },
+    {
+     "cat": "lld",
+     "text": "OOP/LLD read: Concurrency intro",
+     "url": "https://www.hellointerview.com/learn/low-level-design/concurrency/intro"
+    },
+    {
+     "cat": "lld",
+     "text": "OOP/LLD timed (45 min): ask Claude for 'Movie ticket booking (BookMyShow)'",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "day": 21,
+   "weekday": "Tue",
+   "phase": "Winter break",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Diameter of Binary Tree",
+     "topic": "Trees",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/diameter-of-binary-tree/",
+     "pid": "diameter-of-binary-tree"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Balanced Binary Tree",
+     "topic": "Trees",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/balanced-binary-tree/",
+     "pid": "balanced-binary-tree"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Same Tree",
+     "topic": "Trees",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/same-tree/",
+     "pid": "same-tree"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Merge k Sorted Lists",
+     "topic": "Linked List",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/merge-k-sorted-lists/",
+     "pid": "merge-k-sorted-lists"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Top K Frequent Elements",
+     "topic": "Arrays & Hashing",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/top-k-frequent-elements/",
+     "pid": "top-k-frequent-elements"
+    },
+    {
+     "cat": "sd",
+     "text": "Pattern: scaling writes: Read: Scaling writes",
+     "url": "https://www.hellointerview.com/learn/system-design/patterns/scaling-writes"
+    },
+    {
+     "cat": "sd",
+     "text": "After: explain the concept to Claude in your own words + where you'd use it",
+     "url": null
+    },
+    {
+     "cat": "live",
+     "text": "Live coding mock #6: ask Claude (or a friend) for a 50-min problem; plan 10 min first",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "day": 22,
+   "weekday": "Wed",
+   "phase": "Winter break",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Subtree of Another Tree",
+     "topic": "Trees",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/subtree-of-another-tree/",
+     "pid": "subtree-of-another-tree"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Lowest Common Ancestor of a Binary Search Tree",
+     "topic": "Trees",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/",
+     "pid": "lowest-common-ancestor-of-a-binary-search-tree"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Binary Tree Level Order Traversal",
+     "topic": "Trees",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+     "pid": "binary-tree-level-order-traversal"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Encode and Decode Strings",
+     "topic": "Arrays & Hashing",
+     "diff": "M",
+     "url": "https://neetcode.io/problems/string-encode-and-decode",
+     "pid": "encode-and-decode-strings"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Reverse Nodes in k-Group",
+     "topic": "Linked List",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+     "pid": "reverse-nodes-in-k-group"
+    },
+    {
+     "cat": "sd",
+     "text": "Pattern: real-time updates: Read: Real-time updates",
+     "url": "https://www.hellointerview.com/learn/system-design/patterns/realtime-updates"
+    },
+    {
+     "cat": "sd",
+     "text": "After: explain the concept to Claude in your own words + where you'd use it",
+     "url": null
+    },
+    {
+     "cat": "ai",
+     "text": "AI round (from scratch, 50 min): ask Claude for 'Inventory reservation with holds that expire'",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "day": 23,
+   "weekday": "Thu",
+   "phase": "Winter break",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Binary Tree Right Side View",
+     "topic": "Trees",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/binary-tree-right-side-view/",
+     "pid": "binary-tree-right-side-view"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Count Good Nodes in Binary Tree",
+     "topic": "Trees",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/count-good-nodes-in-binary-tree/",
+     "pid": "count-good-nodes-in-binary-tree"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Validate Binary Search Tree",
+     "topic": "Trees",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/validate-binary-search-tree/",
+     "pid": "validate-binary-search-tree"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Insert Interval",
+     "topic": "Intervals",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/insert-interval/",
+     "pid": "insert-interval"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Merge Intervals",
+     "topic": "Intervals",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/merge-intervals/",
+     "pid": "merge-intervals"
+    },
+    {
+     "cat": "sd",
+     "text": "Pattern: dealing with contention: Read: Dealing with contention",
+     "url": "https://www.hellointerview.com/learn/system-design/patterns/dealing-with-contention"
+    },
+    {
+     "cat": "sd",
+     "text": "After: explain the concept to Claude in your own words + where you'd use it",
+     "url": null
+    },
+    {
+     "cat": "lld",
+     "text": "OOP/LLD read: Concurrency: correctness",
+     "url": "https://www.hellointerview.com/learn/low-level-design/concurrency/correctness"
+    },
+    {
+     "cat": "lld",
+     "text": "OOP/LLD timed (45 min): ask Claude for 'Logging service'",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "day": 24,
+   "weekday": "Fri",
+   "phase": "Winter break",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Kth Smallest Element in a BST",
+     "topic": "Trees",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
+     "pid": "kth-smallest-element-in-a-bst"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Construct Binary Tree from Preorder and Inorder Traversal",
+     "topic": "Trees",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
+     "pid": "construct-binary-tree-from-preorder-and-inorder-traversal"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Binary Tree Maximum Path Sum",
+     "topic": "Trees",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
+     "pid": "binary-tree-maximum-path-sum"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Product of Array Except Self",
+     "topic": "Arrays & Hashing",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/product-of-array-except-self/",
+     "pid": "product-of-array-except-self"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Valid Sudoku",
+     "topic": "Arrays & Hashing",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/valid-sudoku/",
+     "pid": "valid-sudoku"
+    },
+    {
+     "cat": "sd",
+     "text": "Pattern: multi-step processes: Read: Multi-step processes",
+     "url": "https://www.hellointerview.com/learn/system-design/patterns/multi-step-processes"
+    },
+    {
+     "cat": "sd",
+     "text": "After: explain the concept to Claude in your own words + where you'd use it",
+     "url": null
+    },
+    {
+     "cat": "live",
+     "text": "Live coding mock #7: ask Claude (or a friend) for a 50-min problem; plan 10 min first",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "day": 25,
+   "weekday": "Sat",
+   "phase": "Winter break",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Serialize and Deserialize Binary Tree",
+     "topic": "Trees",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/",
+     "pid": "serialize-and-deserialize-binary-tree"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Kth Largest Element in a Stream",
+     "topic": "Heap / Priority Queue",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/kth-largest-element-in-a-stream/",
+     "pid": "kth-largest-element-in-a-stream"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Last Stone Weight",
+     "topic": "Heap / Priority Queue",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/last-stone-weight/",
+     "pid": "last-stone-weight"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Longest Consecutive Sequence",
+     "topic": "Arrays & Hashing",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/longest-consecutive-sequence/",
+     "pid": "longest-consecutive-sequence"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Valid Palindrome",
+     "topic": "Two Pointers",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/valid-palindrome/",
+     "pid": "valid-palindrome"
+    },
+    {
+     "cat": "sd",
+     "text": "Pattern: large blobs + long-running tasks: Read: Large blobs",
+     "url": "https://www.hellointerview.com/learn/system-design/patterns/large-blobs"
+    },
+    {
+     "cat": "sd",
+     "text": "Pattern: large blobs + long-running tasks: Read: Long-running tasks",
+     "url": "https://www.hellointerview.com/learn/system-design/patterns/long-running-tasks"
+    },
+    {
+     "cat": "sd",
+     "text": "After: explain the concept to Claude in your own words + where you'd use it",
+     "url": null
+    },
+    {
+     "cat": "ai",
+     "text": "AI round (existing codebase, 60-90 min): RelayCRM: add pagination + filtering ticket with tests",
+     "url": null
+    },
+    {
+     "cat": "behavioral",
+     "text": "Behavioral: Story: leadership (STAT/ISO or the problem-solving group you started)",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-10",
+   "day": 26,
+   "weekday": "Sun",
+   "phase": "Winter break",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Two Sum II - Input Array Is Sorted",
+     "topic": "Two Pointers",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+     "pid": "two-sum-ii-input-array-is-sorted"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Non-overlapping Intervals",
+     "topic": "Intervals",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/non-overlapping-intervals/",
+     "pid": "non-overlapping-intervals"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Meeting Rooms",
+     "topic": "Intervals",
+     "diff": "E",
+     "url": "https://neetcode.io/problems/meeting-schedule",
+     "pid": "meeting-rooms"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Meeting Rooms II",
+     "topic": "Intervals",
+     "diff": "M",
+     "url": "https://neetcode.io/problems/meeting-schedule-ii",
+     "pid": "meeting-rooms-ii"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "3Sum",
+     "topic": "Two Pointers",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/3sum/",
+     "pid": "3sum"
+    },
+    {
+     "cat": "review",
+     "text": "Weekly review: reread your weakness log, redo the 2 problems you struggled with most",
+     "url": null
+    },
+    {
+     "cat": "behavioral",
+     "text": "Behavioral: Story: learning Scala fast (learning quickly)",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-11",
+   "day": 27,
+   "weekday": "Mon",
+   "phase": "Winter break",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "K Closest Points to Origin",
+     "topic": "Heap / Priority Queue",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/k-closest-points-to-origin/",
+     "pid": "k-closest-points-to-origin"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Kth Largest Element in an Array",
+     "topic": "Heap / Priority Queue",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+     "pid": "kth-largest-element-in-an-array"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Task Scheduler",
+     "topic": "Heap / Priority Queue",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/task-scheduler/",
+     "pid": "task-scheduler"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Container With Most Water",
+     "topic": "Two Pointers",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/container-with-most-water/",
+     "pid": "container-with-most-water"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Trapping Rain Water",
+     "topic": "Two Pointers",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/trapping-rain-water/",
+     "pid": "trapping-rain-water"
+    },
+    {
+     "cat": "sd",
+     "text": "System design mock: URL shortener (Bitly) \u2014 design it yourself with Claude (45 min) BEFORE reading",
+     "url": null
+    },
+    {
+     "cat": "sd",
+     "text": "Then read/watch the breakdown: URL shortener (Bitly)",
+     "url": "https://www.hellointerview.com/learn/system-design/problem-breakdowns/bitly"
+    },
+    {
+     "cat": "lld",
+     "text": "OOP/LLD read: Concurrency: coordination",
+     "url": "https://www.hellointerview.com/learn/low-level-design/concurrency/coordination"
+    },
+    {
+     "cat": "lld",
+     "text": "OOP/LLD timed (45 min): ask Claude for 'Rate limiter (classes)'",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-12",
+   "day": 28,
+   "weekday": "Tue",
+   "phase": "Winter break",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Design Twitter",
+     "topic": "Heap / Priority Queue",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/design-twitter/",
+     "pid": "design-twitter"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Find Median from Data Stream",
+     "topic": "Heap / Priority Queue",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/find-median-from-data-stream/",
+     "pid": "find-median-from-data-stream"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Maximum Subarray",
+     "topic": "Greedy",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/maximum-subarray/",
+     "pid": "maximum-subarray"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Best Time to Buy and Sell Stock",
+     "topic": "Sliding Window",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+     "pid": "best-time-to-buy-and-sell-stock"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Minimum Interval to Include Each Query",
+     "topic": "Intervals",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/minimum-interval-to-include-each-query/",
+     "pid": "minimum-interval-to-include-each-query"
+    },
+    {
+     "cat": "live",
+     "text": "Live coding mock #8: ask Claude (or a friend) for a 50-min problem; plan 10 min first",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-13",
+   "day": 29,
+   "weekday": "Wed",
+   "phase": "Winter break",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Jump Game",
+     "topic": "Greedy",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/jump-game/",
+     "pid": "jump-game"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Jump Game II",
+     "topic": "Greedy",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/jump-game-ii/",
+     "pid": "jump-game-ii"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Gas Station",
+     "topic": "Greedy",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/gas-station/",
+     "pid": "gas-station"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Invert Binary Tree",
+     "topic": "Trees",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/invert-binary-tree/",
+     "pid": "invert-binary-tree"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Maximum Depth of Binary Tree",
+     "topic": "Trees",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
+     "pid": "maximum-depth-of-binary-tree"
+    },
+    {
+     "cat": "sd",
+     "text": "System design mock: Distributed rate limiter \u2014 design it yourself with Claude (45 min) BEFORE reading",
+     "url": null
+    },
+    {
+     "cat": "sd",
+     "text": "Then read/watch the breakdown: Distributed rate limiter",
+     "url": "https://www.hellointerview.com/learn/system-design/problem-breakdowns/distributed-rate-limiter"
+    },
+    {
+     "cat": "ai",
+     "text": "AI round (from scratch, 50 min): ask Claude for 'Referral credits system'",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-14",
+   "day": 30,
+   "weekday": "Thu",
+   "phase": "Winter break",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Hand of Straights",
+     "topic": "Greedy",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/hand-of-straights/",
+     "pid": "hand-of-straights"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Merge Triplets to Form Target Triplet",
+     "topic": "Greedy",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/merge-triplets-to-form-target-triplet/",
+     "pid": "merge-triplets-to-form-target-triplet"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Partition Labels",
+     "topic": "Greedy",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/partition-labels/",
+     "pid": "partition-labels"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Longest Substring Without Repeating Characters",
+     "topic": "Sliding Window",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+     "pid": "longest-substring-without-repeating-characters"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Longest Repeating Character Replacement",
+     "topic": "Sliding Window",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+     "pid": "longest-repeating-character-replacement"
+    },
+    {
+     "cat": "lld",
+     "text": "OOP/LLD timed (45 min): ask Claude for 'Inventory management'",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-15",
+   "day": 31,
+   "weekday": "Fri",
+   "phase": "Winter break",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Valid Parenthesis String",
+     "topic": "Greedy",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/valid-parenthesis-string/",
+     "pid": "valid-parenthesis-string"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Subsets",
+     "topic": "Backtracking",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/subsets/",
+     "pid": "subsets"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Combination Sum",
+     "topic": "Backtracking",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/combination-sum/",
+     "pid": "combination-sum"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Diameter of Binary Tree",
+     "topic": "Trees",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/diameter-of-binary-tree/",
+     "pid": "diameter-of-binary-tree"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Balanced Binary Tree",
+     "topic": "Trees",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/balanced-binary-tree/",
+     "pid": "balanced-binary-tree"
+    },
+    {
+     "cat": "sd",
+     "text": "System design mock: Gopuff (local delivery) \u2014 design it yourself with Claude (45 min) BEFORE reading",
+     "url": null
+    },
+    {
+     "cat": "sd",
+     "text": "Then read/watch the breakdown: Gopuff (local delivery)",
+     "url": "https://www.hellointerview.com/learn/system-design/problem-breakdowns/gopuff"
+    },
+    {
+     "cat": "live",
+     "text": "Live coding mock #9: ask Claude (or a friend) for a 50-min problem; plan 10 min first",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-16",
+   "day": 32,
+   "weekday": "Sat",
+   "phase": "Winter break",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Combination Sum II",
+     "topic": "Backtracking",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/combination-sum-ii/",
+     "pid": "combination-sum-ii"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Permutations",
+     "topic": "Backtracking",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/permutations/",
+     "pid": "permutations"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Subsets II",
+     "topic": "Backtracking",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/subsets-ii/",
+     "pid": "subsets-ii"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Same Tree",
+     "topic": "Trees",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/same-tree/",
+     "pid": "same-tree"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Permutation in String",
+     "topic": "Sliding Window",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/permutation-in-string/",
+     "pid": "permutation-in-string"
+    },
+    {
+     "cat": "ai",
+     "text": "AI round (existing codebase, 60-90 min): Open source: pick a 'good first issue' and fix it",
+     "url": null
+    },
+    {
+     "cat": "behavioral",
+     "text": "Behavioral: Practice: 'Why this company?' for 3 target companies",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-17",
+   "day": 33,
+   "weekday": "Sun",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Minimum Window Substring",
+     "topic": "Sliding Window",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/minimum-window-substring/",
+     "pid": "minimum-window-substring"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Subtree of Another Tree",
+     "topic": "Trees",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/subtree-of-another-tree/",
+     "pid": "subtree-of-another-tree"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Lowest Common Ancestor of a Binary Search Tree",
+     "topic": "Trees",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/",
+     "pid": "lowest-common-ancestor-of-a-binary-search-tree"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Binary Tree Level Order Traversal",
+     "topic": "Trees",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+     "pid": "binary-tree-level-order-traversal"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Sliding Window Maximum",
+     "topic": "Sliding Window",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/sliding-window-maximum/",
+     "pid": "sliding-window-maximum"
+    },
+    {
+     "cat": "review",
+     "text": "Weekly review: reread your weakness log, redo the 2 problems you struggled with most",
+     "url": null
+    },
+    {
+     "cat": "behavioral",
+     "text": "Behavioral: Practice: strengths & weaknesses, out loud, record yourself",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-18",
+   "day": 34,
+   "weekday": "Mon",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Word Search",
+     "topic": "Backtracking",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/word-search/",
+     "pid": "word-search"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Palindrome Partitioning",
+     "topic": "Backtracking",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/palindrome-partitioning/",
+     "pid": "palindrome-partitioning"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Letter Combinations of a Phone Number",
+     "topic": "Backtracking",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/",
+     "pid": "letter-combinations-of-a-phone-number"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Valid Parentheses",
+     "topic": "Stack",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/valid-parentheses/",
+     "pid": "valid-parentheses"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Binary Tree Right Side View",
+     "topic": "Trees",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/binary-tree-right-side-view/",
+     "pid": "binary-tree-right-side-view"
+    },
+    {
+     "cat": "sd",
+     "text": "System design mock: Ticketmaster \u2014 design it yourself with Claude (45 min) BEFORE reading",
+     "url": null
+    },
+    {
+     "cat": "sd",
+     "text": "Then read/watch the breakdown: Ticketmaster",
+     "url": "https://www.hellointerview.com/learn/system-design/problem-breakdowns/ticketmaster"
+    },
+    {
+     "cat": "lld",
+     "text": "OOP/LLD timed (45 min): ask Claude for 'Vending machine'",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-19",
+   "day": 35,
+   "weekday": "Tue",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "N-Queens",
+     "topic": "Backtracking",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/n-queens/",
+     "pid": "n-queens"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Implement Trie (Prefix Tree)",
+     "topic": "Tries",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/implement-trie-prefix-tree/",
+     "pid": "implement-trie-prefix-tree"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Design Add and Search Words Data Structure",
+     "topic": "Tries",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/design-add-and-search-words-data-structure/",
+     "pid": "design-add-and-search-words-data-structure"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Count Good Nodes in Binary Tree",
+     "topic": "Trees",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/count-good-nodes-in-binary-tree/",
+     "pid": "count-good-nodes-in-binary-tree"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Validate Binary Search Tree",
+     "topic": "Trees",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/validate-binary-search-tree/",
+     "pid": "validate-binary-search-tree"
+    },
+    {
+     "cat": "live",
+     "text": "Live coding mock #10: ask Claude (or a friend) for a 50-min problem; plan 10 min first",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-20",
+   "day": 36,
+   "weekday": "Wed",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Word Search II",
+     "topic": "Tries",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/word-search-ii/",
+     "pid": "word-search-ii"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Number of Islands",
+     "topic": "Graphs",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/number-of-islands/",
+     "pid": "number-of-islands"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Max Area of Island",
+     "topic": "Graphs",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/max-area-of-island/",
+     "pid": "max-area-of-island"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Min Stack",
+     "topic": "Stack",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/min-stack/",
+     "pid": "min-stack"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Evaluate Reverse Polish Notation",
+     "topic": "Stack",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
+     "pid": "evaluate-reverse-polish-notation"
+    },
+    {
+     "cat": "sd",
+     "text": "System design mock: Uber (ride matching) \u2014 design it yourself with Claude (45 min) BEFORE reading",
+     "url": null
+    },
+    {
+     "cat": "sd",
+     "text": "Then read/watch the breakdown: Uber (ride matching)",
+     "url": "https://www.hellointerview.com/learn/system-design/problem-breakdowns/uber"
+    },
+    {
+     "cat": "ai",
+     "text": "AI round (from scratch, 50 min): ask Claude for 'Gym class booking with capacity limits'",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-21",
+   "day": 37,
+   "weekday": "Thu",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Clone Graph",
+     "topic": "Graphs",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/clone-graph/",
+     "pid": "clone-graph"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Walls and Gates (Islands and Treasure)",
+     "topic": "Graphs",
+     "diff": "M",
+     "url": "https://neetcode.io/problems/islands-and-treasure",
+     "pid": "walls-and-gates"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Rotting Oranges",
+     "topic": "Graphs",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/rotting-oranges/",
+     "pid": "rotting-oranges"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Kth Smallest Element in a BST",
+     "topic": "Trees",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
+     "pid": "kth-smallest-element-in-a-bst"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Construct Binary Tree from Preorder and Inorder Traversal",
+     "topic": "Trees",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
+     "pid": "construct-binary-tree-from-preorder-and-inorder-traversal"
+    },
+    {
+     "cat": "lld",
+     "text": "OOP/LLD timed (45 min): ask Claude for 'LRU cache with TTL'",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-22",
+   "day": 38,
+   "weekday": "Fri",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Pacific Atlantic Water Flow",
+     "topic": "Graphs",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/pacific-atlantic-water-flow/",
+     "pid": "pacific-atlantic-water-flow"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Surrounded Regions",
+     "topic": "Graphs",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/surrounded-regions/",
+     "pid": "surrounded-regions"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Course Schedule",
+     "topic": "Graphs",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/course-schedule/",
+     "pid": "course-schedule"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Binary Tree Maximum Path Sum",
+     "topic": "Trees",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
+     "pid": "binary-tree-maximum-path-sum"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Generate Parentheses",
+     "topic": "Stack",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/generate-parentheses/",
+     "pid": "generate-parentheses"
+    },
+    {
+     "cat": "sd",
+     "text": "System design mock: News feed \u2014 design it yourself with Claude (45 min) BEFORE reading",
+     "url": null
+    },
+    {
+     "cat": "sd",
+     "text": "Then read/watch the breakdown: News feed",
+     "url": "https://www.hellointerview.com/learn/system-design/problem-breakdowns/fb-news-feed"
+    },
+    {
+     "cat": "live",
+     "text": "Live coding mock #11: ask Claude (or a friend) for a 50-min problem; plan 10 min first",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-23",
+   "day": 39,
+   "weekday": "Sat",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Course Schedule II",
+     "topic": "Graphs",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/course-schedule-ii/",
+     "pid": "course-schedule-ii"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Graph Valid Tree",
+     "topic": "Graphs",
+     "diff": "M",
+     "url": "https://neetcode.io/problems/valid-tree",
+     "pid": "graph-valid-tree"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Number of Connected Components in an Undirected Graph",
+     "topic": "Graphs",
+     "diff": "M",
+     "url": "https://neetcode.io/problems/count-connected-components",
+     "pid": "number-of-connected-components-in-an-undirected-graph"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Daily Temperatures",
+     "topic": "Stack",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/daily-temperatures/",
+     "pid": "daily-temperatures"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Car Fleet",
+     "topic": "Stack",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/car-fleet/",
+     "pid": "car-fleet"
+    },
+    {
+     "cat": "ai",
+     "text": "AI round (existing codebase, 60-90 min): Ask Claude for a 'refactor + add feature' ticket set",
+     "url": null
+    },
+    {
+     "cat": "behavioral",
+     "text": "Behavioral: Mock: friend asks 3 random questions from the doc; 2 min each",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-24",
+   "day": 40,
+   "weekday": "Sun",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Largest Rectangle in Histogram",
+     "topic": "Stack",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/largest-rectangle-in-histogram/",
+     "pid": "largest-rectangle-in-histogram"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Binary Search",
+     "topic": "Binary Search",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/binary-search/",
+     "pid": "binary-search"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Serialize and Deserialize Binary Tree",
+     "topic": "Trees",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/",
+     "pid": "serialize-and-deserialize-binary-tree"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Kth Largest Element in a Stream",
+     "topic": "Heap / Priority Queue",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/kth-largest-element-in-a-stream/",
+     "pid": "kth-largest-element-in-a-stream"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Last Stone Weight",
+     "topic": "Heap / Priority Queue",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/last-stone-weight/",
+     "pid": "last-stone-weight"
+    },
+    {
+     "cat": "review",
+     "text": "Weekly review: reread your weakness log, redo the 2 problems you struggled with most",
+     "url": null
+    },
+    {
+     "cat": "behavioral",
+     "text": "Behavioral: Resume defense: every Morgan Stanley bullet out loud",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-25",
+   "day": 41,
+   "weekday": "Mon",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Redundant Connection",
+     "topic": "Graphs",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/redundant-connection/",
+     "pid": "redundant-connection"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Word Ladder",
+     "topic": "Graphs",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/word-ladder/",
+     "pid": "word-ladder"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Climbing Stairs",
+     "topic": "1-D Dynamic Programming",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/climbing-stairs/",
+     "pid": "climbing-stairs"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Search a 2D Matrix",
+     "topic": "Binary Search",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/search-a-2d-matrix/",
+     "pid": "search-a-2d-matrix"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Koko Eating Bananas",
+     "topic": "Binary Search",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/koko-eating-bananas/",
+     "pid": "koko-eating-bananas"
+    },
+    {
+     "cat": "sd",
+     "text": "System design mock: WhatsApp (chat) \u2014 design it yourself with Claude (45 min) BEFORE reading",
+     "url": null
+    },
+    {
+     "cat": "sd",
+     "text": "Then read/watch the breakdown: WhatsApp (chat)",
+     "url": "https://www.hellointerview.com/learn/system-design/problem-breakdowns/whatsapp"
+    },
+    {
+     "cat": "lld",
+     "text": "OOP/LLD timed (45 min): ask Claude for 'Splitwise (expense splitter)'",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-26",
+   "day": 42,
+   "weekday": "Tue",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Min Cost Climbing Stairs",
+     "topic": "1-D Dynamic Programming",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/min-cost-climbing-stairs/",
+     "pid": "min-cost-climbing-stairs"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "House Robber",
+     "topic": "1-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/house-robber/",
+     "pid": "house-robber"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "House Robber II",
+     "topic": "1-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/house-robber-ii/",
+     "pid": "house-robber-ii"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Find Minimum in Rotated Sorted Array",
+     "topic": "Binary Search",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+     "pid": "find-minimum-in-rotated-sorted-array"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Search in Rotated Sorted Array",
+     "topic": "Binary Search",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+     "pid": "search-in-rotated-sorted-array"
+    },
+    {
+     "cat": "live",
+     "text": "Live coding mock #12: ask Claude (or a friend) for a 50-min problem; plan 10 min first",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "day": 43,
+   "weekday": "Wed",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Longest Palindromic Substring",
+     "topic": "1-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/longest-palindromic-substring/",
+     "pid": "longest-palindromic-substring"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Palindromic Substrings",
+     "topic": "1-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/palindromic-substrings/",
+     "pid": "palindromic-substrings"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Decode Ways",
+     "topic": "1-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/decode-ways/",
+     "pid": "decode-ways"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "K Closest Points to Origin",
+     "topic": "Heap / Priority Queue",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/k-closest-points-to-origin/",
+     "pid": "k-closest-points-to-origin"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Kth Largest Element in an Array",
+     "topic": "Heap / Priority Queue",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+     "pid": "kth-largest-element-in-an-array"
+    },
+    {
+     "cat": "sd",
+     "text": "System design mock: Dropbox \u2014 design it yourself with Claude (45 min) BEFORE reading",
+     "url": null
+    },
+    {
+     "cat": "sd",
+     "text": "Then read/watch the breakdown: Dropbox",
+     "url": "https://www.hellointerview.com/learn/system-design/problem-breakdowns/dropbox"
+    },
+    {
+     "cat": "ai",
+     "text": "AI round (from scratch, 50 min): ask Claude for 'Freelancer invoice calculator + audit log'",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-28",
+   "day": 44,
+   "weekday": "Thu",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Coin Change",
+     "topic": "1-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/coin-change/",
+     "pid": "coin-change"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Maximum Product Subarray",
+     "topic": "1-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/maximum-product-subarray/",
+     "pid": "maximum-product-subarray"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Word Break",
+     "topic": "1-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/word-break/",
+     "pid": "word-break"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Task Scheduler",
+     "topic": "Heap / Priority Queue",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/task-scheduler/",
+     "pid": "task-scheduler"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Time Based Key-Value Store",
+     "topic": "Binary Search",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/time-based-key-value-store/",
+     "pid": "time-based-key-value-store"
+    },
+    {
+     "cat": "lld",
+     "text": "OOP/LLD timed (45 min): ask Claude for 'Food delivery order lifecycle'",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-29",
+   "day": 45,
+   "weekday": "Fri",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Longest Increasing Subsequence",
+     "topic": "1-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/longest-increasing-subsequence/",
+     "pid": "longest-increasing-subsequence"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Partition Equal Subset Sum",
+     "topic": "1-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/partition-equal-subset-sum/",
+     "pid": "partition-equal-subset-sum"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Network Delay Time",
+     "topic": "Advanced Graphs",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/network-delay-time/",
+     "pid": "network-delay-time"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Median of Two Sorted Arrays",
+     "topic": "Binary Search",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+     "pid": "median-of-two-sorted-arrays"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Design Twitter",
+     "topic": "Heap / Priority Queue",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/design-twitter/",
+     "pid": "design-twitter"
+    },
+    {
+     "cat": "sd",
+     "text": "System design mock: Top-K videos \u2014 design it yourself with Claude (45 min) BEFORE reading",
+     "url": null
+    },
+    {
+     "cat": "sd",
+     "text": "Then read/watch the breakdown: Top-K videos",
+     "url": "https://www.hellointerview.com/learn/system-design/problem-breakdowns/top-k"
+    },
+    {
+     "cat": "live",
+     "text": "Live coding mock #13: ask Claude (or a friend) for a 50-min problem; plan 10 min first",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-30",
+   "day": 46,
+   "weekday": "Sat",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Min Cost to Connect All Points",
+     "topic": "Advanced Graphs",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/min-cost-to-connect-all-points/",
+     "pid": "min-cost-to-connect-all-points"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Cheapest Flights Within K Stops",
+     "topic": "Advanced Graphs",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops/",
+     "pid": "cheapest-flights-within-k-stops"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Reconstruct Itinerary",
+     "topic": "Advanced Graphs",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/reconstruct-itinerary/",
+     "pid": "reconstruct-itinerary"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Find Median from Data Stream",
+     "topic": "Heap / Priority Queue",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/find-median-from-data-stream/",
+     "pid": "find-median-from-data-stream"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Maximum Subarray",
+     "topic": "Greedy",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/maximum-subarray/",
+     "pid": "maximum-subarray"
+    },
+    {
+     "cat": "ai",
+     "text": "AI round (existing codebase, 60-90 min): airlock: add a policy rule + adversarial test",
+     "url": null
+    },
+    {
+     "cat": "behavioral",
+     "text": "Behavioral: Resume defense: Credit Karma + Expense Splitter bullets out loud",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-31",
+   "day": 47,
+   "weekday": "Sun",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Reverse Linked List",
+     "topic": "Linked List",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/reverse-linked-list/",
+     "pid": "reverse-linked-list"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Merge Two Sorted Lists",
+     "topic": "Linked List",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/merge-two-sorted-lists/",
+     "pid": "merge-two-sorted-lists"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Jump Game",
+     "topic": "Greedy",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/jump-game/",
+     "pid": "jump-game"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Jump Game II",
+     "topic": "Greedy",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/jump-game-ii/",
+     "pid": "jump-game-ii"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Gas Station",
+     "topic": "Greedy",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/gas-station/",
+     "pid": "gas-station"
+    },
+    {
+     "cat": "review",
+     "text": "Weekly review: reread your weakness log, redo the 2 problems you struggled with most",
+     "url": null
+    },
+    {
+     "cat": "behavioral",
+     "text": "Behavioral: Resume defense: airlock + RelayCRM (design choices, what's next)",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-02-01",
+   "day": 48,
+   "weekday": "Mon",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Swim in Rising Water",
+     "topic": "Advanced Graphs",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/swim-in-rising-water/",
+     "pid": "swim-in-rising-water"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Alien Dictionary",
+     "topic": "Advanced Graphs",
+     "diff": "H",
+     "url": "https://neetcode.io/problems/foreign-dictionary",
+     "pid": "alien-dictionary"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Unique Paths",
+     "topic": "2-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/unique-paths/",
+     "pid": "unique-paths"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Linked List Cycle",
+     "topic": "Linked List",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/linked-list-cycle/",
+     "pid": "linked-list-cycle"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Reorder List",
+     "topic": "Linked List",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/reorder-list/",
+     "pid": "reorder-list"
+    },
+    {
+     "cat": "sd",
+     "text": "System design mock: Yelp (nearby search) \u2014 design it yourself with Claude (45 min) BEFORE reading",
+     "url": null
+    },
+    {
+     "cat": "sd",
+     "text": "Then read/watch the breakdown: Yelp (nearby search)",
+     "url": "https://www.hellointerview.com/learn/system-design/problem-breakdowns/yelp"
+    },
+    {
+     "cat": "lld",
+     "text": "OOP/LLD timed (45 min): ask Claude for 'Library management'",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-02-02",
+   "day": 49,
+   "weekday": "Tue",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Longest Common Subsequence",
+     "topic": "2-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/longest-common-subsequence/",
+     "pid": "longest-common-subsequence"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Best Time to Buy and Sell Stock with Cooldown",
+     "topic": "2-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/",
+     "pid": "best-time-to-buy-and-sell-stock-with-cooldown"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Coin Change II",
+     "topic": "2-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/coin-change-ii/",
+     "pid": "coin-change-ii"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Hand of Straights",
+     "topic": "Greedy",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/hand-of-straights/",
+     "pid": "hand-of-straights"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Merge Triplets to Form Target Triplet",
+     "topic": "Greedy",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/merge-triplets-to-form-target-triplet/",
+     "pid": "merge-triplets-to-form-target-triplet"
+    },
+    {
+     "cat": "live",
+     "text": "Live coding mock #14: ask Claude (or a friend) for a 50-min problem; plan 10 min first",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-02-03",
+   "day": 50,
+   "weekday": "Wed",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Target Sum",
+     "topic": "2-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/target-sum/",
+     "pid": "target-sum"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Interleaving String",
+     "topic": "2-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/interleaving-string/",
+     "pid": "interleaving-string"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Longest Increasing Path in a Matrix",
+     "topic": "2-D Dynamic Programming",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/longest-increasing-path-in-a-matrix/",
+     "pid": "longest-increasing-path-in-a-matrix"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Partition Labels",
+     "topic": "Greedy",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/partition-labels/",
+     "pid": "partition-labels"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Valid Parenthesis String",
+     "topic": "Greedy",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/valid-parenthesis-string/",
+     "pid": "valid-parenthesis-string"
+    },
+    {
+     "cat": "sd",
+     "text": "System design mock: Web crawler \u2014 design it yourself with Claude (45 min) BEFORE reading",
+     "url": null
+    },
+    {
+     "cat": "sd",
+     "text": "Then read/watch the breakdown: Web crawler",
+     "url": "https://www.hellointerview.com/learn/system-design/problem-breakdowns/web-crawler"
+    },
+    {
+     "cat": "ai",
+     "text": "AI round (from scratch, 50 min): ask Claude for 'Coupon engine for an online store (stacking rules)'",
+     "url": null
+    },
+    {
+     "cat": "behavioral",
+     "text": "Behavioral: answer 2 random questions out loud (2 min each)",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-02-04",
+   "day": 51,
+   "weekday": "Thu",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Distinct Subsequences",
+     "topic": "2-D Dynamic Programming",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/distinct-subsequences/",
+     "pid": "distinct-subsequences"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Edit Distance",
+     "topic": "2-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/edit-distance/",
+     "pid": "edit-distance"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Burst Balloons",
+     "topic": "2-D Dynamic Programming",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/burst-balloons/",
+     "pid": "burst-balloons"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Subsets",
+     "topic": "Backtracking",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/subsets/",
+     "pid": "subsets"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Combination Sum",
+     "topic": "Backtracking",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/combination-sum/",
+     "pid": "combination-sum"
+    },
+    {
+     "cat": "lld",
+     "text": "OOP/LLD timed (45 min): ask Claude for 'Chess'",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-02-05",
+   "day": 52,
+   "weekday": "Fri",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Regular Expression Matching",
+     "topic": "2-D Dynamic Programming",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/regular-expression-matching/",
+     "pid": "regular-expression-matching"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Rotate Image",
+     "topic": "Math & Geometry",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/rotate-image/",
+     "pid": "rotate-image"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Spiral Matrix",
+     "topic": "Math & Geometry",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/spiral-matrix/",
+     "pid": "spiral-matrix"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Remove Nth Node From End of List",
+     "topic": "Linked List",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+     "pid": "remove-nth-node-from-end-of-list"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Copy List with Random Pointer",
+     "topic": "Linked List",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/copy-list-with-random-pointer/",
+     "pid": "copy-list-with-random-pointer"
+    },
+    {
+     "cat": "sd",
+     "text": "System design mock: YouTube \u2014 design it yourself with Claude (45 min) BEFORE reading",
+     "url": null
+    },
+    {
+     "cat": "sd",
+     "text": "Then read/watch the breakdown: YouTube",
+     "url": "https://www.hellointerview.com/learn/system-design/problem-breakdowns/youtube"
+    },
+    {
+     "cat": "live",
+     "text": "Live coding mock #15: ask Claude (or a friend) for a 50-min problem; plan 10 min first",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-02-06",
+   "day": 53,
+   "weekday": "Sat",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Set Matrix Zeroes",
+     "topic": "Math & Geometry",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/set-matrix-zeroes/",
+     "pid": "set-matrix-zeroes"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Happy Number",
+     "topic": "Math & Geometry",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/happy-number/",
+     "pid": "happy-number"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Plus One",
+     "topic": "Math & Geometry",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/plus-one/",
+     "pid": "plus-one"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Add Two Numbers",
+     "topic": "Linked List",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/add-two-numbers/",
+     "pid": "add-two-numbers"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Combination Sum II",
+     "topic": "Backtracking",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/combination-sum-ii/",
+     "pid": "combination-sum-ii"
+    },
+    {
+     "cat": "ai",
+     "text": "AI round (existing codebase, 60-90 min): Open source: second 'good first issue' PR",
+     "url": null
+    },
+    {
+     "cat": "behavioral",
+     "text": "Behavioral: Rewrite Tell Me About Yourself (45 s, no internship walkthrough) and say it out loud 3x",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-02-07",
+   "day": 54,
+   "weekday": "Sun",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Permutations",
+     "topic": "Backtracking",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/permutations/",
+     "pid": "permutations"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Subsets II",
+     "topic": "Backtracking",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/subsets-ii/",
+     "pid": "subsets-ii"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Find the Duplicate Number",
+     "topic": "Linked List",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/find-the-duplicate-number/",
+     "pid": "find-the-duplicate-number"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "LRU Cache",
+     "topic": "Linked List",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/lru-cache/",
+     "pid": "lru-cache"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Merge k Sorted Lists",
+     "topic": "Linked List",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/merge-k-sorted-lists/",
+     "pid": "merge-k-sorted-lists"
+    },
+    {
+     "cat": "review",
+     "text": "Weekly review: reread your weakness log, redo the 2 problems you struggled with most",
+     "url": null
+    },
+    {
+     "cat": "behavioral",
+     "text": "Behavioral: Story: the classifier you deleted (feedback / changed your mind). Say it out loud, time it",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-02-08",
+   "day": 55,
+   "weekday": "Mon",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Pow(x, n)",
+     "topic": "Math & Geometry",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/powx-n/",
+     "pid": "powx-n"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Multiply Strings",
+     "topic": "Math & Geometry",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/multiply-strings/",
+     "pid": "multiply-strings"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Detect Squares",
+     "topic": "Math & Geometry",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/detect-squares/",
+     "pid": "detect-squares"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Word Search",
+     "topic": "Backtracking",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/word-search/",
+     "pid": "word-search"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Palindrome Partitioning",
+     "topic": "Backtracking",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/palindrome-partitioning/",
+     "pid": "palindrome-partitioning"
+    },
+    {
+     "cat": "sd",
+     "text": "System design mock: LeetCode (online judge) \u2014 design it yourself with Claude (45 min) BEFORE reading",
+     "url": null
+    },
+    {
+     "cat": "sd",
+     "text": "Then read/watch the breakdown: LeetCode (online judge)",
+     "url": "https://www.hellointerview.com/learn/system-design/problem-breakdowns/leetcode"
+    },
+    {
+     "cat": "lld",
+     "text": "OOP/LLD timed (45 min): ask Claude for 'Snake and ladder'",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-02-09",
+   "day": 56,
+   "weekday": "Tue",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Single Number",
+     "topic": "Bit Manipulation",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/single-number/",
+     "pid": "single-number"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Number of 1 Bits",
+     "topic": "Bit Manipulation",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/number-of-1-bits/",
+     "pid": "number-of-1-bits"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Counting Bits",
+     "topic": "Bit Manipulation",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/counting-bits/",
+     "pid": "counting-bits"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Letter Combinations of a Phone Number",
+     "topic": "Backtracking",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/",
+     "pid": "letter-combinations-of-a-phone-number"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Reverse Nodes in k-Group",
+     "topic": "Linked List",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+     "pid": "reverse-nodes-in-k-group"
+    },
+    {
+     "cat": "live",
+     "text": "Live coding mock #16: ask Claude (or a friend) for a 50-min problem; plan 10 min first",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-02-10",
+   "day": 57,
+   "weekday": "Wed",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Reverse Bits",
+     "topic": "Bit Manipulation",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/reverse-bits/",
+     "pid": "reverse-bits"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Missing Number",
+     "topic": "Bit Manipulation",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/missing-number/",
+     "pid": "missing-number"
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Sum of Two Integers",
+     "topic": "Bit Manipulation",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/sum-of-two-integers/",
+     "pid": "sum-of-two-integers"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "N-Queens",
+     "topic": "Backtracking",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/n-queens/",
+     "pid": "n-queens"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Implement Trie (Prefix Tree)",
+     "topic": "Tries",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/implement-trie-prefix-tree/",
+     "pid": "implement-trie-prefix-tree"
+    },
+    {
+     "cat": "sd",
+     "text": "System design mock: Tinder \u2014 design it yourself with Claude (45 min) BEFORE reading",
+     "url": null
+    },
+    {
+     "cat": "sd",
+     "text": "Then read/watch the breakdown: Tinder",
+     "url": "https://www.hellointerview.com/learn/system-design/problem-breakdowns/tinder"
+    },
+    {
+     "cat": "ai",
+     "text": "AI round (from scratch, 50 min): ask Claude for 'Feature flag service with gradual rollout'",
+     "url": null
+    },
+    {
+     "cat": "behavioral",
+     "text": "Behavioral: answer 2 random questions out loud (2 min each)",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-02-11",
+   "day": 58,
+   "weekday": "Thu",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "new",
+     "text": "Reverse Integer",
+     "topic": "Bit Manipulation",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/reverse-integer/",
+     "pid": "reverse-integer"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Design Add and Search Words Data Structure",
+     "topic": "Tries",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/design-add-and-search-words-data-structure/",
+     "pid": "design-add-and-search-words-data-structure"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Insert Interval",
+     "topic": "Intervals",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/insert-interval/",
+     "pid": "insert-interval"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Merge Intervals",
+     "topic": "Intervals",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/merge-intervals/",
+     "pid": "merge-intervals"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Word Search II",
+     "topic": "Tries",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/word-search-ii/",
+     "pid": "word-search-ii"
+    },
+    {
+     "cat": "lld",
+     "text": "OOP/LLD timed (45 min): ask Claude for 'Hotel booking'",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-02-12",
+   "day": 59,
+   "weekday": "Fri",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Number of Islands",
+     "topic": "Graphs",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/number-of-islands/",
+     "pid": "number-of-islands"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Max Area of Island",
+     "topic": "Graphs",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/max-area-of-island/",
+     "pid": "max-area-of-island"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Clone Graph",
+     "topic": "Graphs",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/clone-graph/",
+     "pid": "clone-graph"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Walls and Gates (Islands and Treasure)",
+     "topic": "Graphs",
+     "diff": "M",
+     "url": "https://neetcode.io/problems/islands-and-treasure",
+     "pid": "walls-and-gates"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Rotting Oranges",
+     "topic": "Graphs",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/rotting-oranges/",
+     "pid": "rotting-oranges"
+    },
+    {
+     "cat": "sd",
+     "text": "System design mock: Ad click aggregator \u2014 design it yourself with Claude (45 min) BEFORE reading",
+     "url": null
+    },
+    {
+     "cat": "sd",
+     "text": "Then read/watch the breakdown: Ad click aggregator",
+     "url": "https://www.hellointerview.com/learn/system-design/problem-breakdowns/ad-click-aggregator"
+    },
+    {
+     "cat": "live",
+     "text": "Live coding mock #17: ask Claude (or a friend) for a 50-min problem; plan 10 min first",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-02-13",
+   "day": 60,
+   "weekday": "Sat",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Pacific Atlantic Water Flow",
+     "topic": "Graphs",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/pacific-atlantic-water-flow/",
+     "pid": "pacific-atlantic-water-flow"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Surrounded Regions",
+     "topic": "Graphs",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/surrounded-regions/",
+     "pid": "surrounded-regions"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Course Schedule",
+     "topic": "Graphs",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/course-schedule/",
+     "pid": "course-schedule"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Non-overlapping Intervals",
+     "topic": "Intervals",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/non-overlapping-intervals/",
+     "pid": "non-overlapping-intervals"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Meeting Rooms",
+     "topic": "Intervals",
+     "diff": "E",
+     "url": "https://neetcode.io/problems/meeting-schedule",
+     "pid": "meeting-rooms"
+    },
+    {
+     "cat": "ai",
+     "text": "AI round (existing codebase, 60-90 min): Ask Claude for a flaky-test + perf ticket set",
+     "url": null
+    },
+    {
+     "cat": "behavioral",
+     "text": "Behavioral: Story: the answer that only looked real (something broke / quality)",
+     "url": null
+    },
+    {
+     "cat": "mock",
+     "text": "FULL MOCK LOOP with friends: live coding + AI round + behavioral, back to back",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-02-14",
+   "day": 61,
+   "weekday": "Sun",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Meeting Rooms II",
+     "topic": "Intervals",
+     "diff": "M",
+     "url": "https://neetcode.io/problems/meeting-schedule-ii",
+     "pid": "meeting-rooms-ii"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Course Schedule II",
+     "topic": "Graphs",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/course-schedule-ii/",
+     "pid": "course-schedule-ii"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Graph Valid Tree",
+     "topic": "Graphs",
+     "diff": "M",
+     "url": "https://neetcode.io/problems/valid-tree",
+     "pid": "graph-valid-tree"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Number of Connected Components in an Undirected Graph",
+     "topic": "Graphs",
+     "diff": "M",
+     "url": "https://neetcode.io/problems/count-connected-components",
+     "pid": "number-of-connected-components-in-an-undirected-graph"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Minimum Interval to Include Each Query",
+     "topic": "Intervals",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/minimum-interval-to-include-each-query/",
+     "pid": "minimum-interval-to-include-each-query"
+    },
+    {
+     "cat": "review",
+     "text": "Weekly review: reread your weakness log, redo the 2 problems you struggled with most",
+     "url": null
+    },
+    {
+     "cat": "behavioral",
+     "text": "Behavioral: NEW story: a setback and what you changed after it (failure / resilience)",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-02-15",
+   "day": 62,
+   "weekday": "Mon",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Redundant Connection",
+     "topic": "Graphs",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/redundant-connection/",
+     "pid": "redundant-connection"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Word Ladder",
+     "topic": "Graphs",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/word-ladder/",
+     "pid": "word-ladder"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Climbing Stairs",
+     "topic": "1-D Dynamic Programming",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/climbing-stairs/",
+     "pid": "climbing-stairs"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Invert Binary Tree",
+     "topic": "Trees",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/invert-binary-tree/",
+     "pid": "invert-binary-tree"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Maximum Depth of Binary Tree",
+     "topic": "Trees",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
+     "pid": "maximum-depth-of-binary-tree"
+    },
+    {
+     "cat": "sd",
+     "text": "System design mock: Live comments \u2014 design it yourself with Claude (45 min) BEFORE reading",
+     "url": null
+    },
+    {
+     "cat": "sd",
+     "text": "Then read/watch the breakdown: Live comments",
+     "url": "https://www.hellointerview.com/learn/system-design/problem-breakdowns/fb-live-comments"
+    },
+    {
+     "cat": "lld",
+     "text": "OOP/LLD timed (45 min): ask Claude for 'Notification service'",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-02-16",
+   "day": 63,
+   "weekday": "Tue",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Min Cost Climbing Stairs",
+     "topic": "1-D Dynamic Programming",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/min-cost-climbing-stairs/",
+     "pid": "min-cost-climbing-stairs"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "House Robber",
+     "topic": "1-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/house-robber/",
+     "pid": "house-robber"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "House Robber II",
+     "topic": "1-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/house-robber-ii/",
+     "pid": "house-robber-ii"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Longest Palindromic Substring",
+     "topic": "1-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/longest-palindromic-substring/",
+     "pid": "longest-palindromic-substring"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Palindromic Substrings",
+     "topic": "1-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/palindromic-substrings/",
+     "pid": "palindromic-substrings"
+    },
+    {
+     "cat": "live",
+     "text": "Live coding mock #18: ask Claude (or a friend) for a 50-min problem; plan 10 min first",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-02-17",
+   "day": 64,
+   "weekday": "Wed",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Decode Ways",
+     "topic": "1-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/decode-ways/",
+     "pid": "decode-ways"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Diameter of Binary Tree",
+     "topic": "Trees",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/diameter-of-binary-tree/",
+     "pid": "diameter-of-binary-tree"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Balanced Binary Tree",
+     "topic": "Trees",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/balanced-binary-tree/",
+     "pid": "balanced-binary-tree"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Coin Change",
+     "topic": "1-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/coin-change/",
+     "pid": "coin-change"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Maximum Product Subarray",
+     "topic": "1-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/maximum-product-subarray/",
+     "pid": "maximum-product-subarray"
+    },
+    {
+     "cat": "sd",
+     "text": "System design mock: Post search \u2014 design it yourself with Claude (45 min) BEFORE reading",
+     "url": null
+    },
+    {
+     "cat": "sd",
+     "text": "Then read/watch the breakdown: Post search",
+     "url": "https://www.hellointerview.com/learn/system-design/problem-breakdowns/fb-post-search"
+    },
+    {
+     "cat": "ai",
+     "text": "AI round (from scratch, 50 min): ask Claude for 'Notification preferences + delivery service'",
+     "url": null
+    },
+    {
+     "cat": "behavioral",
+     "text": "Behavioral: answer 2 random questions out loud (2 min each)",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-02-18",
+   "day": 65,
+   "weekday": "Thu",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Word Break",
+     "topic": "1-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/word-break/",
+     "pid": "word-break"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Group Anagrams",
+     "topic": "Arrays & Hashing",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/group-anagrams/",
+     "pid": "group-anagrams"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Same Tree",
+     "topic": "Trees",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/same-tree/",
+     "pid": "same-tree"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Longest Increasing Subsequence",
+     "topic": "1-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/longest-increasing-subsequence/",
+     "pid": "longest-increasing-subsequence"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Partition Equal Subset Sum",
+     "topic": "1-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/partition-equal-subset-sum/",
+     "pid": "partition-equal-subset-sum"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-19",
+   "day": 66,
+   "weekday": "Fri",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Network Delay Time",
+     "topic": "Advanced Graphs",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/network-delay-time/",
+     "pid": "network-delay-time"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Subtree of Another Tree",
+     "topic": "Trees",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/subtree-of-another-tree/",
+     "pid": "subtree-of-another-tree"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Lowest Common Ancestor of a Binary Search Tree",
+     "topic": "Trees",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/",
+     "pid": "lowest-common-ancestor-of-a-binary-search-tree"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Binary Tree Level Order Traversal",
+     "topic": "Trees",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+     "pid": "binary-tree-level-order-traversal"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Min Cost to Connect All Points",
+     "topic": "Advanced Graphs",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/min-cost-to-connect-all-points/",
+     "pid": "min-cost-to-connect-all-points"
+    },
+    {
+     "cat": "live",
+     "text": "Live coding mock #19: ask Claude (or a friend) for a 50-min problem; plan 10 min first",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-02-20",
+   "day": 67,
+   "weekday": "Sat",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Cheapest Flights Within K Stops",
+     "topic": "Advanced Graphs",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops/",
+     "pid": "cheapest-flights-within-k-stops"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Reconstruct Itinerary",
+     "topic": "Advanced Graphs",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/reconstruct-itinerary/",
+     "pid": "reconstruct-itinerary"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Top K Frequent Elements",
+     "topic": "Arrays & Hashing",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/top-k-frequent-elements/",
+     "pid": "top-k-frequent-elements"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Binary Tree Right Side View",
+     "topic": "Trees",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/binary-tree-right-side-view/",
+     "pid": "binary-tree-right-side-view"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Encode and Decode Strings",
+     "topic": "Arrays & Hashing",
+     "diff": "M",
+     "url": "https://neetcode.io/problems/string-encode-and-decode",
+     "pid": "encode-and-decode-strings"
+    },
+    {
+     "cat": "ai",
+     "text": "AI round (existing codebase, 60-90 min): RelayCRM: add an export endpoint ticket",
+     "url": null
+    },
+    {
+     "cat": "behavioral",
+     "text": "Behavioral: Story: owning the Morgan Stanley backend (most technical project / deep dive)",
+     "url": null
+    },
+    {
+     "cat": "mock",
+     "text": "FULL MOCK LOOP with friends: live coding + AI round + behavioral, back to back",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-02-21",
+   "day": 68,
+   "weekday": "Sun",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Count Good Nodes in Binary Tree",
+     "topic": "Trees",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/count-good-nodes-in-binary-tree/",
+     "pid": "count-good-nodes-in-binary-tree"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Validate Binary Search Tree",
+     "topic": "Trees",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/validate-binary-search-tree/",
+     "pid": "validate-binary-search-tree"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Swim in Rising Water",
+     "topic": "Advanced Graphs",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/swim-in-rising-water/",
+     "pid": "swim-in-rising-water"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Alien Dictionary",
+     "topic": "Advanced Graphs",
+     "diff": "H",
+     "url": "https://neetcode.io/problems/foreign-dictionary",
+     "pid": "alien-dictionary"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Unique Paths",
+     "topic": "2-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/unique-paths/",
+     "pid": "unique-paths"
+    },
+    {
+     "cat": "review",
+     "text": "Weekly review: reread your weakness log, redo the 2 problems you struggled with most",
+     "url": null
+    },
+    {
+     "cat": "behavioral",
+     "text": "Behavioral: Find a REAL teammate-conflict story and write it in STAR form",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-02-22",
+   "day": 69,
+   "weekday": "Mon",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Longest Common Subsequence",
+     "topic": "2-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/longest-common-subsequence/",
+     "pid": "longest-common-subsequence"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Best Time to Buy and Sell Stock with Cooldown",
+     "topic": "2-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/",
+     "pid": "best-time-to-buy-and-sell-stock-with-cooldown"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Coin Change II",
+     "topic": "2-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/coin-change-ii/",
+     "pid": "coin-change-ii"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Product of Array Except Self",
+     "topic": "Arrays & Hashing",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/product-of-array-except-self/",
+     "pid": "product-of-array-except-self"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Valid Sudoku",
+     "topic": "Arrays & Hashing",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/valid-sudoku/",
+     "pid": "valid-sudoku"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-23",
+   "day": 70,
+   "weekday": "Tue",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Kth Smallest Element in a BST",
+     "topic": "Trees",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
+     "pid": "kth-smallest-element-in-a-bst"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Construct Binary Tree from Preorder and Inorder Traversal",
+     "topic": "Trees",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
+     "pid": "construct-binary-tree-from-preorder-and-inorder-traversal"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Target Sum",
+     "topic": "2-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/target-sum/",
+     "pid": "target-sum"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Interleaving String",
+     "topic": "2-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/interleaving-string/",
+     "pid": "interleaving-string"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Longest Increasing Path in a Matrix",
+     "topic": "2-D Dynamic Programming",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/longest-increasing-path-in-a-matrix/",
+     "pid": "longest-increasing-path-in-a-matrix"
+    },
+    {
+     "cat": "live",
+     "text": "Live coding mock #20: ask Claude (or a friend) for a 50-min problem; plan 10 min first",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-02-24",
+   "day": 71,
+   "weekday": "Wed",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Longest Consecutive Sequence",
+     "topic": "Arrays & Hashing",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/longest-consecutive-sequence/",
+     "pid": "longest-consecutive-sequence"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Binary Tree Maximum Path Sum",
+     "topic": "Trees",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
+     "pid": "binary-tree-maximum-path-sum"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Distinct Subsequences",
+     "topic": "2-D Dynamic Programming",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/distinct-subsequences/",
+     "pid": "distinct-subsequences"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Edit Distance",
+     "topic": "2-D Dynamic Programming",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/edit-distance/",
+     "pid": "edit-distance"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Burst Balloons",
+     "topic": "2-D Dynamic Programming",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/burst-balloons/",
+     "pid": "burst-balloons"
+    },
+    {
+     "cat": "ai",
+     "text": "AI round (from scratch, 50 min): ask Claude for 'Shared grocery list service'",
+     "url": null
+    },
+    {
+     "cat": "behavioral",
+     "text": "Behavioral: answer 2 random questions out loud (2 min each)",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-02-25",
+   "day": 72,
+   "weekday": "Thu",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Two Sum II - Input Array Is Sorted",
+     "topic": "Two Pointers",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+     "pid": "two-sum-ii-input-array-is-sorted"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "3Sum",
+     "topic": "Two Pointers",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/3sum/",
+     "pid": "3sum"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Regular Expression Matching",
+     "topic": "2-D Dynamic Programming",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/regular-expression-matching/",
+     "pid": "regular-expression-matching"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Rotate Image",
+     "topic": "Math & Geometry",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/rotate-image/",
+     "pid": "rotate-image"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Spiral Matrix",
+     "topic": "Math & Geometry",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/spiral-matrix/",
+     "pid": "spiral-matrix"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-26",
+   "day": 73,
+   "weekday": "Fri",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Container With Most Water",
+     "topic": "Two Pointers",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/container-with-most-water/",
+     "pid": "container-with-most-water"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Trapping Rain Water",
+     "topic": "Two Pointers",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/trapping-rain-water/",
+     "pid": "trapping-rain-water"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Serialize and Deserialize Binary Tree",
+     "topic": "Trees",
+     "diff": "H",
+     "url": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/",
+     "pid": "serialize-and-deserialize-binary-tree"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Kth Largest Element in a Stream",
+     "topic": "Heap / Priority Queue",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/kth-largest-element-in-a-stream/",
+     "pid": "kth-largest-element-in-a-stream"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Last Stone Weight",
+     "topic": "Heap / Priority Queue",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/last-stone-weight/",
+     "pid": "last-stone-weight"
+    },
+    {
+     "cat": "live",
+     "text": "Live coding mock #21: ask Claude (or a friend) for a 50-min problem; plan 10 min first",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-02-27",
+   "day": 74,
+   "weekday": "Sat",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Set Matrix Zeroes",
+     "topic": "Math & Geometry",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/set-matrix-zeroes/",
+     "pid": "set-matrix-zeroes"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Happy Number",
+     "topic": "Math & Geometry",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/happy-number/",
+     "pid": "happy-number"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Plus One",
+     "topic": "Math & Geometry",
+     "diff": "E",
+     "url": "https://leetcode.com/problems/plus-one/",
+     "pid": "plus-one"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Pow(x, n)",
+     "topic": "Math & Geometry",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/powx-n/",
+     "pid": "powx-n"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Multiply Strings",
+     "topic": "Math & Geometry",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/multiply-strings/",
+     "pid": "multiply-strings"
+    },
+    {
+     "cat": "ai",
+     "text": "AI round (existing codebase, 60-90 min): Ask Claude for a legacy-code ticket set",
+     "url": null
+    },
+    {
+     "cat": "behavioral",
+     "text": "Behavioral: Story: leadership (STAT/ISO or the problem-solving group you started)",
+     "url": null
+    },
+    {
+     "cat": "mock",
+     "text": "FULL MOCK LOOP with friends: live coding + AI round + behavioral, back to back",
+     "url": null
+    }
+   ]
+  },
+  {
+   "date": "2027-02-28",
+   "day": 75,
+   "weekday": "Sun",
+   "phase": "Semester",
+   "tasks": [
+    {
+     "cat": "warmup",
+     "text": "Warm-up: write your core coding patterns from memory (15 min)",
+     "url": null
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Detect Squares",
+     "topic": "Math & Geometry",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/detect-squares/",
+     "pid": "detect-squares"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Longest Substring Without Repeating Characters",
+     "topic": "Sliding Window",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+     "pid": "longest-substring-without-repeating-characters"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Longest Repeating Character Replacement",
+     "topic": "Sliding Window",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+     "pid": "longest-repeating-character-replacement"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "K Closest Points to Origin",
+     "topic": "Heap / Priority Queue",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/k-closest-points-to-origin/",
+     "pid": "k-closest-points-to-origin"
+    },
+    {
+     "cat": "lc",
+     "kind": "review",
+     "text": "Kth Largest Element in an Array",
+     "topic": "Heap / Priority Queue",
+     "diff": "M",
+     "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+     "pid": "kth-largest-element-in-an-array"
+    },
+    {
+     "cat": "review",
+     "text": "Weekly review: reread your weakness log, redo the 2 problems you struggled with most",
+     "url": null
+    },
+    {
+     "cat": "behavioral",
+     "text": "Behavioral: Story: learning Scala fast (learning quickly)",
+     "url": null
+    }
+   ]
+  }
+ ]
+}
