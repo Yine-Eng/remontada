@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Remontada
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-UID:remontada-20261216@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20261216T083000
-DTEND;TZID=America/New_York:20261216T084500
-SUMMARY:Remontada Day 1: LeetCode · System design · AI round
+UID:remontada-20261231@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20261231T083000
+DTEND;TZID=America/New_York:20261231T084500
+SUMMARY:Remontada Day 1: LeetCode · System design · OOP/LLD
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
   [LeetCode (new)] Contains Duplicate  https://leetcode.com/problems/contai
@@ -24,9 +24,10 @@ DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n-
  esign/in-a-hurry/how-to-prepare\n- [System design] How SD interviews work:
   Watch: ByteByteGo — System Design Interview: A Step-By-Step Guide  http
  s://www.youtube.com/watch?v=i7twT3x5yv8\n- [System design] After: explain 
- the concept to Claude in your own words + where you'd use it\n- [AI round]
-  AI round (from scratch\, 50 min): ask Claude for 'Library checkout servic
- e (due dates + late fees)'
+ the concept to Claude in your own words + where you'd use it\n- [OOP/LLD] 
+ OOP/LLD read: LLD: what it is + how it's graded  https://www.hellointervie
+ w.com/learn/low-level-design/in-a-hurry/introduction\n- [OOP/LLD] OOP/LLD 
+ timed (45 min): ask Claude for 'Parking lot'
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -35,11 +36,11 @@ TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:remontada-20261217@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20261217T083000
-DTEND;TZID=America/New_York:20261217T084500
-SUMMARY:Remontada Day 2: LeetCode · System design · OOP/LLD
+UID:remontada-20270101@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270101T083000
+DTEND;TZID=America/New_York:20270101T084500
+SUMMARY:Remontada Day 2: LeetCode · System design · Live coding
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
   [LeetCode (new)] Encode and Decode Strings  https://neetcode.io/problems/
@@ -53,10 +54,8 @@ DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n-
  y/delivery\n- [System design] The delivery framework: Read: Core concepts 
  overview  https://www.hellointerview.com/learn/system-design/in-a-hurry/co
  re-concepts\n- [System design] After: explain the concept to Claude in you
- r own words + where you'd use it\n- [OOP/LLD] OOP/LLD read: LLD: what it i
- s + how it's graded  https://www.hellointerview.com/learn/low-level-design
- /in-a-hurry/introduction\n- [OOP/LLD] OOP/LLD timed (45 min): ask Claude f
- or 'Parking lot'
+ r own words + where you'd use it\n- [Live coding] Live coding mock #1: ask
+  Claude (or a friend) for a 50-min problem\; plan 10 min first
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -65,11 +64,12 @@ TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:remontada-20261218@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20261218T083000
-DTEND;TZID=America/New_York:20261218T084500
-SUMMARY:Remontada Day 3: LeetCode · System design · Live coding
+UID:remontada-20270102@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270102T083000
+DTEND;TZID=America/New_York:20270102T084500
+SUMMARY:Remontada Day 3: LeetCode · System design · AI round · Behavior
+ al
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
   [LeetCode (new)] Longest Consecutive Sequence  https://leetcode.com/probl
@@ -84,8 +84,10 @@ DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n-
  ls: Watch: ByteByteGo videos on HTTP / TCP / DNS  https://www.youtube.com/
  results?search_query=ByteByteGo+how+does+DNS+work+HTTP+TCP\n- [System desi
  gn] After: explain the concept to Claude in your own words + where you'd u
- se it\n- [Live coding] Live coding mock #1: ask Claude (or a friend) for a
-  50-min problem\; plan 10 min first
+ se it\n- [AI round] AI round (existing codebase\, 60-90 min): RelayCRM: 2 
+ frontend tickets (list + detail screens)\n- [Behavioral] Behavioral: Rewri
+ te Tell Me About Yourself (45 s\, no internship walkthrough) and say it ou
+ t loud 3x
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -94,29 +96,52 @@ TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:remontada-20261219@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20261219T083000
-DTEND;TZID=America/New_York:20261219T084500
-SUMMARY:Remontada Day 4: LeetCode · System design · AI round · Behavior
- al
+UID:remontada-20270103@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270103T083000
+DTEND;TZID=America/New_York:20270103T084500
+SUMMARY:Remontada Day 4: LeetCode · Weekly review · Behavioral
+DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
+ [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
+  [LeetCode (review)] Top K Frequent Elements  https://leetcode.com/problem
+ s/top-k-frequent-elements/\n- [LeetCode (review)] Encode and Decode String
+ s  https://neetcode.io/problems/string-encode-and-decode\n- [LeetCode (rev
+ iew)] Product of Array Except Self  https://leetcode.com/problems/product-
+ of-array-except-self/\n- [LeetCode (review)] Valid Sudoku  https://leetcod
+ e.com/problems/valid-sudoku/\n- [LeetCode (review)] Longest Consecutive Se
+ quence  https://leetcode.com/problems/longest-consecutive-sequence/\n- [We
+ ekly review] Weekly review: reread your weakness log\, redo the 2 problems
+  you struggled with most\n- [Behavioral] Behavioral: Story: the classifier
+  you deleted (feedback / changed your mind). Say it out loud\, time it
+URL:https://yine-eng.github.io/remontada/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Remontada
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:remontada-20270104@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270104T083000
+DTEND;TZID=America/New_York:20270104T084500
+SUMMARY:Remontada Day 5: LeetCode · System design · OOP/LLD
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
   [LeetCode (new)] 3Sum  https://leetcode.com/problems/3sum/\n- [LeetCode (
  new)] Container With Most Water  https://leetcode.com/problems/container-w
  ith-most-water/\n- [LeetCode (new)] Trapping Rain Water  https://leetcode.
- com/problems/trapping-rain-water/\n- [LeetCode (review)] Top K Frequent El
- ements  https://leetcode.com/problems/top-k-frequent-elements/\n- [LeetCod
- e (review)] Encode and Decode Strings  https://neetcode.io/problems/string
- -encode-and-decode\n- [System design] API design: Read: API design  https:
- //www.hellointerview.com/learn/system-design/core-concepts/api-design\n- [
- System design] API design: Watch: ByteByteGo REST vs GraphQL vs gRPC  http
- s://www.youtube.com/results?search_query=ByteByteGo+REST+GraphQL+gRPC\n- [
- System design] After: explain the concept to Claude in your own words + wh
- ere you'd use it\n- [AI round] AI round (existing codebase\, 60-90 min): R
- elayCRM: 2 frontend tickets (list + detail screens)\n- [Behavioral] Behavi
- oral: Rewrite Tell Me About Yourself (45 s\, no internship walkthrough) an
- d say it out loud 3x
+ com/problems/trapping-rain-water/\n- [LeetCode (review)] Valid Palindrome 
+  https://leetcode.com/problems/valid-palindrome/\n- [LeetCode (review)] Tw
+ o Sum II - Input Array Is Sorted  https://leetcode.com/problems/two-sum-ii
+ -input-array-is-sorted/\n- [System design] API design: Read: API design  h
+ ttps://www.hellointerview.com/learn/system-design/core-concepts/api-design
+ \n- [System design] API design: Watch: ByteByteGo REST vs GraphQL vs gRPC 
+  https://www.youtube.com/results?search_query=ByteByteGo+REST+GraphQL+gRPC
+ \n- [System design] After: explain the concept to Claude in your own words
+  + where you'd use it\n- [OOP/LLD] OOP/LLD read: LLD delivery framework  h
+ ttps://www.hellointerview.com/learn/low-level-design/in-a-hurry/delivery\n
+ - [OOP/LLD] OOP/LLD timed (45 min): ask Claude for 'Connect Four'
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -125,37 +150,11 @@ TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:remontada-20261220@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20261220T083000
-DTEND;TZID=America/New_York:20261220T084500
-SUMMARY:Remontada Day 5: LeetCode · Weekly review · Behavioral
-DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
- [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (review)] Product of Array Except Self  https://leetcode.com/pr
- oblems/product-of-array-except-self/\n- [LeetCode (review)] Valid Sudoku  
- https://leetcode.com/problems/valid-sudoku/\n- [LeetCode (review)] Longest
-  Consecutive Sequence  https://leetcode.com/problems/longest-consecutive-s
- equence/\n- [LeetCode (review)] Valid Palindrome  https://leetcode.com/pro
- blems/valid-palindrome/\n- [LeetCode (review)] Two Sum II - Input Array Is
-  Sorted  https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/\n
- - [Weekly review] Weekly review: reread your weakness log\, redo the 2 pro
- blems you struggled with most\n- [Behavioral] Behavioral: Story: the class
- ifier you deleted (feedback / changed your mind). Say it out loud\, time i
- t
-URL:https://yine-eng.github.io/remontada/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Remontada
-TRIGGER:-PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:remontada-20261221@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20261221T083000
-DTEND;TZID=America/New_York:20261221T084500
-SUMMARY:Remontada Day 6: LeetCode · System design · OOP/LLD
+UID:remontada-20270105@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270105T083000
+DTEND;TZID=America/New_York:20270105T084500
+SUMMARY:Remontada Day 6: LeetCode · System design · Live coding
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
   [LeetCode (new)] Best Time to Buy and Sell Stock  https://leetcode.com/pr
@@ -170,9 +169,8 @@ DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n-
  ign/core-concepts/data-modeling\n- [System design] Data modeling: Watch: S
  QL vs NoSQL  https://www.youtube.com/results?search_query=ByteByteGo+SQL+v
  s+NoSQL\n- [System design] After: explain the concept to Claude in your ow
- n words + where you'd use it\n- [OOP/LLD] OOP/LLD read: LLD delivery frame
- work  https://www.hellointerview.com/learn/low-level-design/in-a-hurry/del
- ivery\n- [OOP/LLD] OOP/LLD timed (45 min): ask Claude for 'Connect Four'
+ n words + where you'd use it\n- [Live coding] Live coding mock #2: ask Cla
+ ude (or a friend) for a 50-min problem\; plan 10 min first
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -181,11 +179,11 @@ TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:remontada-20261222@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20261222T083000
-DTEND;TZID=America/New_York:20261222T084500
-SUMMARY:Remontada Day 7: LeetCode · System design · Live coding
+UID:remontada-20270106@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270106T083000
+DTEND;TZID=America/New_York:20270106T084500
+SUMMARY:Remontada Day 7: LeetCode · System design · AI round
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
   [LeetCode (new)] Permutation in String  https://leetcode.com/problems/per
@@ -200,8 +198,8 @@ DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n-
  ase indexing: Watch: How database indexes work  https://www.youtube.com/re
  sults?search_query=ByteByteGo+database+index+B-tree\n- [System design] Aft
  er: explain the concept to Claude in your own words + where you'd use it\n
- - [Live coding] Live coding mock #2: ask Claude (or a friend) for a 50-min
-  problem\; plan 10 min first
+ - [AI round] AI round (from scratch\, 50 min): ask Claude for 'Library che
+ ckout service (due dates + late fees)'
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -210,11 +208,11 @@ TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:remontada-20261223@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20261223T083000
-DTEND;TZID=America/New_York:20261223T084500
-SUMMARY:Remontada Day 8: LeetCode · System design · AI round
+UID:remontada-20270107@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270107T083000
+DTEND;TZID=America/New_York:20270107T084500
+SUMMARY:Remontada Day 8: LeetCode · System design · OOP/LLD
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
   [LeetCode (new)] Valid Parentheses  https://leetcode.com/problems/valid-p
@@ -229,8 +227,9 @@ DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n-
  s/caching\n- [System design] Caching: Watch: Caching strategies  https://w
  ww.youtube.com/results?search_query=ByteByteGo+cache+strategies\n- [System
   design] After: explain the concept to Claude in your own words + where yo
- u'd use it\n- [AI round] AI round (from scratch\, 50 min): ask Claude for 
- 'Rate-limited public API with per-key quotas'
+ u'd use it\n- [OOP/LLD] OOP/LLD read: OOP concepts  https://www.hellointer
+ view.com/learn/low-level-design/in-a-hurry/oop-concepts\n- [OOP/LLD] OOP/L
+ LD timed (45 min): ask Claude for 'Elevator system'
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -239,11 +238,11 @@ TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:remontada-20261224@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20261224T083000
-DTEND;TZID=America/New_York:20261224T084500
-SUMMARY:Remontada Day 9: LeetCode · System design · OOP/LLD
+UID:remontada-20270108@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270108T083000
+DTEND;TZID=America/New_York:20270108T084500
+SUMMARY:Remontada Day 9: LeetCode · System design · Live coding
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
   [LeetCode (new)] Generate Parentheses  https://leetcode.com/problems/gene
@@ -257,10 +256,8 @@ DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n-
  - [System design] Sharding & replication: Watch: Database sharding & repli
  cation  https://www.youtube.com/results?search_query=ByteByteGo+database+s
  harding+replication\n- [System design] After: explain the concept to Claud
- e in your own words + where you'd use it\n- [OOP/LLD] OOP/LLD read: OOP co
- ncepts  https://www.hellointerview.com/learn/low-level-design/in-a-hurry/o
- op-concepts\n- [OOP/LLD] OOP/LLD timed (45 min): ask Claude for 'Elevator 
- system'
+ e in your own words + where you'd use it\n- [Live coding] Live coding mock
+  #3: ask Claude (or a friend) for a 50-min problem\; plan 10 min first
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -269,11 +266,12 @@ TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:remontada-20261225@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20261225T083000
-DTEND;TZID=America/New_York:20261225T084500
-SUMMARY:Remontada Day 10: LeetCode · System design · Live coding
+UID:remontada-20270109@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270109T083000
+DTEND;TZID=America/New_York:20270109T084500
+SUMMARY:Remontada Day 10: LeetCode · System design · AI round · Behavio
+ ral
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
   [LeetCode (new)] Largest Rectangle in Histogram  https://leetcode.com/pro
@@ -287,8 +285,10 @@ DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n-
  re-concepts/consistent-hashing\n- [System design] Consistent hashing: Watc
  h: Consistent hashing  https://www.youtube.com/results?search_query=ByteBy
  teGo+consistent+hashing\n- [System design] After: explain the concept to C
- laude in your own words + where you'd use it\n- [Live coding] Live coding 
- mock #3: ask Claude (or a friend) for a 50-min problem\; plan 10 min first
+ laude in your own words + where you'd use it\n- [AI round] AI round (exist
+ ing codebase\, 60-90 min): airlock: next milestone ticket\n- [Behavioral] 
+ Behavioral: Story: the answer that only looked real (something broke / qua
+ lity)
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -297,29 +297,52 @@ TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:remontada-20261226@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20261226T083000
-DTEND;TZID=America/New_York:20261226T084500
-SUMMARY:Remontada Day 11: LeetCode · System design · AI round · Behavio
- ral
+UID:remontada-20270110@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270110T083000
+DTEND;TZID=America/New_York:20270110T084500
+SUMMARY:Remontada Day 11: LeetCode · Weekly review · Behavioral
+DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
+ [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
+  [LeetCode (review)] Min Stack  https://leetcode.com/problems/min-stack/\n
+ - [LeetCode (review)] Evaluate Reverse Polish Notation  https://leetcode.c
+ om/problems/evaluate-reverse-polish-notation/\n- [LeetCode (review)] Gener
+ ate Parentheses  https://leetcode.com/problems/generate-parentheses/\n- [L
+ eetCode (review)] Daily Temperatures  https://leetcode.com/problems/daily-
+ temperatures/\n- [LeetCode (review)] Car Fleet  https://leetcode.com/probl
+ ems/car-fleet/\n- [Weekly review] Weekly review: reread your weakness log\
+ , redo the 2 problems you struggled with most\n- [Behavioral] Behavioral: 
+ NEW story: a setback and what you changed after it (failure / resilience)
+URL:https://yine-eng.github.io/remontada/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Remontada
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:remontada-20270111@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270111T083000
+DTEND;TZID=America/New_York:20270111T084500
+SUMMARY:Remontada Day 12: LeetCode · System design · OOP/LLD
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
   [LeetCode (new)] Koko Eating Bananas  https://leetcode.com/problems/koko-
  eating-bananas/\n- [LeetCode (new)] Find Minimum in Rotated Sorted Array  
  https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/\n- [Le
  etCode (new)] Search in Rotated Sorted Array  https://leetcode.com/problem
- s/search-in-rotated-sorted-array/\n- [LeetCode (review)] Min Stack  https:
- //leetcode.com/problems/min-stack/\n- [LeetCode (review)] Evaluate Reverse
-  Polish Notation  https://leetcode.com/problems/evaluate-reverse-polish-no
- tation/\n- [System design] CAP theorem & consistency: Read: CAP theorem  h
- ttps://www.hellointerview.com/learn/system-design/core-concepts/cap-theore
- m\n- [System design] CAP theorem & consistency: Watch: CAP theorem  https:
- //www.youtube.com/results?search_query=ByteByteGo+CAP+theorem\n- [System d
- esign] After: explain the concept to Claude in your own words + where you'
- d use it\n- [AI round] AI round (existing codebase\, 60-90 min): airlock: 
- next milestone ticket\n- [Behavioral] Behavioral: Story: the answer that o
- nly looked real (something broke / quality)
+ s/search-in-rotated-sorted-array/\n- [LeetCode (review)] Largest Rectangle
+  in Histogram  https://leetcode.com/problems/largest-rectangle-in-histogra
+ m/\n- [LeetCode (review)] Binary Search  https://leetcode.com/problems/bin
+ ary-search/\n- [System design] CAP theorem & consistency: Read: CAP theore
+ m  https://www.hellointerview.com/learn/system-design/core-concepts/cap-th
+ eorem\n- [System design] CAP theorem & consistency: Watch: CAP theorem  ht
+ tps://www.youtube.com/results?search_query=ByteByteGo+CAP+theorem\n- [Syst
+ em design] After: explain the concept to Claude in your own words + where 
+ you'd use it\n- [OOP/LLD] OOP/LLD read: Design principles (SOLID etc.)  ht
+ tps://www.hellointerview.com/learn/low-level-design/in-a-hurry/design-prin
+ ciples\n- [OOP/LLD] OOP/LLD timed (45 min): ask Claude for 'Amazon locker'
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -328,36 +351,11 @@ TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:remontada-20261227@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20261227T083000
-DTEND;TZID=America/New_York:20261227T084500
-SUMMARY:Remontada Day 12: LeetCode · Weekly review · Behavioral
-DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
- [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (review)] Generate Parentheses  https://leetcode.com/problems/g
- enerate-parentheses/\n- [LeetCode (review)] Daily Temperatures  https://le
- etcode.com/problems/daily-temperatures/\n- [LeetCode (review)] Car Fleet  
- https://leetcode.com/problems/car-fleet/\n- [LeetCode (review)] Largest Re
- ctangle in Histogram  https://leetcode.com/problems/largest-rectangle-in-h
- istogram/\n- [LeetCode (review)] Binary Search  https://leetcode.com/probl
- ems/binary-search/\n- [Weekly review] Weekly review: reread your weakness 
- log\, redo the 2 problems you struggled with most\n- [Behavioral] Behavior
- al: NEW story: a setback and what you changed after it (failure / resilien
- ce)
-URL:https://yine-eng.github.io/remontada/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Remontada
-TRIGGER:-PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:remontada-20261228@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20261228T083000
-DTEND;TZID=America/New_York:20261228T084500
-SUMMARY:Remontada Day 13: LeetCode · System design · OOP/LLD
+UID:remontada-20270112@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270112T083000
+DTEND;TZID=America/New_York:20270112T084500
+SUMMARY:Remontada Day 13: LeetCode · System design · Live coding
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
   [LeetCode (new)] Time Based Key-Value Store  https://leetcode.com/problem
@@ -372,10 +370,8 @@ DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n-
  gn] Numbers to know + key technologies: Read: Key technologies  https://ww
  w.hellointerview.com/learn/system-design/in-a-hurry/key-technologies\n- [S
  ystem design] After: explain the concept to Claude in your own words + whe
- re you'd use it\n- [OOP/LLD] OOP/LLD read: Design principles (SOLID etc.) 
-  https://www.hellointerview.com/learn/low-level-design/in-a-hurry/design-p
- rinciples\n- [OOP/LLD] OOP/LLD timed (45 min): ask Claude for 'Amazon lock
- er'
+ re you'd use it\n- [Live coding] Live coding mock #4: ask Claude (or a fri
+ end) for a 50-min problem\; plan 10 min first
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -384,11 +380,11 @@ TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:remontada-20261229@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20261229T083000
-DTEND;TZID=America/New_York:20261229T084500
-SUMMARY:Remontada Day 14: LeetCode · System design · Live coding
+UID:remontada-20270113@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270113T083000
+DTEND;TZID=America/New_York:20270113T084500
+SUMMARY:Remontada Day 14: LeetCode · System design · AI round
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
   [LeetCode (new)] Merge Two Sorted Lists  https://leetcode.com/problems/me
@@ -403,8 +399,8 @@ DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n-
  em design] Load balancers\, API gateways\, CDNs: Watch: Load balancers & C
  DNs  https://www.youtube.com/results?search_query=ByteByteGo+load+balancer
  +CDN\n- [System design] After: explain the concept to Claude in your own w
- ords + where you'd use it\n- [Live coding] Live coding mock #4: ask Claude
-  (or a friend) for a 50-min problem\; plan 10 min first
+ ords + where you'd use it\n- [AI round] AI round (from scratch\, 50 min): 
+ ask Claude for 'Rate-limited public API with per-key quotas'
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -413,11 +409,11 @@ TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:remontada-20261230@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20261230T083000
-DTEND;TZID=America/New_York:20261230T084500
-SUMMARY:Remontada Day 15: LeetCode · System design · AI round
+UID:remontada-20270114@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270114T083000
+DTEND;TZID=America/New_York:20270114T084500
+SUMMARY:Remontada Day 15: LeetCode · System design · OOP/LLD
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
   [LeetCode (new)] Remove Nth Node From End of List  https://leetcode.com/p
@@ -430,8 +426,9 @@ DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n-
  orted-arrays/\n- [System design] Redis: Read: Redis deep dive  https://www
  .hellointerview.com/learn/system-design/deep-dives/redis\n- [System design
  ] After: explain the concept to Claude in your own words + where you'd use
-  it\n- [AI round] AI round (from scratch\, 50 min): ask Claude for 'Packag
- e tracking service with status webhooks'
+  it\n- [OOP/LLD] OOP/LLD read: Design patterns  https://www.hellointerview
+ .com/learn/low-level-design/in-a-hurry/patterns\n- [OOP/LLD] OOP/LLD timed
+  (45 min): ask Claude for 'In-memory file system'
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -440,11 +437,11 @@ TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:remontada-20261231@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20261231T083000
-DTEND;TZID=America/New_York:20261231T084500
-SUMMARY:Remontada Day 16: LeetCode · System design · OOP/LLD
+UID:remontada-20270115@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270115T083000
+DTEND;TZID=America/New_York:20270115T084500
+SUMMARY:Remontada Day 16: LeetCode · System design · Live coding
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
   [LeetCode (new)] Find the Duplicate Number  https://leetcode.com/problems
@@ -456,9 +453,8 @@ DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n-
  e-two-sorted-lists/\n- [System design] Postgres: Read: Postgres deep dive 
   https://www.hellointerview.com/learn/system-design/deep-dives/postgres\n-
   [System design] After: explain the concept to Claude in your own words + 
- where you'd use it\n- [OOP/LLD] OOP/LLD read: Design patterns  https://www
- .hellointerview.com/learn/low-level-design/in-a-hurry/patterns\n- [OOP/LLD
- ] OOP/LLD timed (45 min): ask Claude for 'In-memory file system'
+ where you'd use it\n- [Live coding] Live coding mock #5: ask Claude (or a 
+ friend) for a 50-min problem\; plan 10 min first
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -467,11 +463,12 @@ TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:remontada-20270101@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20270101T083000
-DTEND;TZID=America/New_York:20270101T084500
-SUMMARY:Remontada Day 17: LeetCode · System design · Live coding
+UID:remontada-20270116@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270116T083000
+DTEND;TZID=America/New_York:20270116T084500
+SUMMARY:Remontada Day 17: LeetCode · System design · AI round · Behavio
+ ral
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
   [LeetCode (new)] Reverse Nodes in k-Group  https://leetcode.com/problems/
@@ -485,8 +482,9 @@ DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n-
   Kafka & message queues: Watch: Message queues  https://www.youtube.com/re
  sults?search_query=ByteByteGo+message+queue+kafka\n- [System design] After
  : explain the concept to Claude in your own words + where you'd use it\n- 
- [Live coding] Live coding mock #5: ask Claude (or a friend) for a 50-min p
- roblem\; plan 10 min first
+ [AI round] AI round (existing codebase\, 60-90 min): Ask Claude for a 3-ti
+ cket bug-fix set in a seeded repo\n- [Behavioral] Behavioral: Story: ownin
+ g the Morgan Stanley backend (most technical project / deep dive)
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -495,28 +493,52 @@ TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:remontada-20270102@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20270102T083000
-DTEND;TZID=America/New_York:20270102T084500
-SUMMARY:Remontada Day 18: LeetCode · System design · AI round · Behavio
- ral
+UID:remontada-20270117@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270117T083000
+DTEND;TZID=America/New_York:20270117T084500
+SUMMARY:Remontada Day 18: LeetCode · Weekly review · Behavioral
+DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
+ [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
+  [LeetCode (review)] Contains Duplicate  https://leetcode.com/problems/con
+ tains-duplicate/\n- [LeetCode (review)] Valid Anagram  https://leetcode.co
+ m/problems/valid-anagram/\n- [LeetCode (review)] Remove Nth Node From End 
+ of List  https://leetcode.com/problems/remove-nth-node-from-end-of-list/\n
+ - [LeetCode (review)] Copy List with Random Pointer  https://leetcode.com/
+ problems/copy-list-with-random-pointer/\n- [LeetCode (review)] Add Two Num
+ bers  https://leetcode.com/problems/add-two-numbers/\n- [Weekly review] We
+ ekly review: reread your weakness log\, redo the 2 problems you struggled 
+ with most\n- [Behavioral] Behavioral: Find a REAL teammate-conflict story 
+ and write it in STAR form
+URL:https://yine-eng.github.io/remontada/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Remontada
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:remontada-20270118@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270118T083000
+DTEND;TZID=America/New_York:20270118T084500
+SUMMARY:Remontada Day 19: LeetCode · System design · OOP/LLD
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
   [LeetCode (new)] Non-overlapping Intervals  https://leetcode.com/problems
  /non-overlapping-intervals/\n- [LeetCode (new)] Meeting Rooms  https://nee
  tcode.io/problems/meeting-schedule\n- [LeetCode (new)] Meeting Rooms II  h
- ttps://neetcode.io/problems/meeting-schedule-ii\n- [LeetCode (review)] Con
- tains Duplicate  https://leetcode.com/problems/contains-duplicate/\n- [Lee
- tCode (review)] Valid Anagram  https://leetcode.com/problems/valid-anagram
- /\n- [System design] DynamoDB & Cassandra: Read: DynamoDB  https://www.hel
- lointerview.com/learn/system-design/deep-dives/dynamodb\n- [System design]
-  DynamoDB & Cassandra: Read: Cassandra  https://www.hellointerview.com/lea
- rn/system-design/deep-dives/cassandra\n- [System design] After: explain th
- e concept to Claude in your own words + where you'd use it\n- [AI round] A
- I round (existing codebase\, 60-90 min): Ask Claude for a 3-ticket bug-fix
-  set in a seeded repo\n- [Behavioral] Behavioral: Story: owning the Morgan
-  Stanley backend (most technical project / deep dive)
+ ttps://neetcode.io/problems/meeting-schedule-ii\n- [LeetCode (review)] Two
+  Sum  https://leetcode.com/problems/two-sum/\n- [LeetCode (review)] Group 
+ Anagrams  https://leetcode.com/problems/group-anagrams/\n- [System design]
+  DynamoDB & Cassandra: Read: DynamoDB  https://www.hellointerview.com/lear
+ n/system-design/deep-dives/dynamodb\n- [System design] DynamoDB & Cassandr
+ a: Read: Cassandra  https://www.hellointerview.com/learn/system-design/dee
+ p-dives/cassandra\n- [System design] After: explain the concept to Claude 
+ in your own words + where you'd use it\n- [OOP/LLD] OOP/LLD read: Concurre
+ ncy intro  https://www.hellointerview.com/learn/low-level-design/concurren
+ cy/intro\n- [OOP/LLD] OOP/LLD timed (45 min): ask Claude for 'Movie ticket
+  booking (BookMyShow)'
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -525,36 +547,11 @@ TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:remontada-20270103@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20270103T083000
-DTEND;TZID=America/New_York:20270103T084500
-SUMMARY:Remontada Day 19: LeetCode · Weekly review · Behavioral
-DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
- [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (review)] Remove Nth Node From End of List  https://leetcode.co
- m/problems/remove-nth-node-from-end-of-list/\n- [LeetCode (review)] Copy L
- ist with Random Pointer  https://leetcode.com/problems/copy-list-with-rand
- om-pointer/\n- [LeetCode (review)] Add Two Numbers  https://leetcode.com/p
- roblems/add-two-numbers/\n- [LeetCode (review)] Two Sum  https://leetcode.
- com/problems/two-sum/\n- [LeetCode (review)] Group Anagrams  https://leetc
- ode.com/problems/group-anagrams/\n- [Weekly review] Weekly review: reread 
- your weakness log\, redo the 2 problems you struggled with most\n- [Behavi
- oral] Behavioral: Find a REAL teammate-conflict story and write it in STAR
-  form
-URL:https://yine-eng.github.io/remontada/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Remontada
-TRIGGER:-PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:remontada-20270104@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20270104T083000
-DTEND;TZID=America/New_York:20270104T084500
-SUMMARY:Remontada Day 20: LeetCode · System design · OOP/LLD
+UID:remontada-20270119@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270119T083000
+DTEND;TZID=America/New_York:20270119T084500
+SUMMARY:Remontada Day 20: LeetCode · System design · Live coding
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
   [LeetCode (new)] Minimum Interval to Include Each Query  https://leetcode
@@ -567,9 +564,8 @@ DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n-
  em design] Pattern: scaling reads: Read: Scaling reads  https://www.helloi
  nterview.com/learn/system-design/patterns/scaling-reads\n- [System design]
   After: explain the concept to Claude in your own words + where you'd use 
- it\n- [OOP/LLD] OOP/LLD read: Concurrency intro  https://www.hellointervie
- w.com/learn/low-level-design/concurrency/intro\n- [OOP/LLD] OOP/LLD timed 
- (45 min): ask Claude for 'Movie ticket booking (BookMyShow)'
+ it\n- [Live coding] Live coding mock #6: ask Claude (or a friend) for a 50
+ -min problem\; plan 10 min first
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -578,11 +574,11 @@ TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:remontada-20270105@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20270105T083000
-DTEND;TZID=America/New_York:20270105T084500
-SUMMARY:Remontada Day 21: LeetCode · System design · Live coding
+UID:remontada-20270120@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270120T083000
+DTEND;TZID=America/New_York:20270120T084500
+SUMMARY:Remontada Day 21: LeetCode · System design · AI round
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
   [LeetCode (new)] Diameter of Binary Tree  https://leetcode.com/problems/d
@@ -594,407 +590,8 @@ DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n-
  -frequent-elements/\n- [System design] Pattern: scaling writes: Read: Scal
  ing writes  https://www.hellointerview.com/learn/system-design/patterns/sc
  aling-writes\n- [System design] After: explain the concept to Claude in yo
- ur own words + where you'd use it\n- [Live coding] Live coding mock #6: as
- k Claude (or a friend) for a 50-min problem\; plan 10 min first
-URL:https://yine-eng.github.io/remontada/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Remontada
-TRIGGER:-PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:remontada-20270106@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20270106T083000
-DTEND;TZID=America/New_York:20270106T084500
-SUMMARY:Remontada Day 22: LeetCode · System design · AI round
-DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
- [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (new)] Subtree of Another Tree  https://leetcode.com/problems/s
- ubtree-of-another-tree/\n- [LeetCode (new)] Lowest Common Ancestor of a Bi
- nary Search Tree  https://leetcode.com/problems/lowest-common-ancestor-of-
- a-binary-search-tree/\n- [LeetCode (new)] Binary Tree Level Order Traversa
- l  https://leetcode.com/problems/binary-tree-level-order-traversal/\n- [Le
- etCode (review)] Encode and Decode Strings  https://neetcode.io/problems/s
- tring-encode-and-decode\n- [LeetCode (review)] Reverse Nodes in k-Group  h
- ttps://leetcode.com/problems/reverse-nodes-in-k-group/\n- [System design] 
- Pattern: real-time updates: Read: Real-time updates  https://www.hellointe
- rview.com/learn/system-design/patterns/realtime-updates\n- [System design]
-  After: explain the concept to Claude in your own words + where you'd use 
- it\n- [AI round] AI round (from scratch\, 50 min): ask Claude for 'Invento
- ry reservation with holds that expire'
-URL:https://yine-eng.github.io/remontada/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Remontada
-TRIGGER:-PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:remontada-20270107@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20270107T083000
-DTEND;TZID=America/New_York:20270107T084500
-SUMMARY:Remontada Day 23: LeetCode · System design · OOP/LLD
-DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
- [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (new)] Binary Tree Right Side View  https://leetcode.com/proble
- ms/binary-tree-right-side-view/\n- [LeetCode (new)] Count Good Nodes in Bi
- nary Tree  https://leetcode.com/problems/count-good-nodes-in-binary-tree/\
- n- [LeetCode (new)] Validate Binary Search Tree  https://leetcode.com/prob
- lems/validate-binary-search-tree/\n- [LeetCode (review)] Insert Interval  
- https://leetcode.com/problems/insert-interval/\n- [LeetCode (review)] Merg
- e Intervals  https://leetcode.com/problems/merge-intervals/\n- [System des
- ign] Pattern: dealing with contention: Read: Dealing with contention  http
- s://www.hellointerview.com/learn/system-design/patterns/dealing-with-conte
- ntion\n- [System design] After: explain the concept to Claude in your own 
- words + where you'd use it\n- [OOP/LLD] OOP/LLD read: Concurrency: correct
- ness  https://www.hellointerview.com/learn/low-level-design/concurrency/co
- rrectness\n- [OOP/LLD] OOP/LLD timed (45 min): ask Claude for 'Logging ser
- vice'
-URL:https://yine-eng.github.io/remontada/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Remontada
-TRIGGER:-PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:remontada-20270108@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20270108T083000
-DTEND;TZID=America/New_York:20270108T084500
-SUMMARY:Remontada Day 24: LeetCode · System design · Live coding
-DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
- [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (new)] Kth Smallest Element in a BST  https://leetcode.com/prob
- lems/kth-smallest-element-in-a-bst/\n- [LeetCode (new)] Construct Binary T
- ree from Preorder and Inorder Traversal  https://leetcode.com/problems/con
- struct-binary-tree-from-preorder-and-inorder-traversal/\n- [LeetCode (new)
- ] Binary Tree Maximum Path Sum  https://leetcode.com/problems/binary-tree-
- maximum-path-sum/\n- [LeetCode (review)] Product of Array Except Self  htt
- ps://leetcode.com/problems/product-of-array-except-self/\n- [LeetCode (rev
- iew)] Valid Sudoku  https://leetcode.com/problems/valid-sudoku/\n- [System
-  design] Pattern: multi-step processes: Read: Multi-step processes  https:
- //www.hellointerview.com/learn/system-design/patterns/multi-step-processes
- \n- [System design] After: explain the concept to Claude in your own words
-  + where you'd use it\n- [Live coding] Live coding mock #7: ask Claude (or
-  a friend) for a 50-min problem\; plan 10 min first
-URL:https://yine-eng.github.io/remontada/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Remontada
-TRIGGER:-PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:remontada-20270109@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20270109T083000
-DTEND;TZID=America/New_York:20270109T084500
-SUMMARY:Remontada Day 25: LeetCode · System design · AI round · Behavio
- ral
-DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
- [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (new)] Serialize and Deserialize Binary Tree  https://leetcode.
- com/problems/serialize-and-deserialize-binary-tree/\n- [LeetCode (new)] Kt
- h Largest Element in a Stream  https://leetcode.com/problems/kth-largest-e
- lement-in-a-stream/\n- [LeetCode (new)] Last Stone Weight  https://leetcod
- e.com/problems/last-stone-weight/\n- [LeetCode (review)] Longest Consecuti
- ve Sequence  https://leetcode.com/problems/longest-consecutive-sequence/\n
- - [LeetCode (review)] Valid Palindrome  https://leetcode.com/problems/vali
- d-palindrome/\n- [System design] Pattern: large blobs + long-running tasks
- : Read: Large blobs  https://www.hellointerview.com/learn/system-design/pa
- tterns/large-blobs\n- [System design] Pattern: large blobs + long-running 
- tasks: Read: Long-running tasks  https://www.hellointerview.com/learn/syst
- em-design/patterns/long-running-tasks\n- [System design] After: explain th
- e concept to Claude in your own words + where you'd use it\n- [AI round] A
- I round (existing codebase\, 60-90 min): RelayCRM: add pagination + filter
- ing ticket with tests\n- [Behavioral] Behavioral: Story: leadership (STAT/
- ISO or the problem-solving group you started)
-URL:https://yine-eng.github.io/remontada/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Remontada
-TRIGGER:-PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:remontada-20270110@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20270110T083000
-DTEND;TZID=America/New_York:20270110T084500
-SUMMARY:Remontada Day 26: LeetCode · Weekly review · Behavioral
-DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
- [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (review)] Two Sum II - Input Array Is Sorted  https://leetcode.
- com/problems/two-sum-ii-input-array-is-sorted/\n- [LeetCode (review)] Non-
- overlapping Intervals  https://leetcode.com/problems/non-overlapping-inter
- vals/\n- [LeetCode (review)] Meeting Rooms  https://neetcode.io/problems/m
- eeting-schedule\n- [LeetCode (review)] Meeting Rooms II  https://neetcode.
- io/problems/meeting-schedule-ii\n- [LeetCode (review)] 3Sum  https://leetc
- ode.com/problems/3sum/\n- [Weekly review] Weekly review: reread your weakn
- ess log\, redo the 2 problems you struggled with most\n- [Behavioral] Beha
- vioral: Story: learning Scala fast (learning quickly)
-URL:https://yine-eng.github.io/remontada/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Remontada
-TRIGGER:-PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:remontada-20270111@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20270111T083000
-DTEND;TZID=America/New_York:20270111T084500
-SUMMARY:Remontada Day 27: LeetCode · System design · OOP/LLD
-DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
- [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (new)] K Closest Points to Origin  https://leetcode.com/problem
- s/k-closest-points-to-origin/\n- [LeetCode (new)] Kth Largest Element in a
- n Array  https://leetcode.com/problems/kth-largest-element-in-an-array/\n-
-  [LeetCode (new)] Task Scheduler  https://leetcode.com/problems/task-sched
- uler/\n- [LeetCode (review)] Container With Most Water  https://leetcode.c
- om/problems/container-with-most-water/\n- [LeetCode (review)] Trapping Rai
- n Water  https://leetcode.com/problems/trapping-rain-water/\n- [System des
- ign] System design mock: URL shortener (Bitly) — design it yourself with
-  Claude (45 min) BEFORE reading\n- [System design] Then read/watch the bre
- akdown: URL shortener (Bitly)  https://www.hellointerview.com/learn/system
- -design/problem-breakdowns/bitly\n- [OOP/LLD] OOP/LLD read: Concurrency: c
- oordination  https://www.hellointerview.com/learn/low-level-design/concurr
- ency/coordination\n- [OOP/LLD] OOP/LLD timed (45 min): ask Claude for 'Rat
- e limiter (classes)'
-URL:https://yine-eng.github.io/remontada/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Remontada
-TRIGGER:-PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:remontada-20270112@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20270112T083000
-DTEND;TZID=America/New_York:20270112T084500
-SUMMARY:Remontada Day 28: LeetCode · Live coding
-DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
- [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (new)] Design Twitter  https://leetcode.com/problems/design-twi
- tter/\n- [LeetCode (new)] Find Median from Data Stream  https://leetcode.c
- om/problems/find-median-from-data-stream/\n- [LeetCode (new)] Maximum Suba
- rray  https://leetcode.com/problems/maximum-subarray/\n- [LeetCode (review
- )] Best Time to Buy and Sell Stock  https://leetcode.com/problems/best-tim
- e-to-buy-and-sell-stock/\n- [LeetCode (review)] Minimum Interval to Includ
- e Each Query  https://leetcode.com/problems/minimum-interval-to-include-ea
- ch-query/\n- [Live coding] Live coding mock #8: ask Claude (or a friend) f
- or a 50-min problem\; plan 10 min first
-URL:https://yine-eng.github.io/remontada/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Remontada
-TRIGGER:-PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:remontada-20270113@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20270113T083000
-DTEND;TZID=America/New_York:20270113T084500
-SUMMARY:Remontada Day 29: LeetCode · System design · AI round
-DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
- [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (new)] Jump Game  https://leetcode.com/problems/jump-game/\n- [
- LeetCode (new)] Jump Game II  https://leetcode.com/problems/jump-game-ii/\
- n- [LeetCode (new)] Gas Station  https://leetcode.com/problems/gas-station
- /\n- [LeetCode (review)] Invert Binary Tree  https://leetcode.com/problems
- /invert-binary-tree/\n- [LeetCode (review)] Maximum Depth of Binary Tree  
- https://leetcode.com/problems/maximum-depth-of-binary-tree/\n- [System des
- ign] System design mock: Distributed rate limiter — design it yourself w
- ith Claude (45 min) BEFORE reading\n- [System design] Then read/watch the 
- breakdown: Distributed rate limiter  https://www.hellointerview.com/learn/
- system-design/problem-breakdowns/distributed-rate-limiter\n- [AI round] AI
-  round (from scratch\, 50 min): ask Claude for 'Referral credits system'
-URL:https://yine-eng.github.io/remontada/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Remontada
-TRIGGER:-PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:remontada-20270114@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20270114T083000
-DTEND;TZID=America/New_York:20270114T084500
-SUMMARY:Remontada Day 30: LeetCode · OOP/LLD
-DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
- [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (new)] Hand of Straights  https://leetcode.com/problems/hand-of
- -straights/\n- [LeetCode (new)] Merge Triplets to Form Target Triplet  htt
- ps://leetcode.com/problems/merge-triplets-to-form-target-triplet/\n- [Leet
- Code (new)] Partition Labels  https://leetcode.com/problems/partition-labe
- ls/\n- [LeetCode (review)] Longest Substring Without Repeating Characters 
-  https://leetcode.com/problems/longest-substring-without-repeating-charact
- ers/\n- [LeetCode (review)] Longest Repeating Character Replacement  https
- ://leetcode.com/problems/longest-repeating-character-replacement/\n- [OOP/
- LLD] OOP/LLD timed (45 min): ask Claude for 'Inventory management'
-URL:https://yine-eng.github.io/remontada/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Remontada
-TRIGGER:-PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:remontada-20270115@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20270115T083000
-DTEND;TZID=America/New_York:20270115T084500
-SUMMARY:Remontada Day 31: LeetCode · System design · Live coding
-DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
- [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (new)] Valid Parenthesis String  https://leetcode.com/problems/
- valid-parenthesis-string/\n- [LeetCode (new)] Subsets  https://leetcode.co
- m/problems/subsets/\n- [LeetCode (new)] Combination Sum  https://leetcode.
- com/problems/combination-sum/\n- [LeetCode (review)] Diameter of Binary Tr
- ee  https://leetcode.com/problems/diameter-of-binary-tree/\n- [LeetCode (r
- eview)] Balanced Binary Tree  https://leetcode.com/problems/balanced-binar
- y-tree/\n- [System design] System design mock: Gopuff (local delivery) —
-  design it yourself with Claude (45 min) BEFORE reading\n- [System design]
-  Then read/watch the breakdown: Gopuff (local delivery)  https://www.hello
- interview.com/learn/system-design/problem-breakdowns/gopuff\n- [Live codin
- g] Live coding mock #9: ask Claude (or a friend) for a 50-min problem\; pl
- an 10 min first
-URL:https://yine-eng.github.io/remontada/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Remontada
-TRIGGER:-PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:remontada-20270116@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20270116T083000
-DTEND;TZID=America/New_York:20270116T084500
-SUMMARY:Remontada Day 32: LeetCode · AI round · Behavioral
-DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
- [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (new)] Combination Sum II  https://leetcode.com/problems/combin
- ation-sum-ii/\n- [LeetCode (new)] Permutations  https://leetcode.com/probl
- ems/permutations/\n- [LeetCode (new)] Subsets II  https://leetcode.com/pro
- blems/subsets-ii/\n- [LeetCode (review)] Same Tree  https://leetcode.com/p
- roblems/same-tree/\n- [LeetCode (review)] Permutation in String  https://l
- eetcode.com/problems/permutation-in-string/\n- [AI round] AI round (existi
- ng codebase\, 60-90 min): Open source: pick a 'good first issue' and fix i
- t\n- [Behavioral] Behavioral: Practice: 'Why this company?' for 3 target c
- ompanies
-URL:https://yine-eng.github.io/remontada/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Remontada
-TRIGGER:-PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:remontada-20270117@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20270117T083000
-DTEND;TZID=America/New_York:20270117T084500
-SUMMARY:Remontada Day 33: LeetCode · Weekly review · Behavioral
-DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
- [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (review)] Minimum Window Substring  https://leetcode.com/proble
- ms/minimum-window-substring/\n- [LeetCode (review)] Subtree of Another Tre
- e  https://leetcode.com/problems/subtree-of-another-tree/\n- [LeetCode (re
- view)] Lowest Common Ancestor of a Binary Search Tree  https://leetcode.co
- m/problems/lowest-common-ancestor-of-a-binary-search-tree/\n- [LeetCode (r
- eview)] Binary Tree Level Order Traversal  https://leetcode.com/problems/b
- inary-tree-level-order-traversal/\n- [LeetCode (review)] Sliding Window Ma
- ximum  https://leetcode.com/problems/sliding-window-maximum/\n- [Weekly re
- view] Weekly review: reread your weakness log\, redo the 2 problems you st
- ruggled with most\n- [Behavioral] Behavioral: Practice: strengths & weakne
- sses\, out loud\, record yourself
-URL:https://yine-eng.github.io/remontada/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Remontada
-TRIGGER:-PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:remontada-20270118@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20270118T083000
-DTEND;TZID=America/New_York:20270118T084500
-SUMMARY:Remontada Day 34: LeetCode · System design · OOP/LLD
-DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
- [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (new)] Word Search  https://leetcode.com/problems/word-search/\
- n- [LeetCode (new)] Palindrome Partitioning  https://leetcode.com/problems
- /palindrome-partitioning/\n- [LeetCode (new)] Letter Combinations of a Pho
- ne Number  https://leetcode.com/problems/letter-combinations-of-a-phone-nu
- mber/\n- [LeetCode (review)] Valid Parentheses  https://leetcode.com/probl
- ems/valid-parentheses/\n- [LeetCode (review)] Binary Tree Right Side View 
-  https://leetcode.com/problems/binary-tree-right-side-view/\n- [System des
- ign] System design mock: Ticketmaster — design it yourself with Claude (
- 45 min) BEFORE reading\n- [System design] Then read/watch the breakdown: T
- icketmaster  https://www.hellointerview.com/learn/system-design/problem-br
- eakdowns/ticketmaster\n- [OOP/LLD] OOP/LLD timed (45 min): ask Claude for 
- 'Vending machine'
-URL:https://yine-eng.github.io/remontada/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Remontada
-TRIGGER:-PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:remontada-20270119@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20270119T083000
-DTEND;TZID=America/New_York:20270119T084500
-SUMMARY:Remontada Day 35: LeetCode · Live coding
-DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
- [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (new)] N-Queens  https://leetcode.com/problems/n-queens/\n- [Le
- etCode (new)] Implement Trie (Prefix Tree)  https://leetcode.com/problems/
- implement-trie-prefix-tree/\n- [LeetCode (new)] Design Add and Search Word
- s Data Structure  https://leetcode.com/problems/design-add-and-search-word
- s-data-structure/\n- [LeetCode (review)] Count Good Nodes in Binary Tree  
- https://leetcode.com/problems/count-good-nodes-in-binary-tree/\n- [LeetCod
- e (review)] Validate Binary Search Tree  https://leetcode.com/problems/val
- idate-binary-search-tree/\n- [Live coding] Live coding mock #10: ask Claud
- e (or a friend) for a 50-min problem\; plan 10 min first
-URL:https://yine-eng.github.io/remontada/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Remontada
-TRIGGER:-PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:remontada-20270120@yine-eng
-DTSTAMP:20261215T165134Z
-DTSTART;TZID=America/New_York:20270120T083000
-DTEND;TZID=America/New_York:20270120T084500
-SUMMARY:Remontada Day 36: LeetCode · System design · AI round
-DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
- [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (new)] Word Search II  https://leetcode.com/problems/word-searc
- h-ii/\n- [LeetCode (new)] Number of Islands  https://leetcode.com/problems
- /number-of-islands/\n- [LeetCode (new)] Max Area of Island  https://leetco
- de.com/problems/max-area-of-island/\n- [LeetCode (review)] Min Stack  http
- s://leetcode.com/problems/min-stack/\n- [LeetCode (review)] Evaluate Rever
- se Polish Notation  https://leetcode.com/problems/evaluate-reverse-polish-
- notation/\n- [System design] System design mock: Uber (ride matching) — 
- design it yourself with Claude (45 min) BEFORE reading\n- [System design] 
- Then read/watch the breakdown: Uber (ride matching)  https://www.hellointe
- rview.com/learn/system-design/problem-breakdowns/uber\n- [AI round] AI rou
- nd (from scratch\, 50 min): ask Claude for 'Gym class booking with capacit
- y limits'
+ ur own words + where you'd use it\n- [AI round] AI round (from scratch\, 5
+ 0 min): ask Claude for 'Package tracking service with status webhooks'
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1004,21 +601,26 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270121@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270121T083000
 DTEND;TZID=America/New_York:20270121T084500
-SUMMARY:Remontada Day 37: LeetCode · OOP/LLD
+SUMMARY:Remontada Day 22: LeetCode · System design · OOP/LLD
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (new)] Clone Graph  https://leetcode.com/problems/clone-graph/\
- n- [LeetCode (new)] Walls and Gates (Islands and Treasure)  https://neetco
- de.io/problems/islands-and-treasure\n- [LeetCode (new)] Rotting Oranges  h
- ttps://leetcode.com/problems/rotting-oranges/\n- [LeetCode (review)] Kth S
- mallest Element in a BST  https://leetcode.com/problems/kth-smallest-eleme
- nt-in-a-bst/\n- [LeetCode (review)] Construct Binary Tree from Preorder an
- d Inorder Traversal  https://leetcode.com/problems/construct-binary-tree-f
- rom-preorder-and-inorder-traversal/\n- [OOP/LLD] OOP/LLD timed (45 min): a
- sk Claude for 'LRU cache with TTL'
+  [LeetCode (new)] Subtree of Another Tree  https://leetcode.com/problems/s
+ ubtree-of-another-tree/\n- [LeetCode (new)] Lowest Common Ancestor of a Bi
+ nary Search Tree  https://leetcode.com/problems/lowest-common-ancestor-of-
+ a-binary-search-tree/\n- [LeetCode (new)] Binary Tree Level Order Traversa
+ l  https://leetcode.com/problems/binary-tree-level-order-traversal/\n- [Le
+ etCode (review)] Encode and Decode Strings  https://neetcode.io/problems/s
+ tring-encode-and-decode\n- [LeetCode (review)] Product of Array Except Sel
+ f  https://leetcode.com/problems/product-of-array-except-self/\n- [System 
+ design] Pattern: real-time updates: Read: Real-time updates  https://www.h
+ ellointerview.com/learn/system-design/patterns/realtime-updates\n- [System
+  design] After: explain the concept to Claude in your own words + where yo
+ u'd use it\n- [OOP/LLD] OOP/LLD read: Concurrency: correctness  https://ww
+ w.hellointerview.com/learn/low-level-design/concurrency/correctness\n- [OO
+ P/LLD] OOP/LLD timed (45 min): ask Claude for 'Logging service'
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1028,24 +630,25 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270122@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270122T083000
 DTEND;TZID=America/New_York:20270122T084500
-SUMMARY:Remontada Day 38: LeetCode · System design · Live coding
+SUMMARY:Remontada Day 23: LeetCode · System design · Live coding
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (new)] Pacific Atlantic Water Flow  https://leetcode.com/proble
- ms/pacific-atlantic-water-flow/\n- [LeetCode (new)] Surrounded Regions  ht
- tps://leetcode.com/problems/surrounded-regions/\n- [LeetCode (new)] Course
-  Schedule  https://leetcode.com/problems/course-schedule/\n- [LeetCode (re
- view)] Binary Tree Maximum Path Sum  https://leetcode.com/problems/binary-
- tree-maximum-path-sum/\n- [LeetCode (review)] Generate Parentheses  https:
- //leetcode.com/problems/generate-parentheses/\n- [System design] System de
- sign mock: News feed — design it yourself with Claude (45 min) BEFORE re
- ading\n- [System design] Then read/watch the breakdown: News feed  https:/
- /www.hellointerview.com/learn/system-design/problem-breakdowns/fb-news-fee
- d\n- [Live coding] Live coding mock #11: ask Claude (or a friend) for a 50
- -min problem\; plan 10 min first
+  [LeetCode (new)] Binary Tree Right Side View  https://leetcode.com/proble
+ ms/binary-tree-right-side-view/\n- [LeetCode (new)] Count Good Nodes in Bi
+ nary Tree  https://leetcode.com/problems/count-good-nodes-in-binary-tree/\
+ n- [LeetCode (new)] Validate Binary Search Tree  https://leetcode.com/prob
+ lems/validate-binary-search-tree/\n- [LeetCode (review)] Valid Sudoku  htt
+ ps://leetcode.com/problems/valid-sudoku/\n- [LeetCode (review)] Longest Co
+ nsecutive Sequence  https://leetcode.com/problems/longest-consecutive-sequ
+ ence/\n- [System design] Pattern: dealing with contention: Read: Dealing w
+ ith contention  https://www.hellointerview.com/learn/system-design/pattern
+ s/dealing-with-contention\n- [System design] After: explain the concept to
+  Claude in your own words + where you'd use it\n- [Live coding] Live codin
+ g mock #7: ask Claude (or a friend) for a 50-min problem\; plan 10 min fir
+ st
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1055,21 +658,28 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270123@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270123T083000
 DTEND;TZID=America/New_York:20270123T084500
-SUMMARY:Remontada Day 39: LeetCode · AI round · Behavioral
+SUMMARY:Remontada Day 24: LeetCode · System design · AI round · Behavio
+ ral
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (new)] Course Schedule II  https://leetcode.com/problems/course
- -schedule-ii/\n- [LeetCode (new)] Graph Valid Tree  https://neetcode.io/pr
- oblems/valid-tree\n- [LeetCode (new)] Number of Connected Components in an
-  Undirected Graph  https://neetcode.io/problems/count-connected-components
- \n- [LeetCode (review)] Daily Temperatures  https://leetcode.com/problems/
- daily-temperatures/\n- [LeetCode (review)] Car Fleet  https://leetcode.com
- /problems/car-fleet/\n- [AI round] AI round (existing codebase\, 60-90 min
- ): Ask Claude for a 'refactor + add feature' ticket set\n- [Behavioral] Be
- havioral: Mock: friend asks 3 random questions from the doc\; 2 min each
+  [LeetCode (new)] Kth Smallest Element in a BST  https://leetcode.com/prob
+ lems/kth-smallest-element-in-a-bst/\n- [LeetCode (new)] Construct Binary T
+ ree from Preorder and Inorder Traversal  https://leetcode.com/problems/con
+ struct-binary-tree-from-preorder-and-inorder-traversal/\n- [LeetCode (new)
+ ] Binary Tree Maximum Path Sum  https://leetcode.com/problems/binary-tree-
+ maximum-path-sum/\n- [LeetCode (review)] Reverse Nodes in k-Group  https:/
+ /leetcode.com/problems/reverse-nodes-in-k-group/\n- [LeetCode (review)] In
+ sert Interval  https://leetcode.com/problems/insert-interval/\n- [System d
+ esign] Pattern: multi-step processes: Read: Multi-step processes  https://
+ www.hellointerview.com/learn/system-design/patterns/multi-step-processes\n
+ - [System design] After: explain the concept to Claude in your own words +
+  where you'd use it\n- [AI round] AI round (existing codebase\, 60-90 min)
+ : RelayCRM: add pagination + filtering ticket with tests\n- [Behavioral] B
+ ehavioral: Story: leadership (STAT/ISO or the problem-solving group you st
+ arted)
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1079,22 +689,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270124@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270124T083000
 DTEND;TZID=America/New_York:20270124T084500
-SUMMARY:Remontada Day 40: LeetCode · Weekly review · Behavioral
+SUMMARY:Remontada Day 25: LeetCode · Weekly review · Behavioral
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (review)] Largest Rectangle in Histogram  https://leetcode.com/
- problems/largest-rectangle-in-histogram/\n- [LeetCode (review)] Binary Sea
- rch  https://leetcode.com/problems/binary-search/\n- [LeetCode (review)] S
- erialize and Deserialize Binary Tree  https://leetcode.com/problems/serial
- ize-and-deserialize-binary-tree/\n- [LeetCode (review)] Kth Largest Elemen
- t in a Stream  https://leetcode.com/problems/kth-largest-element-in-a-stre
- am/\n- [LeetCode (review)] Last Stone Weight  https://leetcode.com/problem
- s/last-stone-weight/\n- [Weekly review] Weekly review: reread your weaknes
- s log\, redo the 2 problems you struggled with most\n- [Behavioral] Behavi
- oral: Resume defense: every Morgan Stanley bullet out loud
+  [LeetCode (review)] Merge Intervals  https://leetcode.com/problems/merge-
+ intervals/\n- [LeetCode (review)] Valid Palindrome  https://leetcode.com/p
+ roblems/valid-palindrome/\n- [LeetCode (review)] Two Sum II - Input Array 
+ Is Sorted  https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/
+ \n- [LeetCode (review)] 3Sum  https://leetcode.com/problems/3sum/\n- [Leet
+ Code (review)] Container With Most Water  https://leetcode.com/problems/co
+ ntainer-with-most-water/\n- [Weekly review] Weekly review: reread your wea
+ kness log\, redo the 2 problems you struggled with most\n- [Behavioral] Be
+ havioral: Story: learning Scala fast (learning quickly)
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1104,23 +713,28 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270125@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270125T083000
 DTEND;TZID=America/New_York:20270125T084500
-SUMMARY:Remontada Day 41: LeetCode · System design · OOP/LLD
+SUMMARY:Remontada Day 26: LeetCode · System design · OOP/LLD
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (new)] Redundant Connection  https://leetcode.com/problems/redu
- ndant-connection/\n- [LeetCode (new)] Word Ladder  https://leetcode.com/pr
- oblems/word-ladder/\n- [LeetCode (new)] Climbing Stairs  https://leetcode.
- com/problems/climbing-stairs/\n- [LeetCode (review)] Search a 2D Matrix  h
- ttps://leetcode.com/problems/search-a-2d-matrix/\n- [LeetCode (review)] Ko
- ko Eating Bananas  https://leetcode.com/problems/koko-eating-bananas/\n- [
- System design] System design mock: WhatsApp (chat) — design it yourself 
- with Claude (45 min) BEFORE reading\n- [System design] Then read/watch the
-  breakdown: WhatsApp (chat)  https://www.hellointerview.com/learn/system-d
- esign/problem-breakdowns/whatsapp\n- [OOP/LLD] OOP/LLD timed (45 min): ask
-  Claude for 'Splitwise (expense splitter)'
+  [LeetCode (new)] Serialize and Deserialize Binary Tree  https://leetcode.
+ com/problems/serialize-and-deserialize-binary-tree/\n- [LeetCode (new)] Kt
+ h Largest Element in a Stream  https://leetcode.com/problems/kth-largest-e
+ lement-in-a-stream/\n- [LeetCode (new)] Last Stone Weight  https://leetcod
+ e.com/problems/last-stone-weight/\n- [LeetCode (review)] Non-overlapping I
+ ntervals  https://leetcode.com/problems/non-overlapping-intervals/\n- [Lee
+ tCode (review)] Meeting Rooms  https://neetcode.io/problems/meeting-schedu
+ le\n- [System design] Pattern: large blobs + long-running tasks: Read: Lar
+ ge blobs  https://www.hellointerview.com/learn/system-design/patterns/larg
+ e-blobs\n- [System design] Pattern: large blobs + long-running tasks: Read
+ : Long-running tasks  https://www.hellointerview.com/learn/system-design/p
+ atterns/long-running-tasks\n- [System design] After: explain the concept t
+ o Claude in your own words + where you'd use it\n- [OOP/LLD] OOP/LLD read:
+  Concurrency: coordination  https://www.hellointerview.com/learn/low-level
+ -design/concurrency/coordination\n- [OOP/LLD] OOP/LLD timed (45 min): ask 
+ Claude for 'Rate limiter (classes)'
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1130,21 +744,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270126@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270126T083000
 DTEND;TZID=America/New_York:20270126T084500
-SUMMARY:Remontada Day 42: LeetCode · Live coding
+SUMMARY:Remontada Day 27: LeetCode · Live coding
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (new)] Min Cost Climbing Stairs  https://leetcode.com/problems/
- min-cost-climbing-stairs/\n- [LeetCode (new)] House Robber  https://leetco
- de.com/problems/house-robber/\n- [LeetCode (new)] House Robber II  https:/
- /leetcode.com/problems/house-robber-ii/\n- [LeetCode (review)] Find Minimu
- m in Rotated Sorted Array  https://leetcode.com/problems/find-minimum-in-r
- otated-sorted-array/\n- [LeetCode (review)] Search in Rotated Sorted Array
-   https://leetcode.com/problems/search-in-rotated-sorted-array/\n- [Live c
- oding] Live coding mock #12: ask Claude (or a friend) for a 50-min problem
- \; plan 10 min first
+  [LeetCode (new)] K Closest Points to Origin  https://leetcode.com/problem
+ s/k-closest-points-to-origin/\n- [LeetCode (new)] Kth Largest Element in a
+ n Array  https://leetcode.com/problems/kth-largest-element-in-an-array/\n-
+  [LeetCode (new)] Task Scheduler  https://leetcode.com/problems/task-sched
+ uler/\n- [LeetCode (review)] Meeting Rooms II  https://neetcode.io/problem
+ s/meeting-schedule-ii\n- [LeetCode (review)] Trapping Rain Water  https://
+ leetcode.com/problems/trapping-rain-water/\n- [Live coding] Live coding mo
+ ck #8: ask Claude (or a friend) for a 50-min problem\; plan 10 min first
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1154,24 +767,25 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270127@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270127T083000
 DTEND;TZID=America/New_York:20270127T084500
-SUMMARY:Remontada Day 43: LeetCode · System design · AI round
+SUMMARY:Remontada Day 28: LeetCode · System design · AI round
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (new)] Longest Palindromic Substring  https://leetcode.com/prob
- lems/longest-palindromic-substring/\n- [LeetCode (new)] Palindromic Substr
- ings  https://leetcode.com/problems/palindromic-substrings/\n- [LeetCode (
- new)] Decode Ways  https://leetcode.com/problems/decode-ways/\n- [LeetCode
-  (review)] K Closest Points to Origin  https://leetcode.com/problems/k-clo
- sest-points-to-origin/\n- [LeetCode (review)] Kth Largest Element in an Ar
- ray  https://leetcode.com/problems/kth-largest-element-in-an-array/\n- [Sy
- stem design] System design mock: Dropbox — design it yourself with Claud
- e (45 min) BEFORE reading\n- [System design] Then read/watch the breakdown
- : Dropbox  https://www.hellointerview.com/learn/system-design/problem-brea
- kdowns/dropbox\n- [AI round] AI round (from scratch\, 50 min): ask Claude 
- for 'Freelancer invoice calculator + audit log'
+  [LeetCode (new)] Design Twitter  https://leetcode.com/problems/design-twi
+ tter/\n- [LeetCode (new)] Find Median from Data Stream  https://leetcode.c
+ om/problems/find-median-from-data-stream/\n- [LeetCode (new)] Maximum Suba
+ rray  https://leetcode.com/problems/maximum-subarray/\n- [LeetCode (review
+ )] Best Time to Buy and Sell Stock  https://leetcode.com/problems/best-tim
+ e-to-buy-and-sell-stock/\n- [LeetCode (review)] Minimum Interval to Includ
+ e Each Query  https://leetcode.com/problems/minimum-interval-to-include-ea
+ ch-query/\n- [System design] System design mock: URL shortener (Bitly) —
+  design it yourself with Claude (45 min) BEFORE reading\n- [System design]
+  Then read/watch the breakdown: URL shortener (Bitly)  https://www.helloin
+ terview.com/learn/system-design/problem-breakdowns/bitly\n- [AI round] AI 
+ round (from scratch\, 50 min): ask Claude for 'Inventory reservation with 
+ holds that expire'
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1181,20 +795,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270128@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270128T083000
 DTEND;TZID=America/New_York:20270128T084500
-SUMMARY:Remontada Day 44: LeetCode · OOP/LLD
+SUMMARY:Remontada Day 29: LeetCode · OOP/LLD
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (new)] Coin Change  https://leetcode.com/problems/coin-change/\
- n- [LeetCode (new)] Maximum Product Subarray  https://leetcode.com/problem
- s/maximum-product-subarray/\n- [LeetCode (new)] Word Break  https://leetco
- de.com/problems/word-break/\n- [LeetCode (review)] Task Scheduler  https:/
- /leetcode.com/problems/task-scheduler/\n- [LeetCode (review)] Time Based K
- ey-Value Store  https://leetcode.com/problems/time-based-key-value-store/\
- n- [OOP/LLD] OOP/LLD timed (45 min): ask Claude for 'Food delivery order l
- ifecycle'
+  [LeetCode (new)] Jump Game  https://leetcode.com/problems/jump-game/\n- [
+ LeetCode (new)] Jump Game II  https://leetcode.com/problems/jump-game-ii/\
+ n- [LeetCode (new)] Gas Station  https://leetcode.com/problems/gas-station
+ /\n- [LeetCode (review)] Invert Binary Tree  https://leetcode.com/problems
+ /invert-binary-tree/\n- [LeetCode (review)] Maximum Depth of Binary Tree  
+ https://leetcode.com/problems/maximum-depth-of-binary-tree/\n- [OOP/LLD] O
+ OP/LLD timed (45 min): ask Claude for 'Inventory management'
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1204,24 +817,26 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270129@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270129T083000
 DTEND;TZID=America/New_York:20270129T084500
-SUMMARY:Remontada Day 45: LeetCode · System design · Live coding
+SUMMARY:Remontada Day 30: LeetCode · System design · Live coding
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (new)] Longest Increasing Subsequence  https://leetcode.com/pro
- blems/longest-increasing-subsequence/\n- [LeetCode (new)] Partition Equal 
- Subset Sum  https://leetcode.com/problems/partition-equal-subset-sum/\n- [
- LeetCode (new)] Network Delay Time  https://leetcode.com/problems/network-
- delay-time/\n- [LeetCode (review)] Median of Two Sorted Arrays  https://le
- etcode.com/problems/median-of-two-sorted-arrays/\n- [LeetCode (review)] De
- sign Twitter  https://leetcode.com/problems/design-twitter/\n- [System des
- ign] System design mock: Top-K videos — design it yourself with Claude (
- 45 min) BEFORE reading\n- [System design] Then read/watch the breakdown: T
- op-K videos  https://www.hellointerview.com/learn/system-design/problem-br
- eakdowns/top-k\n- [Live coding] Live coding mock #13: ask Claude (or a fri
- end) for a 50-min problem\; plan 10 min first
+  [LeetCode (new)] Hand of Straights  https://leetcode.com/problems/hand-of
+ -straights/\n- [LeetCode (new)] Merge Triplets to Form Target Triplet  htt
+ ps://leetcode.com/problems/merge-triplets-to-form-target-triplet/\n- [Leet
+ Code (new)] Partition Labels  https://leetcode.com/problems/partition-labe
+ ls/\n- [LeetCode (review)] Longest Substring Without Repeating Characters 
+  https://leetcode.com/problems/longest-substring-without-repeating-charact
+ ers/\n- [LeetCode (review)] Longest Repeating Character Replacement  https
+ ://leetcode.com/problems/longest-repeating-character-replacement/\n- [Syst
+ em design] System design mock: Distributed rate limiter — design it your
+ self with Claude (45 min) BEFORE reading\n- [System design] Then read/watc
+ h the breakdown: Distributed rate limiter  https://www.hellointerview.com/
+ learn/system-design/problem-breakdowns/distributed-rate-limiter\n- [Live c
+ oding] Live coding mock #9: ask Claude (or a friend) for a 50-min problem\
+ ; plan 10 min first
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1231,22 +846,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270130@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270130T083000
 DTEND;TZID=America/New_York:20270130T084500
-SUMMARY:Remontada Day 46: LeetCode · AI round · Behavioral
+SUMMARY:Remontada Day 31: LeetCode · AI round · Behavioral
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (new)] Min Cost to Connect All Points  https://leetcode.com/pro
- blems/min-cost-to-connect-all-points/\n- [LeetCode (new)] Cheapest Flights
-  Within K Stops  https://leetcode.com/problems/cheapest-flights-within-k-s
- tops/\n- [LeetCode (new)] Reconstruct Itinerary  https://leetcode.com/prob
- lems/reconstruct-itinerary/\n- [LeetCode (review)] Find Median from Data S
- tream  https://leetcode.com/problems/find-median-from-data-stream/\n- [Lee
- tCode (review)] Maximum Subarray  https://leetcode.com/problems/maximum-su
- barray/\n- [AI round] AI round (existing codebase\, 60-90 min): airlock: a
- dd a policy rule + adversarial test\n- [Behavioral] Behavioral: Resume def
- ense: Credit Karma + Expense Splitter bullets out loud
+  [LeetCode (new)] Valid Parenthesis String  https://leetcode.com/problems/
+ valid-parenthesis-string/\n- [LeetCode (new)] Subsets  https://leetcode.co
+ m/problems/subsets/\n- [LeetCode (new)] Combination Sum  https://leetcode.
+ com/problems/combination-sum/\n- [LeetCode (review)] Diameter of Binary Tr
+ ee  https://leetcode.com/problems/diameter-of-binary-tree/\n- [LeetCode (r
+ eview)] Balanced Binary Tree  https://leetcode.com/problems/balanced-binar
+ y-tree/\n- [AI round] AI round (existing codebase\, 60-90 min): Open sourc
+ e: pick a 'good first issue' and fix it\n- [Behavioral] Behavioral: Practi
+ ce: 'Why this company?' for 3 target companies
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1256,21 +870,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270131@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270131T083000
 DTEND;TZID=America/New_York:20270131T084500
-SUMMARY:Remontada Day 47: LeetCode · Weekly review · Behavioral
+SUMMARY:Remontada Day 32: LeetCode · Weekly review · Behavioral
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (review)] Reverse Linked List  https://leetcode.com/problems/re
- verse-linked-list/\n- [LeetCode (review)] Merge Two Sorted Lists  https://
- leetcode.com/problems/merge-two-sorted-lists/\n- [LeetCode (review)] Jump 
- Game  https://leetcode.com/problems/jump-game/\n- [LeetCode (review)] Jump
-  Game II  https://leetcode.com/problems/jump-game-ii/\n- [LeetCode (review
- )] Gas Station  https://leetcode.com/problems/gas-station/\n- [Weekly revi
- ew] Weekly review: reread your weakness log\, redo the 2 problems you stru
- ggled with most\n- [Behavioral] Behavioral: Resume defense: airlock + Rela
- yCRM (design choices\, what's next)
+  [LeetCode (review)] Same Tree  https://leetcode.com/problems/same-tree/\n
+ - [LeetCode (review)] Permutation in String  https://leetcode.com/problems
+ /permutation-in-string/\n- [LeetCode (review)] Minimum Window Substring  h
+ ttps://leetcode.com/problems/minimum-window-substring/\n- [LeetCode (revie
+ w)] Subtree of Another Tree  https://leetcode.com/problems/subtree-of-anot
+ her-tree/\n- [LeetCode (review)] Lowest Common Ancestor of a Binary Search
+  Tree  https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-se
+ arch-tree/\n- [Weekly review] Weekly review: reread your weakness log\, re
+ do the 2 problems you struggled with most\n- [Behavioral] Behavioral: Prac
+ tice: strengths & weaknesses\, out loud\, record yourself
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1280,23 +895,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270201@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270201T083000
 DTEND;TZID=America/New_York:20270201T084500
-SUMMARY:Remontada Day 48: LeetCode · System design · OOP/LLD
+SUMMARY:Remontada Day 33: LeetCode · System design · OOP/LLD
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (new)] Swim in Rising Water  https://leetcode.com/problems/swim
- -in-rising-water/\n- [LeetCode (new)] Alien Dictionary  https://neetcode.i
- o/problems/foreign-dictionary\n- [LeetCode (new)] Unique Paths  https://le
- etcode.com/problems/unique-paths/\n- [LeetCode (review)] Linked List Cycle
-   https://leetcode.com/problems/linked-list-cycle/\n- [LeetCode (review)] 
- Reorder List  https://leetcode.com/problems/reorder-list/\n- [System desig
- n] System design mock: Yelp (nearby search) — design it yourself with Cl
- aude (45 min) BEFORE reading\n- [System design] Then read/watch the breakd
- own: Yelp (nearby search)  https://www.hellointerview.com/learn/system-des
- ign/problem-breakdowns/yelp\n- [OOP/LLD] OOP/LLD timed (45 min): ask Claud
- e for 'Library management'
+  [LeetCode (new)] Combination Sum II  https://leetcode.com/problems/combin
+ ation-sum-ii/\n- [LeetCode (new)] Permutations  https://leetcode.com/probl
+ ems/permutations/\n- [LeetCode (new)] Subsets II  https://leetcode.com/pro
+ blems/subsets-ii/\n- [LeetCode (review)] Binary Tree Level Order Traversal
+   https://leetcode.com/problems/binary-tree-level-order-traversal/\n- [Lee
+ tCode (review)] Sliding Window Maximum  https://leetcode.com/problems/slid
+ ing-window-maximum/\n- [System design] System design mock: Gopuff (local d
+ elivery) — design it yourself with Claude (45 min) BEFORE reading\n- [Sy
+ stem design] Then read/watch the breakdown: Gopuff (local delivery)  https
+ ://www.hellointerview.com/learn/system-design/problem-breakdowns/gopuff\n-
+  [OOP/LLD] OOP/LLD timed (45 min): ask Claude for 'Vending machine'
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1306,21 +921,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270202@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270202T083000
 DTEND;TZID=America/New_York:20270202T084500
-SUMMARY:Remontada Day 49: LeetCode · Live coding
+SUMMARY:Remontada Day 34: LeetCode · Live coding
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (new)] Longest Common Subsequence  https://leetcode.com/problem
- s/longest-common-subsequence/\n- [LeetCode (new)] Best Time to Buy and Sel
- l Stock with Cooldown  https://leetcode.com/problems/best-time-to-buy-and-
- sell-stock-with-cooldown/\n- [LeetCode (new)] Coin Change II  https://leet
- code.com/problems/coin-change-ii/\n- [LeetCode (review)] Hand of Straights
-   https://leetcode.com/problems/hand-of-straights/\n- [LeetCode (review)] 
- Merge Triplets to Form Target Triplet  https://leetcode.com/problems/merge
- -triplets-to-form-target-triplet/\n- [Live coding] Live coding mock #14: a
- sk Claude (or a friend) for a 50-min problem\; plan 10 min first
+  [LeetCode (new)] Word Search  https://leetcode.com/problems/word-search/\
+ n- [LeetCode (new)] Palindrome Partitioning  https://leetcode.com/problems
+ /palindrome-partitioning/\n- [LeetCode (new)] Letter Combinations of a Pho
+ ne Number  https://leetcode.com/problems/letter-combinations-of-a-phone-nu
+ mber/\n- [LeetCode (review)] Valid Parentheses  https://leetcode.com/probl
+ ems/valid-parentheses/\n- [LeetCode (review)] Binary Tree Right Side View 
+  https://leetcode.com/problems/binary-tree-right-side-view/\n- [Live codin
+ g] Live coding mock #10: ask Claude (or a friend) for a 50-min problem\; p
+ lan 10 min first
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1330,26 +945,25 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270203@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270203T083000
 DTEND;TZID=America/New_York:20270203T084500
-SUMMARY:Remontada Day 50: LeetCode · System design · AI round · Behavio
- ral
+SUMMARY:Remontada Day 35: LeetCode · System design · AI round
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (new)] Target Sum  https://leetcode.com/problems/target-sum/\n-
-  [LeetCode (new)] Interleaving String  https://leetcode.com/problems/inter
- leaving-string/\n- [LeetCode (new)] Longest Increasing Path in a Matrix  h
- ttps://leetcode.com/problems/longest-increasing-path-in-a-matrix/\n- [Leet
- Code (review)] Partition Labels  https://leetcode.com/problems/partition-l
- abels/\n- [LeetCode (review)] Valid Parenthesis String  https://leetcode.c
- om/problems/valid-parenthesis-string/\n- [System design] System design moc
- k: Web crawler — design it yourself with Claude (45 min) BEFORE reading\
- n- [System design] Then read/watch the breakdown: Web crawler  https://www
- .hellointerview.com/learn/system-design/problem-breakdowns/web-crawler\n- 
- [AI round] AI round (from scratch\, 50 min): ask Claude for 'Coupon engine
-  for an online store (stacking rules)'\n- [Behavioral] Behavioral: answer 
- 2 random questions out loud (2 min each)
+  [LeetCode (new)] N-Queens  https://leetcode.com/problems/n-queens/\n- [Le
+ etCode (new)] Implement Trie (Prefix Tree)  https://leetcode.com/problems/
+ implement-trie-prefix-tree/\n- [LeetCode (new)] Design Add and Search Word
+ s Data Structure  https://leetcode.com/problems/design-add-and-search-word
+ s-data-structure/\n- [LeetCode (review)] Count Good Nodes in Binary Tree  
+ https://leetcode.com/problems/count-good-nodes-in-binary-tree/\n- [LeetCod
+ e (review)] Validate Binary Search Tree  https://leetcode.com/problems/val
+ idate-binary-search-tree/\n- [System design] System design mock: Ticketmas
+ ter — design it yourself with Claude (45 min) BEFORE reading\n- [System 
+ design] Then read/watch the breakdown: Ticketmaster  https://www.hellointe
+ rview.com/learn/system-design/problem-breakdowns/ticketmaster\n- [AI round
+ ] AI round (from scratch\, 50 min): ask Claude for 'Referral credits syste
+ m'
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1359,19 +973,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270204@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270204T083000
 DTEND;TZID=America/New_York:20270204T084500
-SUMMARY:Remontada Day 51: LeetCode · OOP/LLD
+SUMMARY:Remontada Day 36: LeetCode · OOP/LLD
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (new)] Distinct Subsequences  https://leetcode.com/problems/dis
- tinct-subsequences/\n- [LeetCode (new)] Edit Distance  https://leetcode.co
- m/problems/edit-distance/\n- [LeetCode (new)] Burst Balloons  https://leet
- code.com/problems/burst-balloons/\n- [LeetCode (review)] Subsets  https://
- leetcode.com/problems/subsets/\n- [LeetCode (review)] Combination Sum  htt
- ps://leetcode.com/problems/combination-sum/\n- [OOP/LLD] OOP/LLD timed (45
-  min): ask Claude for 'Chess'
+  [LeetCode (new)] Word Search II  https://leetcode.com/problems/word-searc
+ h-ii/\n- [LeetCode (new)] Number of Islands  https://leetcode.com/problems
+ /number-of-islands/\n- [LeetCode (new)] Max Area of Island  https://leetco
+ de.com/problems/max-area-of-island/\n- [LeetCode (review)] Min Stack  http
+ s://leetcode.com/problems/min-stack/\n- [LeetCode (review)] Evaluate Rever
+ se Polish Notation  https://leetcode.com/problems/evaluate-reverse-polish-
+ notation/\n- [OOP/LLD] OOP/LLD timed (45 min): ask Claude for 'LRU cache w
+ ith TTL'
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1381,24 +996,24 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270205@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270205T083000
 DTEND;TZID=America/New_York:20270205T084500
-SUMMARY:Remontada Day 52: LeetCode · System design · Live coding
+SUMMARY:Remontada Day 37: LeetCode · System design · Live coding
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (new)] Regular Expression Matching  https://leetcode.com/proble
- ms/regular-expression-matching/\n- [LeetCode (new)] Rotate Image  https://
- leetcode.com/problems/rotate-image/\n- [LeetCode (new)] Spiral Matrix  htt
- ps://leetcode.com/problems/spiral-matrix/\n- [LeetCode (review)] Remove Nt
- h Node From End of List  https://leetcode.com/problems/remove-nth-node-fro
- m-end-of-list/\n- [LeetCode (review)] Copy List with Random Pointer  https
- ://leetcode.com/problems/copy-list-with-random-pointer/\n- [System design]
-  System design mock: YouTube — design it yourself with Claude (45 min) B
- EFORE reading\n- [System design] Then read/watch the breakdown: YouTube  h
- ttps://www.hellointerview.com/learn/system-design/problem-breakdowns/youtu
- be\n- [Live coding] Live coding mock #15: ask Claude (or a friend) for a 5
- 0-min problem\; plan 10 min first
+  [LeetCode (new)] Clone Graph  https://leetcode.com/problems/clone-graph/\
+ n- [LeetCode (new)] Walls and Gates (Islands and Treasure)  https://neetco
+ de.io/problems/islands-and-treasure\n- [LeetCode (new)] Rotting Oranges  h
+ ttps://leetcode.com/problems/rotting-oranges/\n- [LeetCode (review)] Gener
+ ate Parentheses  https://leetcode.com/problems/generate-parentheses/\n- [L
+ eetCode (review)] Daily Temperatures  https://leetcode.com/problems/daily-
+ temperatures/\n- [System design] System design mock: Uber (ride matching) 
+ — design it yourself with Claude (45 min) BEFORE reading\n- [System desi
+ gn] Then read/watch the breakdown: Uber (ride matching)  https://www.hello
+ interview.com/learn/system-design/problem-breakdowns/uber\n- [Live coding]
+  Live coding mock #11: ask Claude (or a friend) for a 50-min problem\; pla
+ n 10 min first
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1408,21 +1023,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270206@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270206T083000
 DTEND;TZID=America/New_York:20270206T084500
-SUMMARY:Remontada Day 53: LeetCode · AI round · Behavioral
+SUMMARY:Remontada Day 38: LeetCode · AI round · Behavioral
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (new)] Set Matrix Zeroes  https://leetcode.com/problems/set-mat
- rix-zeroes/\n- [LeetCode (new)] Happy Number  https://leetcode.com/problem
- s/happy-number/\n- [LeetCode (new)] Plus One  https://leetcode.com/problem
- s/plus-one/\n- [LeetCode (review)] Add Two Numbers  https://leetcode.com/p
- roblems/add-two-numbers/\n- [LeetCode (review)] Combination Sum II  https:
- //leetcode.com/problems/combination-sum-ii/\n- [AI round] AI round (existi
- ng codebase\, 60-90 min): Open source: second 'good first issue' PR\n- [Be
- havioral] Behavioral: Rewrite Tell Me About Yourself (45 s\, no internship
-  walkthrough) and say it out loud 3x
+  [LeetCode (new)] Pacific Atlantic Water Flow  https://leetcode.com/proble
+ ms/pacific-atlantic-water-flow/\n- [LeetCode (new)] Surrounded Regions  ht
+ tps://leetcode.com/problems/surrounded-regions/\n- [LeetCode (new)] Course
+  Schedule  https://leetcode.com/problems/course-schedule/\n- [LeetCode (re
+ view)] Car Fleet  https://leetcode.com/problems/car-fleet/\n- [LeetCode (r
+ eview)] Kth Smallest Element in a BST  https://leetcode.com/problems/kth-s
+ mallest-element-in-a-bst/\n- [AI round] AI round (existing codebase\, 60-9
+ 0 min): Ask Claude for a 'refactor + add feature' ticket set\n- [Behaviora
+ l] Behavioral: Mock: friend asks 3 random questions from the doc\; 2 min e
+ ach
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1432,21 +1048,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270207@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270207T083000
 DTEND;TZID=America/New_York:20270207T084500
-SUMMARY:Remontada Day 54: LeetCode · Weekly review · Behavioral
+SUMMARY:Remontada Day 39: LeetCode · Weekly review · Behavioral
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (review)] Permutations  https://leetcode.com/problems/permutati
- ons/\n- [LeetCode (review)] Subsets II  https://leetcode.com/problems/subs
- ets-ii/\n- [LeetCode (review)] Find the Duplicate Number  https://leetcode
- .com/problems/find-the-duplicate-number/\n- [LeetCode (review)] LRU Cache 
-  https://leetcode.com/problems/lru-cache/\n- [LeetCode (review)] Merge k S
- orted Lists  https://leetcode.com/problems/merge-k-sorted-lists/\n- [Weekl
- y review] Weekly review: reread your weakness log\, redo the 2 problems yo
- u struggled with most\n- [Behavioral] Behavioral: Story: the classifier yo
- u deleted (feedback / changed your mind). Say it out loud\, time it
+  [LeetCode (review)] Construct Binary Tree from Preorder and Inorder Trave
+ rsal  https://leetcode.com/problems/construct-binary-tree-from-preorder-an
+ d-inorder-traversal/\n- [LeetCode (review)] Binary Tree Maximum Path Sum  
+ https://leetcode.com/problems/binary-tree-maximum-path-sum/\n- [LeetCode (
+ review)] Largest Rectangle in Histogram  https://leetcode.com/problems/lar
+ gest-rectangle-in-histogram/\n- [LeetCode (review)] Binary Search  https:/
+ /leetcode.com/problems/binary-search/\n- [LeetCode (review)] Search a 2D M
+ atrix  https://leetcode.com/problems/search-a-2d-matrix/\n- [Weekly review
+ ] Weekly review: reread your weakness log\, redo the 2 problems you strugg
+ led with most\n- [Behavioral] Behavioral: Resume defense: every Morgan Sta
+ nley bullet out loud
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1456,23 +1074,24 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270208@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270208T083000
 DTEND;TZID=America/New_York:20270208T084500
-SUMMARY:Remontada Day 55: LeetCode · System design · OOP/LLD
+SUMMARY:Remontada Day 40: LeetCode · System design · OOP/LLD
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (new)] Pow(x\, n)  https://leetcode.com/problems/powx-n/\n- [Le
- etCode (new)] Multiply Strings  https://leetcode.com/problems/multiply-str
- ings/\n- [LeetCode (new)] Detect Squares  https://leetcode.com/problems/de
- tect-squares/\n- [LeetCode (review)] Word Search  https://leetcode.com/pro
- blems/word-search/\n- [LeetCode (review)] Palindrome Partitioning  https:/
- /leetcode.com/problems/palindrome-partitioning/\n- [System design] System 
- design mock: LeetCode (online judge) — design it yourself with Claude (4
- 5 min) BEFORE reading\n- [System design] Then read/watch the breakdown: Le
- etCode (online judge)  https://www.hellointerview.com/learn/system-design/
- problem-breakdowns/leetcode\n- [OOP/LLD] OOP/LLD timed (45 min): ask Claud
- e for 'Snake and ladder'
+  [LeetCode (new)] Course Schedule II  https://leetcode.com/problems/course
+ -schedule-ii/\n- [LeetCode (new)] Graph Valid Tree  https://neetcode.io/pr
+ oblems/valid-tree\n- [LeetCode (new)] Number of Connected Components in an
+  Undirected Graph  https://neetcode.io/problems/count-connected-components
+ \n- [LeetCode (review)] Koko Eating Bananas  https://leetcode.com/problems
+ /koko-eating-bananas/\n- [LeetCode (review)] Serialize and Deserialize Bin
+ ary Tree  https://leetcode.com/problems/serialize-and-deserialize-binary-t
+ ree/\n- [System design] System design mock: News feed — design it yourse
+ lf with Claude (45 min) BEFORE reading\n- [System design] Then read/watch 
+ the breakdown: News feed  https://www.hellointerview.com/learn/system-desi
+ gn/problem-breakdowns/fb-news-feed\n- [OOP/LLD] OOP/LLD timed (45 min): as
+ k Claude for 'Splitwise (expense splitter)'
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1482,20 +1101,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270209@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270209T083000
 DTEND;TZID=America/New_York:20270209T084500
-SUMMARY:Remontada Day 56: LeetCode · Live coding
+SUMMARY:Remontada Day 41: LeetCode · Live coding
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (new)] Single Number  https://leetcode.com/problems/single-numb
- er/\n- [LeetCode (new)] Number of 1 Bits  https://leetcode.com/problems/nu
- mber-of-1-bits/\n- [LeetCode (new)] Counting Bits  https://leetcode.com/pr
- oblems/counting-bits/\n- [LeetCode (review)] Letter Combinations of a Phon
- e Number  https://leetcode.com/problems/letter-combinations-of-a-phone-num
- ber/\n- [LeetCode (review)] Reverse Nodes in k-Group  https://leetcode.com
- /problems/reverse-nodes-in-k-group/\n- [Live coding] Live coding mock #16:
-  ask Claude (or a friend) for a 50-min problem\; plan 10 min first
+  [LeetCode (new)] Redundant Connection  https://leetcode.com/problems/redu
+ ndant-connection/\n- [LeetCode (new)] Word Ladder  https://leetcode.com/pr
+ oblems/word-ladder/\n- [LeetCode (new)] Climbing Stairs  https://leetcode.
+ com/problems/climbing-stairs/\n- [LeetCode (review)] Kth Largest Element i
+ n a Stream  https://leetcode.com/problems/kth-largest-element-in-a-stream/
+ \n- [LeetCode (review)] Last Stone Weight  https://leetcode.com/problems/l
+ ast-stone-weight/\n- [Live coding] Live coding mock #12: ask Claude (or a 
+ friend) for a 50-min problem\; plan 10 min first
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1505,25 +1124,24 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270210@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270210T083000
 DTEND;TZID=America/New_York:20270210T084500
-SUMMARY:Remontada Day 57: LeetCode · System design · AI round · Behavio
- ral
+SUMMARY:Remontada Day 42: LeetCode · System design · AI round
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (new)] Reverse Bits  https://leetcode.com/problems/reverse-bits
- /\n- [LeetCode (new)] Missing Number  https://leetcode.com/problems/missin
- g-number/\n- [LeetCode (new)] Sum of Two Integers  https://leetcode.com/pr
- oblems/sum-of-two-integers/\n- [LeetCode (review)] N-Queens  https://leetc
- ode.com/problems/n-queens/\n- [LeetCode (review)] Implement Trie (Prefix T
- ree)  https://leetcode.com/problems/implement-trie-prefix-tree/\n- [System
-  design] System design mock: Tinder — design it yourself with Claude (45
-  min) BEFORE reading\n- [System design] Then read/watch the breakdown: Tin
- der  https://www.hellointerview.com/learn/system-design/problem-breakdowns
- /tinder\n- [AI round] AI round (from scratch\, 50 min): ask Claude for 'Fe
- ature flag service with gradual rollout'\n- [Behavioral] Behavioral: answe
- r 2 random questions out loud (2 min each)
+  [LeetCode (new)] Min Cost Climbing Stairs  https://leetcode.com/problems/
+ min-cost-climbing-stairs/\n- [LeetCode (new)] House Robber  https://leetco
+ de.com/problems/house-robber/\n- [LeetCode (new)] House Robber II  https:/
+ /leetcode.com/problems/house-robber-ii/\n- [LeetCode (review)] Find Minimu
+ m in Rotated Sorted Array  https://leetcode.com/problems/find-minimum-in-r
+ otated-sorted-array/\n- [LeetCode (review)] Search in Rotated Sorted Array
+   https://leetcode.com/problems/search-in-rotated-sorted-array/\n- [System
+  design] System design mock: WhatsApp (chat) — design it yourself with C
+ laude (45 min) BEFORE reading\n- [System design] Then read/watch the break
+ down: WhatsApp (chat)  https://www.hellointerview.com/learn/system-design/
+ problem-breakdowns/whatsapp\n- [AI round] AI round (from scratch\, 50 min)
+ : ask Claude for 'Gym class booking with capacity limits'
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1533,20 +1151,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270211@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270211T083000
 DTEND;TZID=America/New_York:20270211T084500
-SUMMARY:Remontada Day 58: LeetCode · OOP/LLD
+SUMMARY:Remontada Day 43: LeetCode · OOP/LLD
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (new)] Reverse Integer  https://leetcode.com/problems/reverse-i
- nteger/\n- [LeetCode (review)] Design Add and Search Words Data Structure 
-  https://leetcode.com/problems/design-add-and-search-words-data-structure/
- \n- [LeetCode (review)] Insert Interval  https://leetcode.com/problems/ins
- ert-interval/\n- [LeetCode (review)] Merge Intervals  https://leetcode.com
- /problems/merge-intervals/\n- [LeetCode (review)] Word Search II  https://
- leetcode.com/problems/word-search-ii/\n- [OOP/LLD] OOP/LLD timed (45 min):
-  ask Claude for 'Hotel booking'
+  [LeetCode (new)] Longest Palindromic Substring  https://leetcode.com/prob
+ lems/longest-palindromic-substring/\n- [LeetCode (new)] Palindromic Substr
+ ings  https://leetcode.com/problems/palindromic-substrings/\n- [LeetCode (
+ new)] Decode Ways  https://leetcode.com/problems/decode-ways/\n- [LeetCode
+  (review)] K Closest Points to Origin  https://leetcode.com/problems/k-clo
+ sest-points-to-origin/\n- [LeetCode (review)] Kth Largest Element in an Ar
+ ray  https://leetcode.com/problems/kth-largest-element-in-an-array/\n- [OO
+ P/LLD] OOP/LLD timed (45 min): ask Claude for 'Food delivery order lifecyc
+ le'
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1556,24 +1175,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270212@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270212T083000
 DTEND;TZID=America/New_York:20270212T084500
-SUMMARY:Remontada Day 59: LeetCode · System design · Live coding
+SUMMARY:Remontada Day 44: LeetCode · System design · Live coding
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (review)] Number of Islands  https://leetcode.com/problems/numb
- er-of-islands/\n- [LeetCode (review)] Max Area of Island  https://leetcode
- .com/problems/max-area-of-island/\n- [LeetCode (review)] Clone Graph  http
- s://leetcode.com/problems/clone-graph/\n- [LeetCode (review)] Walls and Ga
- tes (Islands and Treasure)  https://neetcode.io/problems/islands-and-treas
- ure\n- [LeetCode (review)] Rotting Oranges  https://leetcode.com/problems/
- rotting-oranges/\n- [System design] System design mock: Ad click aggregato
- r — design it yourself with Claude (45 min) BEFORE reading\n- [System de
- sign] Then read/watch the breakdown: Ad click aggregator  https://www.hell
- ointerview.com/learn/system-design/problem-breakdowns/ad-click-aggregator\
- n- [Live coding] Live coding mock #17: ask Claude (or a friend) for a 50-m
- in problem\; plan 10 min first
+  [LeetCode (new)] Coin Change  https://leetcode.com/problems/coin-change/\
+ n- [LeetCode (new)] Maximum Product Subarray  https://leetcode.com/problem
+ s/maximum-product-subarray/\n- [LeetCode (new)] Word Break  https://leetco
+ de.com/problems/word-break/\n- [LeetCode (review)] Task Scheduler  https:/
+ /leetcode.com/problems/task-scheduler/\n- [LeetCode (review)] Time Based K
+ ey-Value Store  https://leetcode.com/problems/time-based-key-value-store/\
+ n- [System design] System design mock: Dropbox — design it yourself with
+  Claude (45 min) BEFORE reading\n- [System design] Then read/watch the bre
+ akdown: Dropbox  https://www.hellointerview.com/learn/system-design/proble
+ m-breakdowns/dropbox\n- [Live coding] Live coding mock #13: ask Claude (or
+  a friend) for a 50-min problem\; plan 10 min first
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1583,23 +1201,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270213@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270213T083000
 DTEND;TZID=America/New_York:20270213T084500
-SUMMARY:Remontada Day 60: LeetCode · AI round · Behavioral · Full mock
+SUMMARY:Remontada Day 45: LeetCode · AI round · Behavioral
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (review)] Pacific Atlantic Water Flow  https://leetcode.com/pro
- blems/pacific-atlantic-water-flow/\n- [LeetCode (review)] Surrounded Regio
- ns  https://leetcode.com/problems/surrounded-regions/\n- [LeetCode (review
- )] Course Schedule  https://leetcode.com/problems/course-schedule/\n- [Lee
- tCode (review)] Non-overlapping Intervals  https://leetcode.com/problems/n
- on-overlapping-intervals/\n- [LeetCode (review)] Meeting Rooms  https://ne
- etcode.io/problems/meeting-schedule\n- [AI round] AI round (existing codeb
- ase\, 60-90 min): Ask Claude for a flaky-test + perf ticket set\n- [Behavi
- oral] Behavioral: Story: the answer that only looked real (something broke
-  / quality)\n- [Full mock] FULL MOCK LOOP with friends: live coding + AI r
- ound + behavioral\, back to back
+  [LeetCode (new)] Longest Increasing Subsequence  https://leetcode.com/pro
+ blems/longest-increasing-subsequence/\n- [LeetCode (new)] Partition Equal 
+ Subset Sum  https://leetcode.com/problems/partition-equal-subset-sum/\n- [
+ LeetCode (new)] Network Delay Time  https://leetcode.com/problems/network-
+ delay-time/\n- [LeetCode (review)] Median of Two Sorted Arrays  https://le
+ etcode.com/problems/median-of-two-sorted-arrays/\n- [LeetCode (review)] De
+ sign Twitter  https://leetcode.com/problems/design-twitter/\n- [AI round] 
+ AI round (existing codebase\, 60-90 min): airlock: add a policy rule + adv
+ ersarial test\n- [Behavioral] Behavioral: Resume defense: Credit Karma + E
+ xpense Splitter bullets out loud
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1609,22 +1226,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270214@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270214T083000
 DTEND;TZID=America/New_York:20270214T084500
-SUMMARY:Remontada Day 61: LeetCode · Weekly review · Behavioral
+SUMMARY:Remontada Day 46: LeetCode · Weekly review · Behavioral
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (review)] Meeting Rooms II  https://neetcode.io/problems/meetin
- g-schedule-ii\n- [LeetCode (review)] Course Schedule II  https://leetcode.
- com/problems/course-schedule-ii/\n- [LeetCode (review)] Graph Valid Tree  
- https://neetcode.io/problems/valid-tree\n- [LeetCode (review)] Number of C
- onnected Components in an Undirected Graph  https://neetcode.io/problems/c
- ount-connected-components\n- [LeetCode (review)] Minimum Interval to Inclu
- de Each Query  https://leetcode.com/problems/minimum-interval-to-include-e
- ach-query/\n- [Weekly review] Weekly review: reread your weakness log\, re
- do the 2 problems you struggled with most\n- [Behavioral] Behavioral: NEW 
- story: a setback and what you changed after it (failure / resilience)
+  [LeetCode (review)] Find Median from Data Stream  https://leetcode.com/pr
+ oblems/find-median-from-data-stream/\n- [LeetCode (review)] Maximum Subarr
+ ay  https://leetcode.com/problems/maximum-subarray/\n- [LeetCode (review)]
+  Reverse Linked List  https://leetcode.com/problems/reverse-linked-list/\n
+ - [LeetCode (review)] Merge Two Sorted Lists  https://leetcode.com/problem
+ s/merge-two-sorted-lists/\n- [LeetCode (review)] Jump Game  https://leetco
+ de.com/problems/jump-game/\n- [Weekly review] Weekly review: reread your w
+ eakness log\, redo the 2 problems you struggled with most\n- [Behavioral] 
+ Behavioral: Resume defense: airlock + RelayCRM (design choices\, what's ne
+ xt)
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1634,23 +1251,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270215@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270215T083000
 DTEND;TZID=America/New_York:20270215T084500
-SUMMARY:Remontada Day 62: LeetCode · System design · OOP/LLD
+SUMMARY:Remontada Day 47: LeetCode · System design · OOP/LLD
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (review)] Redundant Connection  https://leetcode.com/problems/r
- edundant-connection/\n- [LeetCode (review)] Word Ladder  https://leetcode.
- com/problems/word-ladder/\n- [LeetCode (review)] Climbing Stairs  https://
- leetcode.com/problems/climbing-stairs/\n- [LeetCode (review)] Invert Binar
- y Tree  https://leetcode.com/problems/invert-binary-tree/\n- [LeetCode (re
- view)] Maximum Depth of Binary Tree  https://leetcode.com/problems/maximum
- -depth-of-binary-tree/\n- [System design] System design mock: Live comment
- s — design it yourself with Claude (45 min) BEFORE reading\n- [System de
- sign] Then read/watch the breakdown: Live comments  https://www.hellointer
- view.com/learn/system-design/problem-breakdowns/fb-live-comments\n- [OOP/L
- LD] OOP/LLD timed (45 min): ask Claude for 'Notification service'
+  [LeetCode (new)] Min Cost to Connect All Points  https://leetcode.com/pro
+ blems/min-cost-to-connect-all-points/\n- [LeetCode (new)] Cheapest Flights
+  Within K Stops  https://leetcode.com/problems/cheapest-flights-within-k-s
+ tops/\n- [LeetCode (new)] Reconstruct Itinerary  https://leetcode.com/prob
+ lems/reconstruct-itinerary/\n- [LeetCode (review)] Jump Game II  https://l
+ eetcode.com/problems/jump-game-ii/\n- [LeetCode (review)] Gas Station  htt
+ ps://leetcode.com/problems/gas-station/\n- [System design] System design m
+ ock: Top-K videos — design it yourself with Claude (45 min) BEFORE readi
+ ng\n- [System design] Then read/watch the breakdown: Top-K videos  https:/
+ /www.hellointerview.com/learn/system-design/problem-breakdowns/top-k\n- [O
+ OP/LLD] OOP/LLD timed (45 min): ask Claude for 'Library management'
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1660,20 +1277,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270216@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270216T083000
 DTEND;TZID=America/New_York:20270216T084500
-SUMMARY:Remontada Day 63: LeetCode · Live coding
+SUMMARY:Remontada Day 48: LeetCode · Live coding
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (review)] Min Cost Climbing Stairs  https://leetcode.com/proble
- ms/min-cost-climbing-stairs/\n- [LeetCode (review)] House Robber  https://
- leetcode.com/problems/house-robber/\n- [LeetCode (review)] House Robber II
-   https://leetcode.com/problems/house-robber-ii/\n- [LeetCode (review)] Lo
- ngest Palindromic Substring  https://leetcode.com/problems/longest-palindr
- omic-substring/\n- [LeetCode (review)] Palindromic Substrings  https://lee
- tcode.com/problems/palindromic-substrings/\n- [Live coding] Live coding mo
- ck #18: ask Claude (or a friend) for a 50-min problem\; plan 10 min first
+  [LeetCode (new)] Swim in Rising Water  https://leetcode.com/problems/swim
+ -in-rising-water/\n- [LeetCode (new)] Alien Dictionary  https://neetcode.i
+ o/problems/foreign-dictionary\n- [LeetCode (new)] Unique Paths  https://le
+ etcode.com/problems/unique-paths/\n- [LeetCode (review)] Linked List Cycle
+   https://leetcode.com/problems/linked-list-cycle/\n- [LeetCode (review)] 
+ Reorder List  https://leetcode.com/problems/reorder-list/\n- [Live coding]
+  Live coding mock #14: ask Claude (or a friend) for a 50-min problem\; pla
+ n 10 min first
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1683,26 +1300,27 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270217@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270217T083000
 DTEND;TZID=America/New_York:20270217T084500
-SUMMARY:Remontada Day 64: LeetCode · System design · AI round · Behavio
+SUMMARY:Remontada Day 49: LeetCode · System design · AI round · Behavio
  ral
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (review)] Decode Ways  https://leetcode.com/problems/decode-way
- s/\n- [LeetCode (review)] Diameter of Binary Tree  https://leetcode.com/pr
- oblems/diameter-of-binary-tree/\n- [LeetCode (review)] Balanced Binary Tre
- e  https://leetcode.com/problems/balanced-binary-tree/\n- [LeetCode (revie
- w)] Coin Change  https://leetcode.com/problems/coin-change/\n- [LeetCode (
- review)] Maximum Product Subarray  https://leetcode.com/problems/maximum-p
- roduct-subarray/\n- [System design] System design mock: Post search — de
- sign it yourself with Claude (45 min) BEFORE reading\n- [System design] Th
- en read/watch the breakdown: Post search  https://www.hellointerview.com/l
- earn/system-design/problem-breakdowns/fb-post-search\n- [AI round] AI roun
- d (from scratch\, 50 min): ask Claude for 'Notification preferences + deli
- very service'\n- [Behavioral] Behavioral: answer 2 random questions out lo
- ud (2 min each)
+  [LeetCode (new)] Longest Common Subsequence  https://leetcode.com/problem
+ s/longest-common-subsequence/\n- [LeetCode (new)] Best Time to Buy and Sel
+ l Stock with Cooldown  https://leetcode.com/problems/best-time-to-buy-and-
+ sell-stock-with-cooldown/\n- [LeetCode (new)] Coin Change II  https://leet
+ code.com/problems/coin-change-ii/\n- [LeetCode (review)] Hand of Straights
+   https://leetcode.com/problems/hand-of-straights/\n- [LeetCode (review)] 
+ Merge Triplets to Form Target Triplet  https://leetcode.com/problems/merge
+ -triplets-to-form-target-triplet/\n- [System design] System design mock: Y
+ elp (nearby search) — design it yourself with Claude (45 min) BEFORE rea
+ ding\n- [System design] Then read/watch the breakdown: Yelp (nearby search
+ )  https://www.hellointerview.com/learn/system-design/problem-breakdowns/y
+ elp\n- [AI round] AI round (from scratch\, 50 min): ask Claude for 'Freela
+ ncer invoice calculator + audit log'\n- [Behavioral] Behavioral: answer 2 
+ random questions out loud (2 min each)
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1712,19 +1330,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270218@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270218T083000
 DTEND;TZID=America/New_York:20270218T084500
-SUMMARY:Remontada Day 65: LeetCode
+SUMMARY:Remontada Day 50: LeetCode · OOP/LLD
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (review)] Word Break  https://leetcode.com/problems/word-break/
- \n- [LeetCode (review)] Group Anagrams  https://leetcode.com/problems/grou
- p-anagrams/\n- [LeetCode (review)] Same Tree  https://leetcode.com/problem
- s/same-tree/\n- [LeetCode (review)] Longest Increasing Subsequence  https:
- //leetcode.com/problems/longest-increasing-subsequence/\n- [LeetCode (revi
- ew)] Partition Equal Subset Sum  https://leetcode.com/problems/partition-e
- qual-subset-sum/
+  [LeetCode (new)] Target Sum  https://leetcode.com/problems/target-sum/\n-
+  [LeetCode (new)] Interleaving String  https://leetcode.com/problems/inter
+ leaving-string/\n- [LeetCode (new)] Longest Increasing Path in a Matrix  h
+ ttps://leetcode.com/problems/longest-increasing-path-in-a-matrix/\n- [Leet
+ Code (review)] Partition Labels  https://leetcode.com/problems/partition-l
+ abels/\n- [LeetCode (review)] Remove Nth Node From End of List  https://le
+ etcode.com/problems/remove-nth-node-from-end-of-list/\n- [OOP/LLD] OOP/LLD
+  timed (45 min): ask Claude for 'Chess'
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1734,22 +1353,24 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270219@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270219T083000
 DTEND;TZID=America/New_York:20270219T084500
-SUMMARY:Remontada Day 66: LeetCode · Live coding
+SUMMARY:Remontada Day 51: LeetCode · System design · Live coding
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (review)] Network Delay Time  https://leetcode.com/problems/net
- work-delay-time/\n- [LeetCode (review)] Subtree of Another Tree  https://l
- eetcode.com/problems/subtree-of-another-tree/\n- [LeetCode (review)] Lowes
- t Common Ancestor of a Binary Search Tree  https://leetcode.com/problems/l
- owest-common-ancestor-of-a-binary-search-tree/\n- [LeetCode (review)] Bina
- ry Tree Level Order Traversal  https://leetcode.com/problems/binary-tree-l
- evel-order-traversal/\n- [LeetCode (review)] Min Cost to Connect All Point
- s  https://leetcode.com/problems/min-cost-to-connect-all-points/\n- [Live 
- coding] Live coding mock #19: ask Claude (or a friend) for a 50-min proble
- m\; plan 10 min first
+  [LeetCode (new)] Distinct Subsequences  https://leetcode.com/problems/dis
+ tinct-subsequences/\n- [LeetCode (new)] Edit Distance  https://leetcode.co
+ m/problems/edit-distance/\n- [LeetCode (new)] Burst Balloons  https://leet
+ code.com/problems/burst-balloons/\n- [LeetCode (review)] Copy List with Ra
+ ndom Pointer  https://leetcode.com/problems/copy-list-with-random-pointer/
+ \n- [LeetCode (review)] Add Two Numbers  https://leetcode.com/problems/add
+ -two-numbers/\n- [System design] System design mock: Web crawler — desig
+ n it yourself with Claude (45 min) BEFORE reading\n- [System design] Then 
+ read/watch the breakdown: Web crawler  https://www.hellointerview.com/lear
+ n/system-design/problem-breakdowns/web-crawler\n- [Live coding] Live codin
+ g mock #15: ask Claude (or a friend) for a 50-min problem\; plan 10 min fi
+ rst
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1759,24 +1380,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270220@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270220T083000
 DTEND;TZID=America/New_York:20270220T084500
-SUMMARY:Remontada Day 67: LeetCode · AI round · Behavioral · Full mock
+SUMMARY:Remontada Day 52: LeetCode · AI round · Behavioral
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (review)] Cheapest Flights Within K Stops  https://leetcode.com
- /problems/cheapest-flights-within-k-stops/\n- [LeetCode (review)] Reconstr
- uct Itinerary  https://leetcode.com/problems/reconstruct-itinerary/\n- [Le
- etCode (review)] Top K Frequent Elements  https://leetcode.com/problems/to
- p-k-frequent-elements/\n- [LeetCode (review)] Binary Tree Right Side View 
-  https://leetcode.com/problems/binary-tree-right-side-view/\n- [LeetCode (
- review)] Encode and Decode Strings  https://neetcode.io/problems/string-en
- code-and-decode\n- [AI round] AI round (existing codebase\, 60-90 min): Re
- layCRM: add an export endpoint ticket\n- [Behavioral] Behavioral: Story: o
- wning the Morgan Stanley backend (most technical project / deep dive)\n- [
- Full mock] FULL MOCK LOOP with friends: live coding + AI round + behaviora
- l\, back to back
+  [LeetCode (new)] Regular Expression Matching  https://leetcode.com/proble
+ ms/regular-expression-matching/\n- [LeetCode (new)] Rotate Image  https://
+ leetcode.com/problems/rotate-image/\n- [LeetCode (new)] Spiral Matrix  htt
+ ps://leetcode.com/problems/spiral-matrix/\n- [LeetCode (review)] Valid Par
+ enthesis String  https://leetcode.com/problems/valid-parenthesis-string/\n
+ - [LeetCode (review)] Subsets  https://leetcode.com/problems/subsets/\n- [
+ AI round] AI round (existing codebase\, 60-90 min): Open source: second 'g
+ ood first issue' PR\n- [Behavioral] Behavioral: Rewrite Tell Me About Your
+ self (45 s\, no internship walkthrough) and say it out loud 3x
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1786,22 +1404,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270221@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270221T083000
 DTEND;TZID=America/New_York:20270221T084500
-SUMMARY:Remontada Day 68: LeetCode · Weekly review · Behavioral
+SUMMARY:Remontada Day 53: LeetCode · Weekly review · Behavioral
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (review)] Count Good Nodes in Binary Tree  https://leetcode.com
- /problems/count-good-nodes-in-binary-tree/\n- [LeetCode (review)] Validate
-  Binary Search Tree  https://leetcode.com/problems/validate-binary-search-
- tree/\n- [LeetCode (review)] Swim in Rising Water  https://leetcode.com/pr
- oblems/swim-in-rising-water/\n- [LeetCode (review)] Alien Dictionary  http
- s://neetcode.io/problems/foreign-dictionary\n- [LeetCode (review)] Unique 
- Paths  https://leetcode.com/problems/unique-paths/\n- [Weekly review] Week
- ly review: reread your weakness log\, redo the 2 problems you struggled wi
- th most\n- [Behavioral] Behavioral: Find a REAL teammate-conflict story an
- d write it in STAR form
+  [LeetCode (review)] Combination Sum  https://leetcode.com/problems/combin
+ ation-sum/\n- [LeetCode (review)] Find the Duplicate Number  https://leetc
+ ode.com/problems/find-the-duplicate-number/\n- [LeetCode (review)] LRU Cac
+ he  https://leetcode.com/problems/lru-cache/\n- [LeetCode (review)] Combin
+ ation Sum II  https://leetcode.com/problems/combination-sum-ii/\n- [LeetCo
+ de (review)] Permutations  https://leetcode.com/problems/permutations/\n- 
+ [Weekly review] Weekly review: reread your weakness log\, redo the 2 probl
+ ems you struggled with most\n- [Behavioral] Behavioral: Story: the classif
+ ier you deleted (feedback / changed your mind). Say it out loud\, time it
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1811,20 +1428,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270222@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270222T083000
 DTEND;TZID=America/New_York:20270222T084500
-SUMMARY:Remontada Day 69: LeetCode
+SUMMARY:Remontada Day 54: LeetCode · System design · OOP/LLD
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (review)] Longest Common Subsequence  https://leetcode.com/prob
- lems/longest-common-subsequence/\n- [LeetCode (review)] Best Time to Buy a
- nd Sell Stock with Cooldown  https://leetcode.com/problems/best-time-to-bu
- y-and-sell-stock-with-cooldown/\n- [LeetCode (review)] Coin Change II  htt
- ps://leetcode.com/problems/coin-change-ii/\n- [LeetCode (review)] Product 
- of Array Except Self  https://leetcode.com/problems/product-of-array-excep
- t-self/\n- [LeetCode (review)] Valid Sudoku  https://leetcode.com/problems
- /valid-sudoku/
+  [LeetCode (new)] Set Matrix Zeroes  https://leetcode.com/problems/set-mat
+ rix-zeroes/\n- [LeetCode (new)] Happy Number  https://leetcode.com/problem
+ s/happy-number/\n- [LeetCode (new)] Plus One  https://leetcode.com/problem
+ s/plus-one/\n- [LeetCode (review)] Subsets II  https://leetcode.com/proble
+ ms/subsets-ii/\n- [LeetCode (review)] Merge k Sorted Lists  https://leetco
+ de.com/problems/merge-k-sorted-lists/\n- [System design] System design moc
+ k: YouTube — design it yourself with Claude (45 min) BEFORE reading\n- [
+ System design] Then read/watch the breakdown: YouTube  https://www.helloin
+ terview.com/learn/system-design/problem-breakdowns/youtube\n- [OOP/LLD] OO
+ P/LLD timed (45 min): ask Claude for 'Snake and ladder'
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1834,22 +1453,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270223@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270223T083000
 DTEND;TZID=America/New_York:20270223T084500
-SUMMARY:Remontada Day 70: LeetCode · Live coding
+SUMMARY:Remontada Day 55: LeetCode · Live coding
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (review)] Kth Smallest Element in a BST  https://leetcode.com/p
- roblems/kth-smallest-element-in-a-bst/\n- [LeetCode (review)] Construct Bi
- nary Tree from Preorder and Inorder Traversal  https://leetcode.com/proble
- ms/construct-binary-tree-from-preorder-and-inorder-traversal/\n- [LeetCode
-  (review)] Target Sum  https://leetcode.com/problems/target-sum/\n- [LeetC
- ode (review)] Interleaving String  https://leetcode.com/problems/interleav
- ing-string/\n- [LeetCode (review)] Longest Increasing Path in a Matrix  ht
- tps://leetcode.com/problems/longest-increasing-path-in-a-matrix/\n- [Live 
- coding] Live coding mock #20: ask Claude (or a friend) for a 50-min proble
- m\; plan 10 min first
+  [LeetCode (new)] Pow(x\, n)  https://leetcode.com/problems/powx-n/\n- [Le
+ etCode (new)] Multiply Strings  https://leetcode.com/problems/multiply-str
+ ings/\n- [LeetCode (new)] Detect Squares  https://leetcode.com/problems/de
+ tect-squares/\n- [LeetCode (review)] Word Search  https://leetcode.com/pro
+ blems/word-search/\n- [LeetCode (review)] Palindrome Partitioning  https:/
+ /leetcode.com/problems/palindrome-partitioning/\n- [Live coding] Live codi
+ ng mock #16: ask Claude (or a friend) for a 50-min problem\; plan 10 min f
+ irst
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1859,21 +1476,26 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270224@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270224T083000
 DTEND;TZID=America/New_York:20270224T084500
-SUMMARY:Remontada Day 71: LeetCode · AI round · Behavioral
+SUMMARY:Remontada Day 56: LeetCode · System design · AI round · Behavio
+ ral
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (review)] Longest Consecutive Sequence  https://leetcode.com/pr
- oblems/longest-consecutive-sequence/\n- [LeetCode (review)] Binary Tree Ma
- ximum Path Sum  https://leetcode.com/problems/binary-tree-maximum-path-sum
- /\n- [LeetCode (review)] Distinct Subsequences  https://leetcode.com/probl
- ems/distinct-subsequences/\n- [LeetCode (review)] Edit Distance  https://l
- eetcode.com/problems/edit-distance/\n- [LeetCode (review)] Burst Balloons 
-  https://leetcode.com/problems/burst-balloons/\n- [AI round] AI round (fro
- m scratch\, 50 min): ask Claude for 'Shared grocery list service'\n- [Beha
- vioral] Behavioral: answer 2 random questions out loud (2 min each)
+  [LeetCode (new)] Single Number  https://leetcode.com/problems/single-numb
+ er/\n- [LeetCode (new)] Number of 1 Bits  https://leetcode.com/problems/nu
+ mber-of-1-bits/\n- [LeetCode (new)] Counting Bits  https://leetcode.com/pr
+ oblems/counting-bits/\n- [LeetCode (review)] Letter Combinations of a Phon
+ e Number  https://leetcode.com/problems/letter-combinations-of-a-phone-num
+ ber/\n- [LeetCode (review)] N-Queens  https://leetcode.com/problems/n-quee
+ ns/\n- [System design] System design mock: LeetCode (online judge) — des
+ ign it yourself with Claude (45 min) BEFORE reading\n- [System design] The
+ n read/watch the breakdown: LeetCode (online judge)  https://www.hellointe
+ rview.com/learn/system-design/problem-breakdowns/leetcode\n- [AI round] AI
+  round (from scratch\, 50 min): ask Claude for 'Coupon engine for an onlin
+ e store (stacking rules)'\n- [Behavioral] Behavioral: answer 2 random ques
+ tions out loud (2 min each)
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1883,19 +1505,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270225@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270225T083000
 DTEND;TZID=America/New_York:20270225T084500
-SUMMARY:Remontada Day 72: LeetCode
+SUMMARY:Remontada Day 57: LeetCode · OOP/LLD
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (review)] Two Sum II - Input Array Is Sorted  https://leetcode.
- com/problems/two-sum-ii-input-array-is-sorted/\n- [LeetCode (review)] 3Sum
-   https://leetcode.com/problems/3sum/\n- [LeetCode (review)] Regular Expre
- ssion Matching  https://leetcode.com/problems/regular-expression-matching/
- \n- [LeetCode (review)] Rotate Image  https://leetcode.com/problems/rotate
- -image/\n- [LeetCode (review)] Spiral Matrix  https://leetcode.com/problem
- s/spiral-matrix/
+  [LeetCode (new)] Reverse Bits  https://leetcode.com/problems/reverse-bits
+ /\n- [LeetCode (new)] Missing Number  https://leetcode.com/problems/missin
+ g-number/\n- [LeetCode (new)] Sum of Two Integers  https://leetcode.com/pr
+ oblems/sum-of-two-integers/\n- [LeetCode (review)] Implement Trie (Prefix 
+ Tree)  https://leetcode.com/problems/implement-trie-prefix-tree/\n- [LeetC
+ ode (review)] Design Add and Search Words Data Structure  https://leetcode
+ .com/problems/design-add-and-search-words-data-structure/\n- [OOP/LLD] OOP
+ /LLD timed (45 min): ask Claude for 'Hotel booking'
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1905,21 +1528,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270226@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270226T083000
 DTEND;TZID=America/New_York:20270226T084500
-SUMMARY:Remontada Day 73: LeetCode · Live coding
+SUMMARY:Remontada Day 58: LeetCode · System design · Live coding
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (review)] Container With Most Water  https://leetcode.com/probl
- ems/container-with-most-water/\n- [LeetCode (review)] Trapping Rain Water 
-  https://leetcode.com/problems/trapping-rain-water/\n- [LeetCode (review)]
-  Serialize and Deserialize Binary Tree  https://leetcode.com/problems/seri
- alize-and-deserialize-binary-tree/\n- [LeetCode (review)] Kth Largest Elem
- ent in a Stream  https://leetcode.com/problems/kth-largest-element-in-a-st
- ream/\n- [LeetCode (review)] Last Stone Weight  https://leetcode.com/probl
- ems/last-stone-weight/\n- [Live coding] Live coding mock #21: ask Claude (
- or a friend) for a 50-min problem\; plan 10 min first
+  [LeetCode (new)] Reverse Integer  https://leetcode.com/problems/reverse-i
+ nteger/\n- [LeetCode (review)] Word Search II  https://leetcode.com/proble
+ ms/word-search-ii/\n- [LeetCode (review)] Number of Islands  https://leetc
+ ode.com/problems/number-of-islands/\n- [LeetCode (review)] Max Area of Isl
+ and  https://leetcode.com/problems/max-area-of-island/\n- [LeetCode (revie
+ w)] Reverse Nodes in k-Group  https://leetcode.com/problems/reverse-nodes-
+ in-k-group/\n- [System design] System design mock: Tinder — design it yo
+ urself with Claude (45 min) BEFORE reading\n- [System design] Then read/wa
+ tch the breakdown: Tinder  https://www.hellointerview.com/learn/system-des
+ ign/problem-breakdowns/tinder\n- [Live coding] Live coding mock #17: ask C
+ laude (or a friend) for a 50-min problem\; plan 10 min first
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1929,22 +1554,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270227@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270227T083000
 DTEND;TZID=America/New_York:20270227T084500
-SUMMARY:Remontada Day 74: LeetCode · AI round · Behavioral · Full mock
+SUMMARY:Remontada Day 59: LeetCode · AI round · Behavioral
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
-  [LeetCode (review)] Set Matrix Zeroes  https://leetcode.com/problems/set-
- matrix-zeroes/\n- [LeetCode (review)] Happy Number  https://leetcode.com/p
- roblems/happy-number/\n- [LeetCode (review)] Plus One  https://leetcode.co
- m/problems/plus-one/\n- [LeetCode (review)] Pow(x\, n)  https://leetcode.c
- om/problems/powx-n/\n- [LeetCode (review)] Multiply Strings  https://leetc
- ode.com/problems/multiply-strings/\n- [AI round] AI round (existing codeba
- se\, 60-90 min): Ask Claude for a legacy-code ticket set\n- [Behavioral] B
- ehavioral: Story: leadership (STAT/ISO or the problem-solving group you st
- arted)\n- [Full mock] FULL MOCK LOOP with friends: live coding + AI round 
- + behavioral\, back to back
+  [LeetCode (review)] Insert Interval  https://leetcode.com/problems/insert
+ -interval/\n- [LeetCode (review)] Clone Graph  https://leetcode.com/proble
+ ms/clone-graph/\n- [LeetCode (review)] Walls and Gates (Islands and Treasu
+ re)  https://neetcode.io/problems/islands-and-treasure\n- [LeetCode (revie
+ w)] Rotting Oranges  https://leetcode.com/problems/rotting-oranges/\n- [Le
+ etCode (review)] Merge Intervals  https://leetcode.com/problems/merge-inte
+ rvals/\n- [AI round] AI round (existing codebase\, 60-90 min): Ask Claude 
+ for a flaky-test + perf ticket set\n- [Behavioral] Behavioral: Story: the 
+ answer that only looked real (something broke / quality)
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1954,10 +1578,383 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:remontada-20270228@yine-eng
-DTSTAMP:20261215T165134Z
+DTSTAMP:20261231T133759Z
 DTSTART;TZID=America/New_York:20270228T083000
 DTEND;TZID=America/New_York:20270228T084500
-SUMMARY:Remontada Day 75: LeetCode · Weekly review · Behavioral
+SUMMARY:Remontada Day 60: LeetCode · Weekly review · Behavioral
+DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
+ [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
+  [LeetCode (review)] Pacific Atlantic Water Flow  https://leetcode.com/pro
+ blems/pacific-atlantic-water-flow/\n- [LeetCode (review)] Surrounded Regio
+ ns  https://leetcode.com/problems/surrounded-regions/\n- [LeetCode (review
+ )] Course Schedule  https://leetcode.com/problems/course-schedule/\n- [Lee
+ tCode (review)] Non-overlapping Intervals  https://leetcode.com/problems/n
+ on-overlapping-intervals/\n- [LeetCode (review)] Meeting Rooms  https://ne
+ etcode.io/problems/meeting-schedule\n- [Weekly review] Weekly review: rere
+ ad your weakness log\, redo the 2 problems you struggled with most\n- [Beh
+ avioral] Behavioral: NEW story: a setback and what you changed after it (f
+ ailure / resilience)
+URL:https://yine-eng.github.io/remontada/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Remontada
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:remontada-20270301@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270301T083000
+DTEND;TZID=America/New_York:20270301T084500
+SUMMARY:Remontada Day 61: LeetCode · System design · OOP/LLD
+DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
+ [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
+  [LeetCode (review)] Meeting Rooms II  https://neetcode.io/problems/meetin
+ g-schedule-ii\n- [LeetCode (review)] Course Schedule II  https://leetcode.
+ com/problems/course-schedule-ii/\n- [LeetCode (review)] Graph Valid Tree  
+ https://neetcode.io/problems/valid-tree\n- [LeetCode (review)] Number of C
+ onnected Components in an Undirected Graph  https://neetcode.io/problems/c
+ ount-connected-components\n- [LeetCode (review)] Minimum Interval to Inclu
+ de Each Query  https://leetcode.com/problems/minimum-interval-to-include-e
+ ach-query/\n- [System design] System design mock: Ad click aggregator — 
+ design it yourself with Claude (45 min) BEFORE reading\n- [System design] 
+ Then read/watch the breakdown: Ad click aggregator  https://www.hellointer
+ view.com/learn/system-design/problem-breakdowns/ad-click-aggregator\n- [OO
+ P/LLD] OOP/LLD timed (45 min): ask Claude for 'Notification service'
+URL:https://yine-eng.github.io/remontada/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Remontada
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:remontada-20270302@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270302T083000
+DTEND;TZID=America/New_York:20270302T084500
+SUMMARY:Remontada Day 62: LeetCode · Live coding
+DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
+ [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
+  [LeetCode (review)] Redundant Connection  https://leetcode.com/problems/r
+ edundant-connection/\n- [LeetCode (review)] Word Ladder  https://leetcode.
+ com/problems/word-ladder/\n- [LeetCode (review)] Climbing Stairs  https://
+ leetcode.com/problems/climbing-stairs/\n- [LeetCode (review)] Invert Binar
+ y Tree  https://leetcode.com/problems/invert-binary-tree/\n- [LeetCode (re
+ view)] Maximum Depth of Binary Tree  https://leetcode.com/problems/maximum
+ -depth-of-binary-tree/\n- [Live coding] Live coding mock #18: ask Claude (
+ or a friend) for a 50-min problem\; plan 10 min first
+URL:https://yine-eng.github.io/remontada/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Remontada
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:remontada-20270303@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270303T083000
+DTEND;TZID=America/New_York:20270303T084500
+SUMMARY:Remontada Day 63: LeetCode · System design · AI round · Behavio
+ ral
+DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
+ [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
+  [LeetCode (review)] Min Cost Climbing Stairs  https://leetcode.com/proble
+ ms/min-cost-climbing-stairs/\n- [LeetCode (review)] House Robber  https://
+ leetcode.com/problems/house-robber/\n- [LeetCode (review)] House Robber II
+   https://leetcode.com/problems/house-robber-ii/\n- [LeetCode (review)] Lo
+ ngest Palindromic Substring  https://leetcode.com/problems/longest-palindr
+ omic-substring/\n- [LeetCode (review)] Palindromic Substrings  https://lee
+ tcode.com/problems/palindromic-substrings/\n- [System design] System desig
+ n mock: Live comments — design it yourself with Claude (45 min) BEFORE r
+ eading\n- [System design] Then read/watch the breakdown: Live comments  ht
+ tps://www.hellointerview.com/learn/system-design/problem-breakdowns/fb-liv
+ e-comments\n- [AI round] AI round (from scratch\, 50 min): ask Claude for 
+ 'Feature flag service with gradual rollout'\n- [Behavioral] Behavioral: an
+ swer 2 random questions out loud (2 min each)
+URL:https://yine-eng.github.io/remontada/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Remontada
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:remontada-20270304@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270304T083000
+DTEND;TZID=America/New_York:20270304T084500
+SUMMARY:Remontada Day 64: LeetCode
+DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
+ [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
+  [LeetCode (review)] Decode Ways  https://leetcode.com/problems/decode-way
+ s/\n- [LeetCode (review)] Diameter of Binary Tree  https://leetcode.com/pr
+ oblems/diameter-of-binary-tree/\n- [LeetCode (review)] Balanced Binary Tre
+ e  https://leetcode.com/problems/balanced-binary-tree/\n- [LeetCode (revie
+ w)] Coin Change  https://leetcode.com/problems/coin-change/\n- [LeetCode (
+ review)] Maximum Product Subarray  https://leetcode.com/problems/maximum-p
+ roduct-subarray/
+URL:https://yine-eng.github.io/remontada/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Remontada
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:remontada-20270305@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270305T083000
+DTEND;TZID=America/New_York:20270305T084500
+SUMMARY:Remontada Day 65: LeetCode · System design · Live coding
+DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
+ [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
+  [LeetCode (review)] Word Break  https://leetcode.com/problems/word-break/
+ \n- [LeetCode (review)] Group Anagrams  https://leetcode.com/problems/grou
+ p-anagrams/\n- [LeetCode (review)] Same Tree  https://leetcode.com/problem
+ s/same-tree/\n- [LeetCode (review)] Subtree of Another Tree  https://leetc
+ ode.com/problems/subtree-of-another-tree/\n- [LeetCode (review)] Lowest Co
+ mmon Ancestor of a Binary Search Tree  https://leetcode.com/problems/lowes
+ t-common-ancestor-of-a-binary-search-tree/\n- [System design] System desig
+ n mock: Post search — design it yourself with Claude (45 min) BEFORE rea
+ ding\n- [System design] Then read/watch the breakdown: Post search  https:
+ //www.hellointerview.com/learn/system-design/problem-breakdowns/fb-post-se
+ arch\n- [Live coding] Live coding mock #19: ask Claude (or a friend) for a
+  50-min problem\; plan 10 min first
+URL:https://yine-eng.github.io/remontada/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Remontada
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:remontada-20270306@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270306T083000
+DTEND;TZID=America/New_York:20270306T084500
+SUMMARY:Remontada Day 66: LeetCode · AI round · Behavioral · Full mock
+DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
+ [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
+  [LeetCode (review)] Longest Increasing Subsequence  https://leetcode.com/
+ problems/longest-increasing-subsequence/\n- [LeetCode (review)] Partition 
+ Equal Subset Sum  https://leetcode.com/problems/partition-equal-subset-sum
+ /\n- [LeetCode (review)] Network Delay Time  https://leetcode.com/problems
+ /network-delay-time/\n- [LeetCode (review)] Binary Tree Level Order Traver
+ sal  https://leetcode.com/problems/binary-tree-level-order-traversal/\n- [
+ LeetCode (review)] Top K Frequent Elements  https://leetcode.com/problems/
+ top-k-frequent-elements/\n- [AI round] AI round (existing codebase\, 60-90
+  min): RelayCRM: add an export endpoint ticket\n- [Behavioral] Behavioral:
+  Story: owning the Morgan Stanley backend (most technical project / deep d
+ ive)\n- [Full mock] FULL MOCK LOOP with friends: live coding + AI round + 
+ behavioral\, back to back
+URL:https://yine-eng.github.io/remontada/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Remontada
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:remontada-20270307@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270307T083000
+DTEND;TZID=America/New_York:20270307T084500
+SUMMARY:Remontada Day 67: LeetCode · Weekly review · Behavioral
+DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
+ [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
+  [LeetCode (review)] Binary Tree Right Side View  https://leetcode.com/pro
+ blems/binary-tree-right-side-view/\n- [LeetCode (review)] Min Cost to Conn
+ ect All Points  https://leetcode.com/problems/min-cost-to-connect-all-poin
+ ts/\n- [LeetCode (review)] Cheapest Flights Within K Stops  https://leetco
+ de.com/problems/cheapest-flights-within-k-stops/\n- [LeetCode (review)] Re
+ construct Itinerary  https://leetcode.com/problems/reconstruct-itinerary/\
+ n- [LeetCode (review)] Encode and Decode Strings  https://neetcode.io/prob
+ lems/string-encode-and-decode\n- [Weekly review] Weekly review: reread you
+ r weakness log\, redo the 2 problems you struggled with most\n- [Behaviora
+ l] Behavioral: Find a REAL teammate-conflict story and write it in STAR fo
+ rm
+URL:https://yine-eng.github.io/remontada/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Remontada
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:remontada-20270308@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270308T083000
+DTEND;TZID=America/New_York:20270308T084500
+SUMMARY:Remontada Day 68: LeetCode
+DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
+ [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
+  [LeetCode (review)] Product of Array Except Self  https://leetcode.com/pr
+ oblems/product-of-array-except-self/\n- [LeetCode (review)] Count Good Nod
+ es in Binary Tree  https://leetcode.com/problems/count-good-nodes-in-binar
+ y-tree/\n- [LeetCode (review)] Validate Binary Search Tree  https://leetco
+ de.com/problems/validate-binary-search-tree/\n- [LeetCode (review)] Swim i
+ n Rising Water  https://leetcode.com/problems/swim-in-rising-water/\n- [Le
+ etCode (review)] Alien Dictionary  https://neetcode.io/problems/foreign-di
+ ctionary
+URL:https://yine-eng.github.io/remontada/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Remontada
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:remontada-20270309@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270309T083000
+DTEND;TZID=America/New_York:20270309T084500
+SUMMARY:Remontada Day 69: LeetCode · Live coding
+DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
+ [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
+  [LeetCode (review)] Unique Paths  https://leetcode.com/problems/unique-pa
+ ths/\n- [LeetCode (review)] Valid Sudoku  https://leetcode.com/problems/va
+ lid-sudoku/\n- [LeetCode (review)] Longest Consecutive Sequence  https://l
+ eetcode.com/problems/longest-consecutive-sequence/\n- [LeetCode (review)] 
+ Longest Common Subsequence  https://leetcode.com/problems/longest-common-s
+ ubsequence/\n- [LeetCode (review)] Best Time to Buy and Sell Stock with Co
+ oldown  https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with
+ -cooldown/\n- [Live coding] Live coding mock #20: ask Claude (or a friend)
+  for a 50-min problem\; plan 10 min first
+URL:https://yine-eng.github.io/remontada/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Remontada
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:remontada-20270310@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270310T083000
+DTEND;TZID=America/New_York:20270310T084500
+SUMMARY:Remontada Day 70: LeetCode · AI round · Behavioral
+DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
+ [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
+  [LeetCode (review)] Coin Change II  https://leetcode.com/problems/coin-ch
+ ange-ii/\n- [LeetCode (review)] Target Sum  https://leetcode.com/problems/
+ target-sum/\n- [LeetCode (review)] Interleaving String  https://leetcode.c
+ om/problems/interleaving-string/\n- [LeetCode (review)] Longest Increasing
+  Path in a Matrix  https://leetcode.com/problems/longest-increasing-path-i
+ n-a-matrix/\n- [LeetCode (review)] Two Sum II - Input Array Is Sorted  htt
+ ps://leetcode.com/problems/two-sum-ii-input-array-is-sorted/\n- [AI round]
+  AI round (from scratch\, 50 min): ask Claude for 'Notification preference
+ s + delivery service'\n- [Behavioral] Behavioral: answer 2 random question
+ s out loud (2 min each)
+URL:https://yine-eng.github.io/remontada/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Remontada
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:remontada-20270311@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270311T083000
+DTEND;TZID=America/New_York:20270311T084500
+SUMMARY:Remontada Day 71: LeetCode
+DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
+ [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
+  [LeetCode (review)] 3Sum  https://leetcode.com/problems/3sum/\n- [LeetCod
+ e (review)] Container With Most Water  https://leetcode.com/problems/conta
+ iner-with-most-water/\n- [LeetCode (review)] Kth Smallest Element in a BST
+   https://leetcode.com/problems/kth-smallest-element-in-a-bst/\n- [LeetCod
+ e (review)] Distinct Subsequences  https://leetcode.com/problems/distinct-
+ subsequences/\n- [LeetCode (review)] Edit Distance  https://leetcode.com/p
+ roblems/edit-distance/
+URL:https://yine-eng.github.io/remontada/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Remontada
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:remontada-20270312@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270312T083000
+DTEND;TZID=America/New_York:20270312T084500
+SUMMARY:Remontada Day 72: LeetCode · Live coding
+DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
+ [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
+  [LeetCode (review)] Burst Balloons  https://leetcode.com/problems/burst-b
+ alloons/\n- [LeetCode (review)] Construct Binary Tree from Preorder and In
+ order Traversal  https://leetcode.com/problems/construct-binary-tree-from-
+ preorder-and-inorder-traversal/\n- [LeetCode (review)] Binary Tree Maximum
+  Path Sum  https://leetcode.com/problems/binary-tree-maximum-path-sum/\n- 
+ [LeetCode (review)] Regular Expression Matching  https://leetcode.com/prob
+ lems/regular-expression-matching/\n- [LeetCode (review)] Rotate Image  htt
+ ps://leetcode.com/problems/rotate-image/\n- [Live coding] Live coding mock
+  #21: ask Claude (or a friend) for a 50-min problem\; plan 10 min first
+URL:https://yine-eng.github.io/remontada/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Remontada
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:remontada-20270313@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270313T083000
+DTEND;TZID=America/New_York:20270313T084500
+SUMMARY:Remontada Day 73: LeetCode · AI round · Behavioral · Full mock
+DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
+ [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
+  [LeetCode (review)] Spiral Matrix  https://leetcode.com/problems/spiral-m
+ atrix/\n- [LeetCode (review)] Trapping Rain Water  https://leetcode.com/pr
+ oblems/trapping-rain-water/\n- [LeetCode (review)] Serialize and Deseriali
+ ze Binary Tree  https://leetcode.com/problems/serialize-and-deserialize-bi
+ nary-tree/\n- [LeetCode (review)] Kth Largest Element in a Stream  https:/
+ /leetcode.com/problems/kth-largest-element-in-a-stream/\n- [LeetCode (revi
+ ew)] Last Stone Weight  https://leetcode.com/problems/last-stone-weight/\n
+ - [AI round] AI round (existing codebase\, 60-90 min): Ask Claude for a le
+ gacy-code ticket set\n- [Behavioral] Behavioral: Story: leadership (STAT/I
+ SO or the problem-solving group you started)\n- [Full mock] FULL MOCK LOOP
+  with friends: live coding + AI round + behavioral\, back to back
+URL:https://yine-eng.github.io/remontada/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Remontada
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:remontada-20270314@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270314T083000
+DTEND;TZID=America/New_York:20270314T084500
+SUMMARY:Remontada Day 74: LeetCode · Weekly review · Behavioral
+DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
+ [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
+  [LeetCode (review)] Set Matrix Zeroes  https://leetcode.com/problems/set-
+ matrix-zeroes/\n- [LeetCode (review)] Happy Number  https://leetcode.com/p
+ roblems/happy-number/\n- [LeetCode (review)] Plus One  https://leetcode.co
+ m/problems/plus-one/\n- [LeetCode (review)] Pow(x\, n)  https://leetcode.c
+ om/problems/powx-n/\n- [LeetCode (review)] Multiply Strings  https://leetc
+ ode.com/problems/multiply-strings/\n- [Weekly review] Weekly review: rerea
+ d your weakness log\, redo the 2 problems you struggled with most\n- [Beha
+ vioral] Behavioral: Story: learning Scala fast (learning quickly)
+URL:https://yine-eng.github.io/remontada/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Remontada
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:remontada-20270315@yine-eng
+DTSTAMP:20261231T133759Z
+DTSTART;TZID=America/New_York:20270315T083000
+DTEND;TZID=America/New_York:20270315T084500
+SUMMARY:Remontada Day 75: LeetCode
 DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n- 
  [Warm-up] Warm-up: write your core coding patterns from memory (15 min)\n-
   [LeetCode (review)] Detect Squares  https://leetcode.com/problems/detect-
@@ -1968,9 +1965,7 @@ DESCRIPTION:Open today's plan: https://yine-eng.github.io/remontada/\n\n-
  [LeetCode (review)] K Closest Points to Origin  https://leetcode.com/probl
  ems/k-closest-points-to-origin/\n- [LeetCode (review)] Kth Largest Element
   in an Array  https://leetcode.com/problems/kth-largest-element-in-an-arra
- y/\n- [Weekly review] Weekly review: reread your weakness log\, redo the 2
-  problems you struggled with most\n- [Behavioral] Behavioral: Story: learn
- ing Scala fast (learning quickly)
+ y/
 URL:https://yine-eng.github.io/remontada/
 BEGIN:VALARM
 ACTION:DISPLAY

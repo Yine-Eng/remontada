@@ -1,6 +1,6 @@
 # Remontada: interview prep tracker
 
-A 75-day plan (Dec 16, 2026 → Feb 28, 2027) for new-grad SWE interviews, as a small static site.
+A 75-day plan (Dec 31, 2026 → Mar 15, 2027) for new-grad SWE interviews, as a small static site.
 
 **Live:** https://yine-eng.github.io/remontada/
 
