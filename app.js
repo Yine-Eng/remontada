@@ -1,11 +1,13 @@
 (async function () {
-  const KEY = "remontada.progress.v1";
   const NOTES = "remontada.notes.v1";
   const load = (k) => { try { return JSON.parse(localStorage.getItem(k)) || {}; } catch { return {}; } };
   const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
-  let done = load(KEY), notes = load(NOTES);
-
   const plan = await (await fetch("plan.json")).json();
+  // Progress is stored per plan version (its start date), so restarting the plan
+  // never carries old checkmarks onto new tasks. Older keys are left untouched.
+  const PLAN_ID = plan.meta.start;
+  const KEY = `remontada.progress.${PLAN_ID}`;
+  let done = load(KEY), notes = load(NOTES);
   const days = plan.days;
   const todayISO = new Date().toLocaleDateString("en-CA");
   const indexOfDate = (iso) => days.findIndex((d) => d.date === iso);
@@ -120,14 +122,19 @@
     if (e.key === "ArrowRight") document.getElementById("next").click();
   });
   document.getElementById("export").onclick = () => {
-    const blob = new Blob([JSON.stringify({ done, notes }, null, 1)], { type: "application/json" });
+    const blob = new Blob([JSON.stringify({ plan: PLAN_ID, done, notes }, null, 1)], { type: "application/json" });
     const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(blob), download: `remontada-progress-${todayISO}.json` });
     a.click(); URL.revokeObjectURL(a.href);
   };
   document.getElementById("import").onchange = async (e) => {
     const f = e.target.files[0]; if (!f) return;
-    try { const j = JSON.parse(await f.text()); done = j.done || {}; notes = j.notes || {}; save(KEY, done); save(NOTES, notes); renderDay(); }
-    catch { alert("That file isn't a Remontada progress export."); }
+    let j;
+    try { j = JSON.parse(await f.text()); } catch { alert("That file isn't a Remontada progress export."); return; }
+    if (j.plan !== PLAN_ID) {
+      alert(`That export is from a different plan (${j.plan || "an older version"}), so its checkmarks won't line up with this plan. Not imported.`);
+      e.target.value = ""; return;
+    }
+    done = j.done || {}; notes = j.notes || {}; save(KEY, done); save(NOTES, notes); renderDay(); e.target.value = "";
   };
   renderDay();
 })();
