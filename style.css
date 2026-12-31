@@ -79,3 +79,10 @@ textarea { width: 100%; font: 14px/1.5 var(--f-body); color: var(--fg); backgrou
 .row { display: flex; gap: 8px; flex-wrap: wrap; }
 .foot { color: var(--muted); font-size: .75rem; padding-block: 8px 28px; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+.solved { list-style: none; margin: 6px 0 0; padding: 0; max-height: 320px; overflow-y: auto; }
+.solved li { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 7px 0; border-top: 1px solid var(--line); }
+.solved li:first-child { border-top: 0; }
+.solved a { color: var(--fg); text-underline-offset: 3px; text-decoration-color: var(--line); margin-right: auto; }
+.solved .empty { color: var(--muted); }
+.slog { font-size: .75rem; color: var(--muted); font-weight: 400; text-transform: none; letter-spacing: 0; }

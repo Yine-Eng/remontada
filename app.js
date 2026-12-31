@@ -76,6 +76,27 @@
     plan.problems.forEach((p) => { (topics[p.topic] = topics[p.topic] || [0, 0])[1]++; if (solved.has(p.slug)) topics[p.topic][0]++; });
     document.getElementById("topics").innerHTML = Object.entries(topics).map(([t, [a, b]]) =>
       `<div class="trow"><span>${esc(t)}</span><div class="bar"><div style="width:${100 * a / b}%"></div></div><span class="n">${a}/${b}</span></div>`).join("");
+    // Solved log: planned date, reviews passed / scheduled (no topics, so reviews stay blind)
+    const log = {};
+    days.forEach((d) => d.tasks.forEach((t, i) => {
+      if (t.cat !== "lc") return;
+      const e = (log[t.pid] = log[t.pid] || { first: null, rev: 0, revTotal: 0 });
+      if (t.kind !== "new") e.revTotal++;
+      if (!done[id(d.date, i)]) return;
+      if (t.kind === "new") e.first = d.date; else e.rev++;
+    }));
+    const bySlug = Object.fromEntries(plan.problems.map((p) => [p.slug, p]));
+    const rows = Object.entries(log).filter(([, e]) => e.first).sort((a, b) => b[1].first.localeCompare(a[1].first));
+    const revDone = Object.values(log).reduce((n, e) => n + e.rev, 0);
+    document.getElementById("solvedSummary").textContent =
+      `${rows.length}/150 solved · ${revDone} reviews done`;
+    const fmt = (s) => new Date(s + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" });
+    document.getElementById("solved").innerHTML = rows.length ? rows.map(([pid, e]) => {
+      const p = bySlug[pid] || { title: pid, url: "#", topic: "", diff: "" };
+      return `<li><a href="${p.url}" target="_blank" rel="noopener">${esc(p.title)}</a>
+        <span class="chip ${p.diff}">${{ E: "Easy", M: "Medium", H: "Hard" }[p.diff] || ""}</span>
+        <span class="slog">${fmt(e.first)} · reviews ${e.rev}/${e.revTotal}</span></li>`;
+    }).join("") : `<li class="empty">Nothing yet. Check off a problem and it shows up here.</li>`;
     const end = new Date(days[days.length - 1].date + "T23:59:59");
     const left = Math.max(0, Math.ceil((end - new Date()) / 864e5));
     document.getElementById("countdown").textContent = `${left} days left`;
