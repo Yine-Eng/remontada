@@ -41,7 +41,7 @@
         const key = id(d.date, i), checked = !!done[key];
         const text = t.url ? `<a href="${t.url}" target="_blank" rel="noopener">${esc(t.text)}</a>` : esc(t.text);
         const meta = t.cat === "lc"
-          ? `<div class="meta"><span class="chip ${t.kind === "new" ? "new" : ""}">${t.kind === "new" ? "new" : "review"}</span><span class="chip">${esc(t.topic)}</span><span class="chip ${t.diff}">${{ E: "Easy", M: "Medium", H: "Hard" }[t.diff]}</span></div>`
+          ? `<div class="meta"><span class="chip ${t.kind === "new" ? "new" : ""}">${t.kind === "new" ? "new" : "review"}</span><span class="chip ${t.diff}">${{ E: "Easy", M: "Medium", H: "Hard" }[t.diff]}</span></div>`
           : "";
         return `<label class="task ${checked ? "done" : ""}"><input type="checkbox" data-key="${key}" ${checked ? "checked" : ""}><div class="body"><span class="text">${text}</span>${meta}</div></label>`;
       }).join("");
